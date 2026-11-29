@@ -1,11 +1,56 @@
 {
- "generated_at": "2026-11-25T07:30:13Z",
+ "generated_at": "2026-11-29T10:29:56Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-11-2026-11-29-080016z",
+   "file": "camera/2026-11/2026-11-29_080016Z.jpg",
+   "camera": "picam",
+   "title": "Nov 29, 2026, 08:00 UTC",
+   "src": "images/2026-11-2026-11-29-080016z.jpg",
+   "thumb": "images/thumbs/2026-11-2026-11-29-080016z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 15027,
+   "sha256": "91da756c2b166dbe4ea39f8230c50de84dbd55e5203f3ba09840b9a5d21429b7",
+   "sha256_expected": "91da756c2b166dbe4ea39f8230c50de84dbd55e5203f3ba09840b9a5d21429b7",
+   "captured_at": "2026-11-29T08:00:16Z",
+   "capture_date": "2026-11-29",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-11-29T09:25:04Z",
+    "last": "2026-11-29T09:27:22Z",
+    "packets": 78
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 65.9963,
+    "lon": 23.4068,
+    "alt_km": 506.8,
+    "place": "Sweden",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -1.1,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 20.9,
+    "tle_epoch": "2026-11-27T03:42:11Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-11-2026-11-22-070049",
    "file": "camera/2026-11/2026-11-22_070049.jpg",
