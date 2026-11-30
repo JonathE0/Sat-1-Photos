@@ -731,14 +731,18 @@ def _apportion_jpegs(claims: dict[str, list[int]], sizes: dict[str, int], chunks
             owner[r] = p
             taken[p] |= covered[r]
 
+    claimed_by: Counter[int] = Counter(i for idx in claims.values() for i in set(idx))
     out = {}
     for path, idx in claims.items():
         keep = []
         for i in idx:
             r = find(of[i])
             # The leading packets are often the same bytes in several files;
-            # a file with none of its own there may use them.
-            if owner.get(r) == path or (chunks.offsets[i] < _HEADER_BYTES and chunks.offsets[i] not in taken[path]):
+            # a file with none of its own there may use them. A packet only
+            # this file claims is its own too, even when it sits in a chain
+            # whose shared leading packets another file holds more of.
+            free = chunks.offsets[i] not in taken[path] and (chunks.offsets[i] < _HEADER_BYTES or claimed_by[i] == 1)
+            if owner.get(r) == path or free:
                 keep.append(i)
         out[path] = keep
     return out

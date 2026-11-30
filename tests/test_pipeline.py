@@ -553,6 +553,35 @@ class ApportionedJpegs(unittest.TestCase):
         self.assertEqual(got["b.jpg"], mine["b"])
 
 
+    def test_a_file_keeps_its_own_packets_in_a_chain_others_hold_more_of(self):
+        # Three pictures share their first 1560 bytes. Two of them claim that
+        # shared run over and over; the third's own packets inside it (its
+        # bytes at 1170 and 1365) are claimed by it alone and must stay its.
+        shared = fake_jpeg(1560, 9)
+        mine = shared + fake_jpeg(2000, 3)
+        x = shared[:1170] + fake_jpeg(1500, 4)
+        y = shared[:1170] + fake_jpeg(1500, 5)
+        t0 = datetime(2026, 11, 29, 9, tzinfo=UTC)
+        times, offsets, datas = [], [], []
+        claims: dict[str, list[int]] = {"mine.jpg": [], "x.jpg": [], "y.jpg": []}
+        # x and y come down twice each, the shared run first; mine comes down once
+        for n, (name, data) in enumerate([("x", x), ("y", y), ("mine", mine), ("x", x), ("y", y)]):
+            for k, (o, d) in enumerate(packets(data)):
+                if name != "mine" and o > 975:  # x and y have only their leading packets down so far
+                    break
+                claims[f"{name}.jpg"].append(len(times))
+                # mine's run breaks after offset 1365: a pause, then the rest
+                times.append(t0 + timedelta(minutes=10 * n, seconds=k + (20 if name == "mine" and o > 1365 else 0)))
+                offsets.append(o)
+                datas.append(d)
+        for name in ("x", "y"):  # the windows overlap: each also claims the shared run of the others
+            claims[f"{name}.jpg"] += [i for i in claims["mine.jpg"] if offsets[i] < 1170]
+        chunks = Chunks(times, offsets, datas)
+        sizes = {"mine.jpg": len(mine), "x.jpg": len(x), "y.jpg": len(y)}
+        got = R._apportion_jpegs({k: sorted(v) for k, v in claims.items()}, sizes, chunks)
+        self.assertEqual(got["mine.jpg"], claims["mine.jpg"])
+
+
 class StillOnBoard(unittest.TestCase):
     """The mission ops list on Pictures: what of a file hasn't come down yet."""
 
