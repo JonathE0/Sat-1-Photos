@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:29:56Z",
+ "generated_at": "2026-11-30T00:25:41Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -37,16 +37,16 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 65.9963,
-    "lon": 23.4068,
-    "alt_km": 506.8,
+    "lat": 66.0239,
+    "lon": 23.3852,
+    "alt_km": 506.7,
     "place": "Sweden",
     "ground_sunlit": false,
     "sun_elevation_deg": -1.1,
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 20.9,
-    "tle_epoch": "2026-11-27T03:42:11Z",
+    "tle_epoch": "2026-11-28T11:13:24Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
