@@ -410,5 +410,33 @@
     "title": null,
     "updated_at": "2026-11-17T06:37:23Z",
     "updated_by": "FrontierSat team"
+  },
+  "2026-12-2026-12-01-051006": {
+    "captured_at": null,
+    "history": [
+      {
+        "at": "2026-12-03T08:25:23Z",
+        "by": "FrontierSat team",
+        "changes": {
+          "notes": [
+            null,
+            "The camera looked about 18° off straight down, so this frame shows the country around Gwalior, on the Madhya Pradesh–Rajasthan border, rather than the part of Uttar Pradesh the satellite was over, about 170 km to the east. Gwalior is a little below the middle and Agra toward the lower right; Jaipur and Kota are near the top edge. In this picture the top is west and the right is north. Placed by matching its dark ridges and river lines with NASA’s cloud-free Blue Marble map, so town positions are approximate."
+          ],
+          "place": [
+            null,
+            "Madhya Pradesh and Rajasthan, India"
+          ]
+        }
+      }
+    ],
+    "lat": null,
+    "lon": null,
+    "notes": "The camera looked about 18° off straight down, so this frame shows the country around Gwalior, on the Madhya Pradesh–Rajasthan border, rather than the part of Uttar Pradesh the satellite was over, about 170 km to the east. Gwalior is a little below the middle and Agra toward the lower right; Jaipur and Kota are near the top edge. In this picture the top is west and the right is north. Placed by matching its dark ridges and river lines with NASA’s cloud-free Blue Marble map, so town positions are approximate.",
+    "people": [],
+    "place": "Madhya Pradesh and Rajasthan, India",
+    "tags": [],
+    "title": null,
+    "updated_at": "2026-12-03T08:25:23Z",
+    "updated_by": "FrontierSat team"
   }
 }
