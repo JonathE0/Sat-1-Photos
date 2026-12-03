@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T09:18:14Z",
+ "generated_at": "2026-12-03T16:29:58Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -37,16 +37,16 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 46.2907,
-    "lon": 145.288,
-    "alt_km": 496.4,
+    "lat": 46.2995,
+    "lon": 145.291,
+    "alt_km": 496.3,
     "place": "North Pacific Ocean",
     "ground_sunlit": false,
     "sun_elevation_deg": -64.6,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -42.9,
-    "tle_epoch": "2026-12-01T03:50:18Z",
+    "tle_epoch": "2026-12-02T11:21:27Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -82,16 +82,16 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 46.2907,
-    "lon": 145.288,
-    "alt_km": 496.4,
+    "lat": 46.2995,
+    "lon": 145.291,
+    "alt_km": 496.3,
     "place": "North Pacific Ocean",
     "ground_sunlit": false,
     "sun_elevation_deg": -64.6,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -42.9,
-    "tle_epoch": "2026-12-01T03:50:18Z",
+    "tle_epoch": "2026-12-02T11:21:27Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
