@@ -507,6 +507,7 @@
         }
       }
     }
+    if (e.category === 'wildfire') fireAge(e, t, fact);
     fact('Light', groundLight(next, e.light), small(satelliteLight[next.satellite.light] || ''));
     fact('Accuracy', `Orbital elements ${days(next.tle_age_days)} old by then`, small(accuracyNote[next.accuracy] || '', next.accuracy === 'rough' ? 'ink' : ''));
     if (best !== next) {
@@ -551,6 +552,22 @@
       detail);
     row.addEventListener('click', () => toggle(li));
     return li;
+  }
+
+  // Whether a fire is likely still burning at the pass: how old it will be then, and how long
+  // before the pass anyone last reported it. A listed fire can be out well before it's closed.
+  const FIRE_QUIET_MS = 48 * 3600e3;
+  function fireAge(e, at, fact) {
+    const started = Date.parse(e.started_at);
+    if (Number.isNaN(started)) return;
+    const reported = Date.parse(e.reported_at);
+    const quiet = at - reported > FIRE_QUIET_MS; // false when there's no report time
+    const notes = [small(`Started ${utc(started)}.`)];
+    if (!Number.isNaN(reported)) {
+      const gap = at > reported ? `, ${span(at - reported)} before this pass` : '';
+      notes.push(small(`Last reported ${utc(reported)}${gap}.${quiet ? ' It may be out by then: check the source.' : ''}`, quiet ? 'ink' : ''));
+    }
+    fact('Fire age', at >= started ? `${span(at - started)} old at this pass` : 'Starts after this pass', ...notes);
   }
 
   function passSummary(o, e) {
