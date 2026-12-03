@@ -507,7 +507,10 @@
         }
       }
     }
-    if (e.category === 'wildfire') fireAge(e, t, fact);
+    if (e.category === 'wildfire') {
+      fireAge(e, t, fact);
+      fireVisibility(e, next, t, fact);
+    }
     fact('Light', groundLight(next, e.light), small(satelliteLight[next.satellite.light] || ''));
     fact('Accuracy', `Orbital elements ${days(next.tle_age_days)} old by then`, small(accuracyNote[next.accuracy] || '', next.accuracy === 'rough' ? 'ink' : ''));
     if (best !== next) {
@@ -568,6 +571,33 @@
       notes.push(small(`Last reported ${utc(reported)}${gap}.${quiet ? ' It may be out by then: check the source.' : ''}`, quiet ? 'ink' : ''));
     }
     fact('Fire age', at >= started ? `${span(at - started)} old at this pass` : 'Starts after this pass', ...notes);
+  }
+
+  // An educated guess at whether a fire would show in the main camera's picture. A pixel covers
+  // about 0.72 km, so flames don't; a large smoke plume might. The frame is about 460 by 350 km,
+  // and the camera has pointed up to about 20 degrees off straight down, so far passes may miss.
+  // Never better than "Possible": no fire has yet been picked out in one of its pictures.
+  const PIXEL_KM = 0.72;
+  const FRAME_NEAR_KM = 175, FRAME_EDGE_KM = 260;
+  function fireVisibility(e, o, at, fact) {
+    const quiet = at - Date.parse(e.reported_at) > FIRE_QUIET_MS;
+    const old = at - Date.parse(e.started_at) > 14 * 86400e3;
+    const big = e.area_ha >= 20000;
+    let level = 2; // 0 unlikely, 1 slim, 2 possible
+    const why = [];
+    if (o.distance_km > FRAME_EDGE_KM) { level = 0; why.push('probably outside the picture'); }
+    else if (o.distance_km > FRAME_NEAR_KM) { level -= 1; why.push('may fall off the edge of the picture'); }
+    if (quiet) { level = 0; why.push('no recent report, so it may be out'); }
+    else if (old) { level -= 1; why.push('burning for over two weeks, so it may be dying down'); }
+    if (!big) { level -= 1; why.push(e.area_ha ? 'a small fire for this camera' : 'size not reported'); }
+    if (o.sun_elevation_deg < 15) { level -= 1; why.push('low sun'); }
+    const notes = [small(why.length ? `${why.join('; ').replace(/^./, (c) => c.toUpperCase())}.` : 'Large, recently reported and well inside the picture.')];
+    if (e.area_ha) {
+      const km2 = e.area_ha / 100;
+      notes.push(small(`Total area burnt ${num(km2)} km², about ${num(km2 / PIXEL_KM ** 2)} pixels; only part burns at once.`));
+    }
+    notes.push(small('A guess: only smoke would show, not flames, and cloud or haze can hide it.'));
+    fact('Seen on camera?', ['Unlikely', 'Slim chance', 'Possible'][Math.max(0, level)], ...notes);
   }
 
   function passSummary(o, e) {

@@ -851,6 +851,7 @@ def _entry(e: Event, ops: list[dict]) -> dict:
         "light": e.light,
         "where": e.where,
         "size": e.size,
+        "area_ha": e.area_ha,  # wildfires: the page guesses from it whether the camera would show one
         "alert": e.alert,
         "lat": round(lat, 3) if lat is not None else None,
         "lon": round(lon, 3) if lon is not None else None,
