@@ -320,6 +320,7 @@ def reassemble(everything_decoded: Path, tcmd_responses: Path) -> Reassembly:
     """Every image file that any packets were received for."""
     evidence = gather_evidence(everything_decoded, tcmd_responses)
     chunks = Chunks.load(everything_decoded)
+    _flatten_capture_headers(evidence, chunks)
     _note_capture_records(evidence, chunks)
     _split_recaptures(evidence)
     images = {p: e for p, e in evidence.items() if IMAGE_RE.match(p)}
@@ -334,6 +335,45 @@ def reassemble(everything_decoded: Path, tcmd_responses: Path) -> Reassembly:
     rest = {p: e for p, e in images.items() if p not in done}
     out += _assemble_by_time(rest, timeline, chunks, exclude=picam_claimed)
     return Reassembly(out, images)
+
+
+_LINE_RE = re.compile(rb"@([0-9A-F]{4}|FACE)([0-9A-F]{4})")
+_LONG_HEADER = b"START_CAM:{"  # the capture's own metadata, on the header line
+
+
+def _flatten_capture_headers(files: dict[str, Evidence], chunks: Chunks) -> None:
+    """Read the newer PiCAM files as if they had the plain header.
+
+    From December 2026 the header line is `START_CAM:{...metadata}\\n`, its
+    length differing from capture to capture, so line `n` no longer starts at
+    `11 + 67 * n`. A line names its own number, which gives each packet's
+    header length: shift the packet back by the extra, and the file's size
+    with it, so everything after this sees the plain layout. A packet whose
+    header length no first packet announced is left alone.
+    """
+    lengths: dict[int, datetime] = {}  # header length -> first heard
+    for at, offset, data in zip(chunks.times, chunks.offsets, chunks.datas):
+        if offset == 0 and data.startswith(_LONG_HEADER) and (end := data.find(b"\n") + 1):
+            lengths.setdefault(end, at)
+    if not lengths:
+        return
+    plain = len(picam.HEADER)
+    for i, (offset, data) in enumerate(zip(chunks.offsets, chunks.datas)):
+        if offset == 0 and data.startswith(_LONG_HEADER):
+            if end := data.find(b"\n") + 1:
+                chunks.datas[i] = picam.HEADER + data[end:]
+        elif m := _LINE_RE.search(data):
+            n = int(m.group(2) if m.group(1) == b"FACE" else m.group(1), 16)
+            header = offset + m.start() - picam.LINE_LEN * n
+            if header in lengths:
+                chunks.offsets[i] = offset - (header - plain)
+    for e in files.values():
+        if e.kind != "picam" or not e.size or not e.starts or (e.size - plain) % picam.LINE_LEN == 0:
+            continue
+        for header, first in lengths.items():
+            if (e.size - header) % picam.LINE_LEN == 0 and max(e.starts) >= first - _SLACK:
+                e.size -= header - plain
+                break
 
 
 def _note_capture_records(files: dict[str, Evidence], chunks: Chunks) -> None:
@@ -436,9 +476,12 @@ def _line_total(e: Evidence, chunks: Chunks, timeline: list[tuple[datetime, str]
             m = _HEADER_RE.search(chunks.datas[i])
             if m and (e.size is None or chunks.offsets[i] + len(chunks.datas[i]) <= e.size):
                 votes[int(m.group(1), 16)] += 1
+    implied = picam.line_total_for_size(e.size) if e.size else None
     if votes:
-        return votes.most_common(1)[0][0]
-    return picam.line_total_for_size(e.size) if e.size else None
+        # Two downloads running at once put the other file's lines in the
+        # window: a total the size agrees with beats the commoner one.
+        return implied if implied in votes else votes.most_common(1)[0][0]
+    return implied
 
 
 def _assemble_picam(

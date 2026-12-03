@@ -582,6 +582,24 @@ class ApportionedJpegs(unittest.TestCase):
         self.assertEqual(got["mine.jpg"], claims["mine.jpg"])
 
 
+class LongCaptureHeader(unittest.TestCase):
+    """Newer captures carry their metadata on the START_CAM line."""
+
+    def test_packets_and_size_are_read_as_the_plain_layout(self):
+        plain = picam_file(fake_jpeg(28 * 30, 4))
+        header = b'START_CAM:{"blob":"camera_capture_v2","adcs":{"ok":true}}\n'
+        new = header + plain[len(picam.HEADER) :]
+        pk = packets(new)
+        t0 = datetime(2026, 12, 1, tzinfo=UTC)
+        chunks = Chunks([t0 + timedelta(seconds=i) for i in range(len(pk))], [o for o, _ in pk], [d for _, d in pk])
+        e = Evidence("camera/x.img", size=len(new), starts=[t0])
+        R._flatten_capture_headers({e.path: e}, chunks)
+        self.assertEqual(e.size, len(plain))
+        for offset, data in zip(chunks.offsets, chunks.datas):
+            self.assertEqual(data, plain[offset : offset + len(data)])
+        self.assertEqual(len(_picam_groups(chunks)[30]), len(pk))
+
+
 class StillOnBoard(unittest.TestCase):
     """The mission ops list on Pictures: what of a file hasn't come down yet."""
 
