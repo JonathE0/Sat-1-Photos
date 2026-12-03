@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:42:18Z",
+ "generated_at": "2026-12-03T06:30:13Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -3854,7 +3854,7 @@
    "capture_date": "2026-06-01",
    "capture_basis": "capture record",
    "satellite_clock": {
-    "correction_s": -79.8
+    "correction_s": -79.9
    },
    "downlink": {
     "first": "2026-06-27T17:14:22Z",
