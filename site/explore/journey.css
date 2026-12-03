@@ -566,6 +566,29 @@ html:has(> body > main#journey)::-webkit-scrollbar { display: none; }
 /* where the facts show (not a phone), they tell where it is now in turn; the line under the title goes */
 .jy-root:not(.jy-narrow) .jy-live-lead { display: none; }
 
+/* The facts under the title (placeFacts in journey.js), in the live sentence's type: no
+   panel, the source and the buttons quiet beneath them */
+.jy-facts-head { margin-top: 20px; }
+.jy-facts-head:empty { display: none; }
+.jy-facts-head .cf {
+  max-width: 40ch;
+  padding: 0;
+  background: none;
+  font-size: calc(var(--jy-lead) * 0.88);
+  line-height: 1.45;
+  text-shadow: 0 0 6px #05070A, 0 0 2px #05070A;
+}
+.jy-facts-head .cf-text { min-height: 2.9em; }
+.jy-facts-head .cf-foot { margin-top: 4px; }
+.jy-facts-head .cf-meta { font-size: var(--jy-small); }
+.jy-facts-head .cf-btn { min-height: 28px; font-size: var(--jy-small); color: var(--jy-muted); }
+.jy-facts-head .cf-btn:hover { color: var(--jy-ink); background: none; text-decoration: underline; }
+.jy-root.jy-facts-hidden .jy-facts-head { display: none; }
+.jy-facts-head + .jy-facts-show { position: static; margin-top: 16px; }
+/* the words stay see-through to the pointer; these few take it (see .jy-text) */
+.jy-text .jy-facts-head :is(button, a),
+.jy-text .jy-facts-head + .jy-facts-show { pointer-events: auto !important; }
+
 /* Beside the time toolbar, as wide as the room before the corner row (placeMeta in
    journey.js): where the pictures' repository is, and when the site was last updated */
 .jy-meta {

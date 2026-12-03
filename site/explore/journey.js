@@ -420,6 +420,8 @@ function template(id, siteRoot) {
             <button type="button" class="jy-textbtn" data-ref="skipIntro"><span class="jy-words">Skip the intro</span></button>
           </p>
           <p class="jy-lead jy-live-lead jy-end-only"><span class="jy-words" data-ref="liveLead"></span> <span class="jy-words jy-lead-more" data-ref="liveMore"></span></p>
+          <!-- on wider screens the facts take the live sentence's place, in its type (placeFacts) -->
+          <div class="jy-facts-head jy-end-only" data-ref="factsHead"></div>
           <p class="jy-tip jy-end-only" data-ref="tip"><span class="jy-words" data-ref="satTip"></span></p>
           <p class="jy-hint jy-end-only" data-ref="hint"><span class="jy-words" data-ref="hintText"></span></p>
         </div>
@@ -1028,10 +1030,20 @@ export function mountJourney(container, options = {}) {
    */
   function placeFacts() {
     const inDetails = !frame.narrow && frame.fit >= FIT_NO_FACTS;
-    const home = inDetails ? ref.detailsFacts : ref.factsSlot;
+    // wider screens: under the title, where the live sentence was, in its type
+    const inHead = !frame.narrow && !inDetails;
+    const home = inDetails ? ref.detailsFacts : inHead ? ref.factsHead : ref.factsSlot;
     if (ticker?.element && ticker.element.parentNode !== home) home.append(ticker.element);
     // in the details the facts are out of the way already, with nothing to hide
     ref.factsShow.hidden = !state.factsHidden || inDetails;
+    if (inHead) {
+      if (ref.factsShow.previousElementSibling !== ref.factsHead) ref.factsHead.after(ref.factsShow);
+      frame.factsDocked = false;
+      if (ref.factsSlot.parentNode !== factsHome.parent) factsHome.parent.insertBefore(ref.factsSlot, factsHome.before);
+      placeBeacon();
+      return;
+    }
+    if (ref.factsShow.parentNode !== ref.factsSlot.parentNode) ref.factsSlot.after(ref.factsShow);
     const docked = !inDetails && factsFitUnderPicture();
     frame.factsDocked = docked;
     if (docked && ref.factsSlot.parentNode !== ref.dock) ref.dock.append(ref.factsSlot, ref.factsShow);
@@ -1048,10 +1060,11 @@ export function mountJourney(container, options = {}) {
     if (!beacon) return;
     const card = beacon.element;
     if (card.parentNode !== ref.dock) ref.dock.append(card);
-    let fits = Boolean(frame.factsDocked) && beacon.ready();
+    // under the facts where they hang from the picture, else straight under the picture
+    let fits = beacon.ready() && !frame.narrow && !state.dockHidden && Boolean(boxOf(ref.viewfinderSlot));
     if (fits) {
-      const above = state.factsHidden ? ref.factsShow : ref.factsSlot;
-      const top = above.offsetTop + above.offsetHeight + 8;
+      const above = !frame.factsDocked ? null : state.factsHidden ? ref.factsShow : ref.factsSlot;
+      const top = above ? above.offsetTop + above.offsetHeight + 8 : ref.dock.offsetHeight + 8;
       card.style.top = `${top}px`;
       const dock = ref.dock.getBoundingClientRect();
       const corner = ref.corner.getBoundingClientRect();
@@ -4614,11 +4627,13 @@ export function mountJourney(container, options = {}) {
     placeBeacon(); // it hangs from the banner's foot
     const el = ticker?.element;
     if (!el) return;
-    if (!frame.narrow || el.offsetWidth !== factsWidth) {
+    // under the title too, so the headline (and the Earth framed under it) doesn't jump
+    const held = frame.narrow || el.parentNode === ref.factsHead;
+    if (!held || el.offsetWidth !== factsWidth) {
       factsWidth = el.offsetWidth;
       factsTallest = 0;
       el.style.minHeight = '';
-      if (!frame.narrow) return;
+      if (!held) return;
     }
     const h = el.offsetHeight;
     if (h > factsTallest) {
@@ -4627,6 +4642,7 @@ export function mountJourney(container, options = {}) {
     }
   });
   factsObserver.observe(ref.factsSlot);
+  factsObserver.observe(ref.factsHead);
   textObserver.observe(ref.viewfinderSlot); // it appears once there are pictures, on big screens
   // the words re-wrap when the real fonts arrive, perhaps much later: fit the end view afresh
   const fontsArrived = () => {
