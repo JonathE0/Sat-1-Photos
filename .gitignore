@@ -9,6 +9,8 @@ data/logs/
 data/update.lock
 # Rebuilt by `python -m cts1_gallery watch` on every publish run; never committed
 site/data/watchlist.json
+site/data/beacon.json
+site/data/beacon.json.tmp
 site/data/updated.json
 # Written by `python -m cts1_gallery files` on every publish run, for site/sw.js; never committed
 site/files.json

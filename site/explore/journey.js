@@ -1029,6 +1029,33 @@ export function mountJourney(container, options = {}) {
       factsHome.parent.insertBefore(ref.factsSlot, factsHome.before);
       factsHome.parent.insertBefore(ref.factsShow, factsHome.before);
     }
+    placeBeacon();
+  }
+
+  /** The beacon card hangs under the facts, only where they're docked under the picture and it
+      fits above the corner's row (all of it, else its one-row form); it never moves them. */
+  function placeBeacon() {
+    if (!beacon) return;
+    const card = beacon.element;
+    if (card.parentNode !== ref.dock) ref.dock.append(card);
+    let fits = Boolean(frame.factsDocked) && beacon.ready();
+    if (fits) {
+      const above = state.factsHidden ? ref.factsShow : ref.factsSlot;
+      const top = above.offsetTop + above.offsetHeight + 8;
+      card.style.top = `${top}px`;
+      const dock = ref.dock.getBoundingClientRect();
+      const corner = ref.corner.getBoundingClientRect();
+      const thanks = (state.sponsorsOn || opts.tv) && sponsorsHere() ? ref.sponsorsTitle.offsetHeight + 4 : 0;
+      const floor = (corner.height ? corner.top : stageRect().bottom) - thanks;
+      const room = () => dock.top + top + card.offsetHeight + 8 <= floor;
+      card.classList.remove('bc-compact');
+      fits = room();
+      if (!fits) {
+        card.classList.add('bc-compact');
+        fits = room();
+      }
+    }
+    card.classList.toggle('bc-off', !fits);
   }
 
   /** Room for the facts under the picture: it shows, and the banner fits above the corner's row. */
@@ -3796,8 +3823,21 @@ export function mountJourney(container, options = {}) {
     };
   }
 
+  // the newest extended beacon, under the facts (beacon.js, placeBeacon)
+  let beacon = null;
+  async function loadBeacon() {
+    try {
+      const mod = await import('./beacon.js');
+      if (destroyed || beacon) return;
+      beacon = mod.createBeaconCard({ onChange: () => placeBeacon() });
+      beacon.element.classList.add('bc-off');
+      placeFacts();
+    } catch { /* no beacon module: nothing to show */ }
+  }
+
   function loadTicker() {
     if (tickerLoading) return tickerLoading;
+    loadBeacon();
     tickerLoading = (async () => {
       try {
         const mod = await import('./facts.js');
@@ -4540,6 +4580,7 @@ export function mountJourney(container, options = {}) {
   let factsTallest = 0;
   let factsWidth = 0;
   const factsObserver = new ResizeObserver(() => {
+    placeBeacon(); // it hangs from the banner's foot
     const el = ticker?.element;
     if (!el) return;
     if (!frame.narrow || el.offsetWidth !== factsWidth) {
@@ -4722,6 +4763,7 @@ export function mountJourney(container, options = {}) {
       clearTimeout(cycleTimer);
       for (const off of cleanups) off();
       ticker?.dispose?.();
+      beacon?.dispose();
       newsList?.dispose?.();
       viewfinder?.dispose();
       document.documentElement.classList.remove('jy-dragging');

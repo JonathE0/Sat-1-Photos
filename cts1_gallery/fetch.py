@@ -51,6 +51,7 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
+from .beacon import COLUMNS as BEACON_COLUMNS
 from .net import RangeNotSupported, RemoteChanged, RemoteFile, download
 
 DASHBOARD = "https://frontiersat.mooo.com"
@@ -60,6 +61,7 @@ DASHBOARD = "https://frontiersat.mooo.com"
 class Table:
     columns: tuple[str, ...] | None  # None = every column
     time_column: str | None = None  # the column the remote table is sorted by
+    optional: tuple[str, ...] = ()  # kept when the remote table has them
 
 
 TABLES: dict[str, Table] = {
@@ -78,6 +80,7 @@ TABLES: dict[str, Table] = {
             "last_time_sync_source",
         ),
         time_column="received_at",
+        optional=BEACON_COLUMNS,
     ),
     "reassembled_tcmd_responses": Table(("first_received_at", "tcmd_response_text")),
     "tle_history": Table(None),
@@ -140,6 +143,7 @@ def _sync(remote, key: str, spec: Table, cache_dir: Path, out: Path, log) -> Pat
     if spec.columns and len(keep) != len(spec.columns):
         msg = f"{key}: the remote table lacks columns {sorted(set(spec.columns) - set(names))}"
         raise ValueError(msg)
+    keep += [n for n in spec.optional if n in names]
     schema = pa.schema([pf.schema_arrow.field(n) for n in keep])
     leaves = _leaves(md, set(keep))
 
@@ -369,7 +373,7 @@ def _full_download(url, key, spec: Table, cache_dir, out, log) -> Path:
     full = cache_dir / f"{key}.full.parquet"
     download(url, full)
     names = pq.read_schema(full).names
-    _write_table(pq.read_table(full, columns=[n for n in (spec.columns or names) if n in names]), out)
+    _write_table(pq.read_table(full, columns=[n for n in ((*spec.columns, *spec.optional) if spec.columns else names) if n in names]), out)
     full.unlink(missing_ok=True)
     full.with_name(full.name + ".etag").unlink(missing_ok=True)
     (cache_dir / f"{key}.sync.json").unlink(missing_ok=True)

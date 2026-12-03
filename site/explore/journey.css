@@ -1157,6 +1157,34 @@ html[data-motion="reduced"] .jy-root.jy-root .jy-sponsors { display: none; }
 }
 .jy-root.jy-credits-open .jy-dock > :is(.jy-facts-slot, .jy-facts-show) { opacity: 0; visibility: hidden; }
 
+/* The newest extended beacon (beacon.js), under the facts: placeBeacon in journey.js sets its
+   top and puts it away (bc-off) where it wouldn't fit. */
+.jy-dock > .bc {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 10px 16px 12px;
+  background: var(--jy-panel);
+  color: var(--jy-ink);
+  font-size: var(--jy-small);
+  line-height: 1.35;
+  opacity: 0;
+  visibility: hidden;
+}
+.jy-root.jy-locked:not(.jy-credits-open):not(.jy-dock-hidden) .jy-dock > .bc:not(.bc-off) { opacity: 1; visibility: visible; }
+.bc-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; margin: 0 0 8px; }
+.bc-title { font-weight: 600; }
+.bc-age { color: var(--jy-muted); }
+.bc-stale .bc-age { color: var(--jy-ink); text-decoration: underline dotted; }
+.bc-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 12px; margin: 0; }
+.bc-item dt { color: var(--jy-muted); font-size: 0.86em; }
+.bc-item dd { margin: 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.jy-dock > .bc.bc-compact { padding: 6px 16px 8px; line-height: 1.2; }
+.bc-compact .bc-head { margin-bottom: 4px; }
+.bc-compact .bc-item:nth-child(n + 5) { display: none; }
+
 /* ---- marks over the canvas: pins and the satellite -------------------------------- */
 
 .jy-marks {

@@ -9,6 +9,7 @@ The site is static: everything it shows comes from six JSON files in
 | `site/data/tle.json` | `python -m cts1_gallery update` | yes |
 | `site/data/annotations.json` | `serve.py`, when members save edits | yes |
 | `site/data/carousel.json` | `site/exec/`, when an executive saves, as a commit under their own GitHub account | yes |
+| `site/data/beacon.json` | `python -m cts1_gallery update`: the newest extended beacon, for the card on Explore | no: each publish run writes it |
 | `site/data/watchlist.json` | `python -m cts1_gallery watch` | no: each publish run writes it |
 | `site/data/updated.json` | `python -m cts1_gallery update` (not `--offline`) | no: each publish run writes it |
 | `site/images/*.jpg` (main camera), `site/images/*.png` (attitude camera), `site/images/thumbs/*.jpg` | `python -m cts1_gallery update` | yes |

@@ -21,7 +21,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageFile
 
-from . import capture, picam, resync
+from . import beacon, capture, picam, resync
 from .orbit import Orbit
 from .places import Places
 from .reassemble import Assembled, reassemble
@@ -82,6 +82,7 @@ def _render_full_copy(a: Assembled, path: Path) -> Rendered:
 def build(paths: dict[str, Path], site: Path, cache_dir: Path, *, log=print, force: bool = False, online: bool = True) -> dict:
     t0 = time.perf_counter()
     result = reassemble(paths["everything_decoded"], paths["reassembled_tcmd_responses"])
+    beacon.write(paths["everything_decoded"], site / "data" / "beacon.json")
     log(f"  reassembled {len(result.files)} image files in {time.perf_counter() - t0:.1f}s")
 
     jpeg_template = picam.header_template(
