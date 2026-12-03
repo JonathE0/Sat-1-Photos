@@ -194,7 +194,7 @@ const rememberedChoice = (key) => ({
 const dockHiddenChoice = rememberedChoice('cts-panel-hidden');
 const factsHiddenChoice = rememberedChoice('cts-facts-hidden');
 const auroraHiddenChoice = rememberedChoice('cts-aurora-hidden');
-const cycleOffChoice = rememberedChoice('cts-cycle-off');
+const cycleOnChoice = rememberedChoice('cts-cycle-on'); // off until the visitor turns it on
 const previewsHiddenChoice = rememberedChoice('cts-previews-hidden'); // shared with Orbit
 /** How long each of Stats, Pictures (one picture) and Orbit shows when the panel cycles, in
  * seconds: the choices on the Cycle button's right-click menu, and the one it starts on. */
@@ -600,7 +600,8 @@ export function mountJourney(container, options = {}) {
     cdistTarget: 3,
     panel: false,
     tab: 'stats', // what the details show: 'stats', or 'pictures' where the viewfinder doesn't show
-    mapUp: false, // where the viewfinder shows, the map in its place
+    // where the viewfinder shows, the map in its place: how the panel opens, except on a TV
+    mapUp: !opts.tv,
     dockHidden: false, // the whole panel put away
     sponsorsOn: false, // the corner's row shows the sponsors instead of its controls
     dockResume: null, // the tab that was open when it was
@@ -4311,7 +4312,8 @@ export function mountJourney(container, options = {}) {
   // ---- Stats and Pictures in turn, where they share a place -------------------------------
   // Pictures' turn ends when the viewfinder asks (takeTurn), so whatever holds its rotation up
   // holds this up too: the pointer on it, a picture chosen on the globe, a hidden tab.
-  let cycleOn = opts.tv || (!cycleOffChoice.get() && motionOverride !== 'reduced');
+  // A page opens on Orbit and stays there; a TV, which nobody can touch, takes turns
+  let cycleOn = opts.tv || Boolean(cycleOnChoice.get());
   let cycleTimer = 0;
   // Orbit's turn is the globe's half, then the map's: 'globe', 'map', or null outside it
   let orbitHalf = null;
@@ -4321,7 +4323,7 @@ export function mountJourney(container, options = {}) {
   function setCycle(on, { remember = false } = {}) {
     cycleOn = on;
     ref.cycle.setAttribute('aria-pressed', String(on));
-    if (remember) cycleOffChoice.set(!on);
+    if (remember) cycleOnChoice.set(on);
     // the pictures keep to Cycle's pace while it runs, and their usual 12 s otherwise
     viewfinder?.setDwell(on ? cycleSeconds * 1000 : 0);
     paintTabs();
