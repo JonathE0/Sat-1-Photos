@@ -2,6 +2,10 @@
 
 In order of preference:
 
+0. The time the file records about itself (camera_capture_v2 writes it in the
+   .img header and the .jpg's EXIF), where it is certainly the file's own. It
+   is a reading of the satellite's clock; a name can be a day out
+   ("2026-12-01_051006.img" was taken on Dec 2).
 1. A time in the file name. Captures are named by the time the capture
    command was scheduled for, in a few styles ("2026-09-17_071148Z.img",
    "2026-10-25005433z.img", "2026-07-15-T17-49-30Z.img"), and one with an
@@ -101,6 +105,7 @@ class Clues:
     opens: list = field(default_factory=list)  # "Opened image file" lines (reassemble.LogStamp)
     recorded_at: datetime | None = None  # the capture command's record, by the satellite's clock
     adcs_listed_at: datetime | None = None  # the attitude camera's file list, by its clock
+    metadata_at: datetime | None = None  # the file's own metadata, by the satellite's clock
 
 
 def from_name(path: str) -> tuple[datetime | None, date | None]:
@@ -314,6 +319,12 @@ def assign(files: list, replies: list[datetime], clock: SatelliteClock | None = 
     for c in sorted(clues, key=lambda c: c.first_rx):
         named, day = from_name(c.path)
         basis = "filename"
+        if c.metadata_at is not None and c.path not in MISNAMED:
+            t, fix = _corrected(clock, c.metadata_at)
+            if t <= c.first_rx:
+                consume(t)
+                out[c.path] = Capture(t, t.date(), "capture metadata", True, fix)
+                continue
         if c.path in MISNAMED:
             named, basis = MISNAMED[c.path], "corrected filename"
             day = named.date()

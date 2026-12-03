@@ -401,6 +401,7 @@ export function createPhotoActions({ idPrefix, copyUrl = () => location.href }) 
 
 // Where a capture time comes from (images.json capture_basis), for Technical details.
 const BASIS = {
+  'capture metadata': 'Recorded in the picture file by the satellite as it took it',
   filename: 'From the file name',
   'corrected filename': 'From the file name, corrected: it was named for the wrong time',
   'capture log': 'From the camera’s capture log',

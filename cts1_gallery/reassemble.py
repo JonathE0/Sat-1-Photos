@@ -44,7 +44,8 @@ IMAGE_RE = re.compile(r"(?i)^(camera|adcs)/[^\s'\";]+\.(img|bmp|jpe?g|png)$")
 _ACTION_RE = re.compile(r'"action"\s*:\s*"([^"]+)"')
 _FILE_RE = re.compile(r'"file"\s*:\s*"([^"]+)"')
 _SIZE_RE = re.compile(r'"file_size"\s*:\s*(\d+)')
-_SHA_RE = re.compile(r'"sha256"\s*:\s*"([0-9A-Fa-f]{64})"')
+# bulk_downlink_start_v3 says "file_sha256" for a whole file ("chunk_sha256", a part, isn't wanted).
+_SHA_RE = re.compile(r'"(?:file_)?sha256"\s*:\s*"([0-9A-Fa-f]{64})"')
 _LISTING_RE = re.compile(r'"/((?:camera|ADCS)/[^"]+)"\s*:\s*(\d+)')
 # "<sync epoch ms>+<ms since sync>_<sync source>": G GNSS, T telecommand, E EPS clock
 _LOG_TIME_RE = re.compile(r"^(\d{12,13})\+(\d+)_(\w)")
@@ -119,6 +120,8 @@ class Evidence:
     refused: list[tuple[datetime, str, int]] = field(default_factory=list)
     # File descriptors, oldest first: (when, file_size, sha256).
     descriptors: list[tuple[datetime, int | None, str | None]] = field(default_factory=list)
+    # The metadata header lines that fit this file's size (newer .img files only).
+    heads: tuple[bytes, ...] = ()
 
     @property
     def opened_at(self) -> datetime | None:
@@ -166,7 +169,36 @@ class Assembled:
 
     @property
     def verified(self) -> bool:
-        return bool(self.have.all()) and self.sha256 in self.evidence.sha256
+        return bool(self.have.all()) and (self.sha256 in self.evidence.sha256 or self.head is not None)
+
+    @property
+    def head(self) -> bytes | None:
+        """The metadata header with which these bytes match the satellite's
+        hash: the file as it was on board, before the header was shortened."""
+        plain = len(picam.HEADER)
+        if not self.have.all():
+            return None
+        return next(
+            (h for h in self.evidence.heads if hashlib.sha256(h + self.data[plain:]).hexdigest() in self.evidence.sha256),
+            None,
+        )
+
+    @property
+    def captured_by_metadata(self) -> datetime | None:
+        """The capture time the file records about itself (camera_capture_v2),
+        only where it is certainly this file's own: the header that matches the
+        hash, the one header that fits its size, or a verified .jpg's EXIF."""
+        if self.kind == "picam":
+            heads = (self.head,) if self.head else self.evidence.heads
+        elif self.kind == "jpeg" and self.verified:
+            heads = (self.data[:1100],)
+        else:
+            return None
+        found = {int(m.group(1)) for h in heads if (m := _EPOCH_MS_RE.search(h))}
+        if len(found) != 1:
+            return None
+        at = datetime.fromtimestamp(found.pop() / 1000, UTC)
+        return at if datetime(2026, 1, 1, tzinfo=UTC) < at <= self.first_rx else None
 
     @property
     def coverage(self) -> float:
@@ -339,41 +371,71 @@ def reassemble(everything_decoded: Path, tcmd_responses: Path) -> Reassembly:
 
 _LINE_RE = re.compile(rb"@([0-9A-F]{4}|FACE)([0-9A-F]{4})")
 _LONG_HEADER = b"START_CAM:{"  # the capture's own metadata, on the header line
+_EPOCH_MS_RE = re.compile(rb'"epoch_ms":(\d{13})[,}]')
 
 
 def _flatten_capture_headers(files: dict[str, Evidence], chunks: Chunks) -> None:
     """Read the newer PiCAM files as if they had the plain header.
 
-    From December 2026 the header line is `START_CAM:{...metadata}\\n`, its
-    length differing from capture to capture, so line `n` no longer starts at
-    `11 + 67 * n`. A line names its own number, which gives each packet's
-    header length: shift the packet back by the extra, and the file's size
-    with it, so everything after this sees the plain layout. A packet whose
-    header length no first packet announced is left alone.
+    camera_capture_v2 writes `START_CAM:{...metadata}\\n`, its length
+    differing from capture to capture (and running into a second packet when it
+    names a tracking target), so line `n` no longer starts at `11 + 67 * n`.
+    A line names its own number, which gives each packet's header length: shift
+    the packet back by the extra, and the file's size with it, so everything
+    after this sees the plain layout. The headers are kept for checking the
+    satellite's hash. A packet whose header length no first packets announced
+    is left alone.
     """
-    lengths: dict[int, datetime] = {}  # header length -> first heard
-    for at, offset, data in zip(chunks.times, chunks.offsets, chunks.datas):
-        if offset == 0 and data.startswith(_LONG_HEADER) and (end := data.find(b"\n") + 1):
-            lengths.setdefault(end, at)
-    if not lengths:
-        return
     plain = len(picam.HEADER)
+    heads: dict[int, dict[bytes, datetime]] = {}  # header length -> header -> first heard
+    firsts: dict[int, int] = {}  # packet -> where the header ends within it
     for i, (offset, data) in enumerate(zip(chunks.offsets, chunks.datas)):
-        if offset == 0 and data.startswith(_LONG_HEADER):
-            if end := data.find(b"\n") + 1:
-                chunks.datas[i] = picam.HEADER + data[end:]
-        elif m := _LINE_RE.search(data):
-            n = int(m.group(2) if m.group(1) == b"FACE" else m.group(1), 16)
-            header = offset + m.start() - picam.LINE_LEN * n
-            if header in lengths:
-                chunks.offsets[i] = offset - (header - plain)
+        if offset != 0 or not data.startswith(_LONG_HEADER):
+            continue
+        if end := data.find(b"\n") + 1:
+            head, parts = data[:end], {i: end}
+        else:  # the rest is in the next packet of the download
+            head = parts = None
+            for j in range(i + 1, min(i + 20, len(chunks.offsets))):
+                nl = chunks.datas[j].find(b"\n") + 1
+                if chunks.offsets[j] == len(data) and nl:
+                    head, parts = data + chunks.datas[j][:nl], {i: len(data), j: nl}
+                    break
+            if head is None:
+                continue
+        heads.setdefault(len(head), {}).setdefault(head, chunks.times[i])
+        firsts.update(parts)
+    if not heads:
+        return
+
+    shifts: dict[int, int] = {}  # a file's size on board -> its header length
     for e in files.values():
         if e.kind != "picam" or not e.size or not e.starts or (e.size - plain) % picam.LINE_LEN == 0:
             continue
-        for header, first in lengths.items():
-            if (e.size - header) % picam.LINE_LEN == 0 and max(e.starts) >= first - _SLACK:
-                e.size -= header - plain
+        for length, found in heads.items():
+            if (e.size - length) % picam.LINE_LEN == 0 and max(e.starts) >= min(found.values()) - _SLACK:
+                shifts[e.size] = length
+                e.heads = tuple(found)
+                e.size -= length - plain
                 break
+
+    for i, (offset, data) in enumerate(zip(chunks.offsets, chunks.datas)):
+        if i in firsts:
+            if offset == 0:
+                chunks.datas[i] = picam.HEADER + data[firsts[i] :]
+            else:
+                chunks.offsets[i], chunks.datas[i] = plain, data[firsts[i] :]
+            continue
+        if m := _LINE_RE.search(data):
+            n = int(m.group(2) if m.group(1) == b"FACE" else m.group(1), 16)
+            length = offset + m.start() - picam.LINE_LEN * n
+        else:  # a file's last few bytes carry no line header
+            length = shifts.get(offset + len(data))
+        if length in heads:
+            if offset < length:  # the end of a long header: only what follows it is wanted
+                chunks.offsets[i], chunks.datas[i] = plain, data[length - offset :]
+            else:
+                chunks.offsets[i] = offset - (length - plain)
 
 
 def _note_capture_records(files: dict[str, Evidence], chunks: Chunks) -> None:
@@ -558,8 +620,23 @@ def _assemble_picam(
         idx = sorted(set(idx) | tail)
         a = _assemble(owner, "picam", size, idx, chunks, unnamed=owner.path not in images)
         a.line_total = total
+        if owner.heads:
+            _fill_start(a, total)
         result.append(a)
     return result
+
+
+def _fill_start(a: Assembled, total: int) -> None:
+    """A newer file's first packet ends a few bytes into line 0, too few to say
+    which capture it is, so it joins no group. Those bytes are the fixed
+    "START_CAM:\\n@0000TTTT" framing: put them back (the hash check, which
+    needs the file's own header too, still has to agree)."""
+    start = picam.HEADER + f"@0000{total:04X}".encode()
+    data = bytearray(a.data)
+    for k, byte in enumerate(start[: a.size]):
+        if not a.have[k]:
+            data[k], a.have[k] = byte, True
+    a.data = bytes(data)
 
 
 def _split_by_content(idx: list[int], chunks: Chunks) -> list[list[int]]:

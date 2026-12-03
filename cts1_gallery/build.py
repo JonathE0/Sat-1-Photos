@@ -98,7 +98,14 @@ def build(paths: dict[str, Path], site: Path, cache_dir: Path, *, log=print, for
 
     captures = capture.assign(
         [
-            capture.Clues(a.path, a.first_rx, a.evidence.opens, a.evidence.recorded_at, a.evidence.adcs_listed_at)
+            capture.Clues(
+                a.path,
+                a.first_rx,
+                a.evidence.opens,
+                a.evidence.recorded_at,
+                a.evidence.adcs_listed_at,
+                a.captured_by_metadata,
+            )
             for a in result.files
         ],
         capture.capture_replies(paths["reassembled_tcmd_responses"]),

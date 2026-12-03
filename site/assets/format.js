@@ -153,6 +153,7 @@ export function statusWord(status) {
 }
 
 const BASIS = {
+  'capture metadata': 'time recorded in the picture file',
   filename: 'time from the filename',
   'corrected filename': 'time from the filename, corrected',
   'capture log': 'time from the capture log',

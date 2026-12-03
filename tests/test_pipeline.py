@@ -600,6 +600,29 @@ class LongCaptureHeader(unittest.TestCase):
         self.assertEqual(len(_picam_groups(chunks)[30]), len(pk))
 
 
+    def test_a_header_over_two_packets_and_the_satellites_hash(self):
+        plain = picam_file(fake_jpeg(28 * 30, 5))
+        meta = b'{"blob":"camera_capture_v2","epoch_ms":1796188206460,"target":{"x":"' + b"1" * 220 + b'"}}'
+        new = b"START_CAM:" + meta + b"\n" + plain[len(picam.HEADER) :]
+        pk = packets(new)
+        t0 = datetime(2026, 12, 2, tzinfo=UTC)
+        chunks = Chunks([t0 + timedelta(seconds=i) for i in range(len(pk))], [o for o, _ in pk], [d for _, d in pk])
+        e = Evidence("camera/x.img", size=len(new), starts=[t0], sha256={hashlib.sha256(new).hexdigest()})
+        R._flatten_capture_headers({e.path: e}, chunks)
+        claimed: set[int] = set()
+        (a,) = _assemble_picam({e.path: e}, _picam_groups(chunks), chunks, [(t0, e.path)], claimed)
+        self.assertEqual(a.data, plain)
+        self.assertTrue(a.verified)
+        self.assertEqual(a.captured_by_metadata, None)  # captured "after" its first packet here
+        a.first_rx = t0 + timedelta(days=1)
+        self.assertEqual(a.captured_by_metadata.strftime("%Y-%m-%d %H:%M:%S"), "2026-12-02 05:10:06")
+
+    def test_only_a_whole_file_hash_counts(self):
+        sha = "ab" * 32
+        self.assertEqual(R._SHA_RE.search(f'"file_sha256":"{sha}"').group(1), sha)
+        self.assertIsNone(R._SHA_RE.search(f'"chunk_sha256":"{sha}"'))
+
+
 class StillOnBoard(unittest.TestCase):
     """The mission ops list on Pictures: what of a file hasn't come down yet."""
 
