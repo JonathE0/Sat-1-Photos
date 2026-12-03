@@ -3127,6 +3127,7 @@ export function mountJourney(container, options = {}) {
   listen(ref.skipIntro, 'click', () => {
     startBlend();
     lock();
+    if (!frame.narrow) showOrbit(); // not a phone, where the details are a sheet over the Earth
     requestAnimationFrame(() => {
       if (destroyed) return;
       const first = frame.narrow ? ref.barStats : [ref.cycle, ref.tabStats].find((b) => !b.hidden);
@@ -4483,15 +4484,20 @@ export function mountJourney(container, options = {}) {
     }
   }
 
-  // turned on, it starts with Orbit's turn, whatever was up
+  /** Orbit in the viewfinder's place, whatever was up, its turn from the start. */
+  function showOrbit() {
+    if (!state.mapUp) mapPanned = false;
+    orbitHalf = null;
+    state.mapUp = true;
+    if (state.panel) closePanel();
+    paintTabs();
+    syncViewfinder();
+  }
+
+  // turned on, it starts with Orbit's turn
   listen(ref.cycle, 'click', () => {
     const on = !cycleOn;
-    if (on && viewfinderHere()) {
-      if (!state.mapUp) mapPanned = false;
-      orbitHalf = null;
-      state.mapUp = true;
-      if (state.panel) closePanel();
-    }
+    if (on && viewfinderHere()) showOrbit();
     setCycle(on, { remember: true });
     syncViewfinder();
   });
