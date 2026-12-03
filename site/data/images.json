@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:07:57Z",
+ "generated_at": "2026-12-03T09:18:14Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -20,8 +20,8 @@
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": true,
-   "file_size": 13076,
-   "sha256": "12dd468ce72f3509bb65c920980adf3cfc5e289b20beb9cb8474f02a6fe08ded",
+   "file_size": 13255,
+   "sha256": "c742232643d736bb5664c1c733aa9c17e38ef961821b1e5adb892d7a234a215c",
    "sha256_expected": "c742232643d736bb5664c1c733aa9c17e38ef961821b1e5adb892d7a234a215c",
    "captured_at": "2026-12-02T13:31:00Z",
    "capture_date": "2026-12-02",
@@ -110,8 +110,8 @@
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
-   "file_size": 25940,
-   "sha256": "ee0158eb7aa49715c57810c6da564e26fa7a599213bf45002525ff223cce01b5",
+   "file_size": 26117,
+   "sha256": "8997e09eda83518f3342f960e4efdfd056de0ae007eb7d0cf67725bb5fdfe30b",
    "sha256_expected": "8997e09eda83518f3342f960e4efdfd056de0ae007eb7d0cf67725bb5fdfe30b",
    "captured_at": "2026-12-02T05:10:06Z",
    "capture_date": "2026-12-02",
