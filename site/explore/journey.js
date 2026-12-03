@@ -600,8 +600,8 @@ export function mountJourney(container, options = {}) {
     cdistTarget: 3,
     panel: false,
     tab: 'stats', // what the details show: 'stats', or 'pictures' where the viewfinder doesn't show
-    // where the viewfinder shows, the map in its place: how the panel opens, except on a TV
-    mapUp: !opts.tv,
+    // where the viewfinder shows, the map in its place: how the panel opens, a TV's too
+    mapUp: true,
     dockHidden: false, // the whole panel put away
     sponsorsOn: false, // the corner's row shows the sponsors instead of its controls
     dockResume: null, // the tab that was open when it was
@@ -4483,7 +4483,18 @@ export function mountJourney(container, options = {}) {
     }
   }
 
-  listen(ref.cycle, 'click', () => setCycle(!cycleOn, { remember: true }));
+  // turned on, it starts with Orbit's turn, whatever was up
+  listen(ref.cycle, 'click', () => {
+    const on = !cycleOn;
+    if (on && viewfinderHere()) {
+      if (!state.mapUp) mapPanned = false;
+      orbitHalf = null;
+      state.mapUp = true;
+      if (state.panel) closePanel();
+    }
+    setCycle(on, { remember: true });
+    syncViewfinder();
+  });
   // a pointer that moves onto it, not one a panel came up under (that doesn't stop it)
   for (const held of [ref.panel, ref.mapSlot, ref.viewfinderSlot]) {
     listen(held, 'pointermove', () => {
@@ -4526,6 +4537,7 @@ export function mountJourney(container, options = {}) {
     ref.viewfinderSlot.hidden = !photos.some(inCarousel);
     paintTabs();
     viewfinder?.setPhotos(photos);
+    syncCycle(); // opening on Orbit, its turn can only be timed once there's a picture to go on to
     if (webgl) buildPins();
     uiDirty = true;
   }
