@@ -99,6 +99,8 @@ const SITE_ROOT = new URL('../', import.meta.url);
 const MIN_MS = 60_000;
 const DAY_MS = 86_400_000;
 const SPEEDS = [1, 60, 600];
+// the speed box takes any whole number this far either way; below zero time runs backward
+const MAX_SPEED = 1000;
 const STATE_VERSION = 2;
 
 /** Scroll points (fractions of the hold). */
@@ -447,6 +449,14 @@ function template(id, siteRoot) {
         <p class="jy-clock"><span class="jy-clock-main" data-ref="clockMain"></span><span class="jy-clock-sub" data-ref="clockSub"></span></p>
         <div class="jy-speed" role="radiogroup" aria-label="Speed">
           ${SPEEDS.map((s) => `<label><input type="radio" name="jy-speed-${id}" value="${s}"${s === 1 ? ' checked' : ''}><span>${s}\u00d7</span></label>`).join('')}
+        </div>
+        <div class="jy-speed-own">
+          <button type="button" class="jy-dir" data-ref="back" aria-pressed="false" title="Run time backward" aria-label="Run time backward">\u25c0</button>
+          <button type="button" class="jy-dir" data-ref="fwd" aria-pressed="true" title="Run time forward" aria-label="Run time forward">\u25b6</button>
+          <label class="jy-speed-box" title="Any whole number from \u22121000 to 1000; below zero runs backward">
+            <input type="number" data-ref="speedBox" step="1" min="-${MAX_SPEED}" max="${MAX_SPEED}" value="1" inputmode="numeric"
+              aria-label="Speed: any whole number from minus ${MAX_SPEED} to ${MAX_SPEED}, below zero runs time backward"><span aria-hidden="true">\u00d7</span>
+          </label>
         </div>
         <button type="button" class="jy-btn jy-btn-quiet jy-now" data-ref="now">Now</button>
       </div>
@@ -2996,9 +3006,12 @@ export function mountJourney(container, options = {}) {
     ref.now.setAttribute('aria-disabled', String(now));
     ref.now.title = now ? 'Showing now' : 'Live time, 1\u00d7, following the satellite';
     for (const input of ref.time.querySelectorAll('input[type="radio"]')) {
-      const on = Number(input.value) === state.speed;
+      const on = Number(input.value) === Math.abs(state.speed);
       if (input.checked !== on) input.checked = on;
     }
+    if (document.activeElement !== ref.speedBox && ref.speedBox.value !== String(state.speed)) ref.speedBox.value = String(state.speed);
+    ref.back.setAttribute('aria-pressed', String(state.speed < 0));
+    ref.fwd.setAttribute('aria-pressed', String(state.speed > 0));
     const lim = zoomLimits();
     const d = state.follow ? (state.custom ? state.distTarget : lim.def) : state.cdistTarget;
     ref.zoomIn.disabled = state.follow ? d <= lim.min * 1.001 : d <= 1.3 * 1.001;
@@ -3059,13 +3072,29 @@ export function mountJourney(container, options = {}) {
     if (ref.now.getAttribute('aria-disabled') === 'true') return;
     goNow();
   });
-  listen(ref.time, 'change', (e) => {
-    const v = Number(e.target.value);
-    if (!SPEEDS.includes(v)) return;
+  /** Any whole number of times real time, up to MAX_SPEED either way; below zero runs backward. */
+  function setSpeed(v) {
+    if (!Number.isFinite(v)) return;
+    v = clamp(Math.round(v), -MAX_SPEED, MAX_SPEED);
     if (v !== 1) state.live = false;
     state.speed = v;
     uiDirty = true;
+  }
+  listen(ref.time, 'change', (e) => {
+    if (e.target === ref.speedBox) {
+      const raw = ref.speedBox.value.trim();
+      if (raw === '' || !Number.isFinite(Number(raw))) ref.speedBox.value = String(state.speed);
+      else setSpeed(Number(raw));
+      ref.speedBox.value = String(state.speed); // rounded and held within the limits
+      return;
+    }
+    const v = Number(e.target.value);
+    if (!SPEEDS.includes(v)) return;
+    setSpeed(state.speed < 0 ? -v : v); // a preset keeps the direction
   });
+  listen(ref.speedBox, 'keydown', (e) => { if (e.key === 'Enter') ref.speedBox.blur(); });
+  listen(ref.back, 'click', () => setSpeed(-Math.abs(state.speed) || -1));
+  listen(ref.fwd, 'click', () => setSpeed(Math.abs(state.speed) || 1));
 
   // "See all n pictures" counts every picture there is, so it opens Pictures with the dark frames
   // and mostly missing ones shown too (dark=1&missing=1); "See the pictures" opens it as it starts
@@ -3499,7 +3528,7 @@ export function mountJourney(container, options = {}) {
 
     // time
     if (state.live) state.simMs = Date.now();
-    else state.simMs += (now - lastPerf) * state.speed;
+    else state.simMs = Math.max(LAUNCH_MS, state.simMs + (now - lastPerf) * state.speed); // not back past launch
     lastPerf = now;
     const ms = state.simMs;
 
@@ -3721,7 +3750,7 @@ export function mountJourney(container, options = {}) {
       state.live = true;
       state.simMs = Date.now();
     }
-    state.speed = SPEEDS.includes(s.speed) ? s.speed : 1;
+    state.speed = Number.isInteger(s.speed) && Math.abs(s.speed) <= MAX_SPEED ? s.speed : 1;
     if (state.speed !== 1) state.live = false;
     const c = s.camera || {};
     if (c.mode === 'earth') {
@@ -3811,6 +3840,8 @@ export function mountJourney(container, options = {}) {
     if (s && orbit && Math.abs(ms - liveRev.at) > 1000) liveRev = { at: ms, value: orbit.revolutionAt(ms) };
     return {
       speedKmS: s ? s.speedKmS : null,
+      periodMinutes: s && orbit ? orbit.periodMinutes(ms) : null,
+      calgaryTime: calgaryTime(ms).time,
       altKm: s ? s.altKm : null,
       latDeg: s ? s.latDeg : null,
       lonDeg: s ? s.lonDeg : null,

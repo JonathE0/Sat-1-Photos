@@ -90,6 +90,18 @@ function staticItems(facts) {
 /** Live facts: each `make(r)` returns { text, note } or null when its numbers are missing. */
 const LIVE = [
   {
+    // what the headline used to say all the time (journey.css hides that line beside the facts)
+    id: 'live-pass',
+    make(r) {
+      const alt = num(r.altKm);
+      const period = num(r.periodMinutes);
+      if (alt == null || typeof r.placeName !== 'string' || !r.placeName.trim()) return null;
+      const when = r.calgaryTime ? `At ${r.calgaryTime} in Calgary` : r.isLive === false ? 'At the time shown' : 'Right now';
+      const lap = period ? ` It goes once round the Earth every ${Math.round(period)} minutes.` : '';
+      return { text: `${when}, it's passing over ${r.placeName.trim()}, ${fmtInt(alt)} km up.${lap}`, note: 'Worked out from its published orbit' };
+    },
+  },
+  {
     id: 'live-speed',
     make(r) {
       const v = num(r.speedKmS);
