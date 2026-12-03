@@ -165,11 +165,14 @@ class Assembled:
 
     @property
     def sha256(self) -> str:
-        return hashlib.sha256(self.data).hexdigest()
+        """The file's hash; for a newer .img, as it was on board (`head`)."""
+        head = self.head
+        data = self.data if head is None else head + self.data[len(picam.HEADER) :]
+        return hashlib.sha256(data).hexdigest()
 
     @property
     def verified(self) -> bool:
-        return bool(self.have.all()) and (self.sha256 in self.evidence.sha256 or self.head is not None)
+        return bool(self.have.all()) and self.sha256 in self.evidence.sha256
 
     @property
     def head(self) -> bytes | None:
@@ -182,6 +185,12 @@ class Assembled:
             (h for h in self.evidence.heads if hashlib.sha256(h + self.data[plain:]).hexdigest() in self.evidence.sha256),
             None,
         )
+
+    @property
+    def size_on_board(self) -> int:
+        """`size`, with the metadata header at its full length again."""
+        head = self.head or (self.evidence.heads[0] if self.evidence.heads else None)
+        return self.size if head is None else self.size + len(head) - len(picam.HEADER)
 
     @property
     def captured_by_metadata(self) -> datetime | None:

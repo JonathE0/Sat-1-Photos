@@ -179,7 +179,7 @@ def build(paths: dict[str, Path], site: Path, cache_dir: Path, *, log=print, for
                 "completeness": info["completeness"],
                 "pieces_past_gaps": info.get("pieces", 0),
                 "dark": info["dark"],
-                "file_size": a.size,
+                "file_size": a.size_on_board,
                 "sha256": a.sha256,
                 "sha256_expected": sha_expected[-1] if sha_expected else None,
                 "captured_at": _iso(captured_at),

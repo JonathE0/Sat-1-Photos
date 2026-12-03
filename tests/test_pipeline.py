@@ -613,6 +613,8 @@ class LongCaptureHeader(unittest.TestCase):
         (a,) = _assemble_picam({e.path: e}, _picam_groups(chunks), chunks, [(t0, e.path)], claimed)
         self.assertEqual(a.data, plain)
         self.assertTrue(a.verified)
+        # images.json shows the hash and size of the file as it was on board
+        self.assertEqual((a.sha256, a.size_on_board), (hashlib.sha256(new).hexdigest(), len(new)))
         self.assertEqual(a.captured_by_metadata, None)  # captured "after" its first packet here
         a.first_rx = t0 + timedelta(days=1)
         self.assertEqual(a.captured_by_metadata.strftime("%Y-%m-%d %H:%M:%S"), "2026-12-02 05:10:06")
