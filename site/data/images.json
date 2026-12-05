@@ -1,11 +1,160 @@
 {
- "generated_at": "2026-12-03T16:29:58Z",
+ "generated_at": "2026-12-05T18:08:09Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-2026-12-04-203218z",
+   "file": "camera/2026-12/2026-12-04_203218Z.jpg",
+   "camera": "picam",
+   "title": "Dec 4, 2026, 20:32 UTC",
+   "src": "images/2026-12-2026-12-04-203218z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-04-203218z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6499,
+   "sha256": "04944628ef0aa52176a43b48e53060e70c04b4e615691b39ad957adad81a394b",
+   "sha256_expected": "04944628ef0aa52176a43b48e53060e70c04b4e615691b39ad957adad81a394b",
+   "captured_at": "2026-12-04T20:32:18Z",
+   "capture_date": "2026-12-04",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-05T14:00:36Z",
+    "last": "2026-12-05T14:21:17Z",
+    "packets": 206
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 75.8434,
+    "lon": 62.9362,
+    "alt_km": 503.3,
+    "place": "Arkhangelsk Oblast, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -36.0,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -14.3,
+    "tle_epoch": "2026-12-03T04:41:35Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-04-190036z",
+   "file": "camera/2026-12/2026-12-04_190036Z.jpg",
+   "camera": "picam",
+   "title": "Dec 4, 2026, 19:00 UTC",
+   "src": "images/2026-12-2026-12-04-190036z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-04-190036z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "7,928 of 7,955 bytes arrived, but byte 7,928 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 7955,
+   "sha256": "fb4a1a249453967ae4394992f30775e5ab7040945d4791a0d1c98409a9926e25",
+   "sha256_expected": "5e72f2a908e707abb734cb968f186783b0b09bb6e4c59557f48d5f3511f1c5d0",
+   "captured_at": "2026-12-04T19:00:36Z",
+   "capture_date": "2026-12-04",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-05T10:40:46Z",
+    "last": "2026-12-05T10:46:35Z",
+    "packets": 253
+   },
+   "still_on_board": {
+    "bytes": [
+     7928,
+     7955
+    ],
+    "byte_ranges": [
+     [
+      7928,
+      7955
+     ]
+    ],
+    "byte_range_count": 1,
+    "last_try": "2026-12-05T10:33:18Z",
+    "last_packet": "2026-12-05T10:46:35Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 65.9298,
+    "lon": 71.9055,
+    "alt_km": 501.1,
+    "place": "Yamalo-Nenets Autonomous Okrug, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -46.4,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -24.7,
+    "tle_epoch": "2026-12-03T04:41:35Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-04-185836z",
+   "file": "camera/2026-12/2026-12-04_185836Z.jpg",
+   "camera": "picam",
+   "title": "Dec 4, 2026, 18:58 UTC",
+   "src": "images/2026-12-2026-12-04-185836z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-04-185836z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 8235,
+   "sha256": "510c7e9782912cdb898b602ccb42c787a7a8452e66cc1fc3c76c6ad90d584168",
+   "sha256_expected": "510c7e9782912cdb898b602ccb42c787a7a8452e66cc1fc3c76c6ad90d584168",
+   "captured_at": "2026-12-04T18:58:36Z",
+   "capture_date": "2026-12-04",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-05T08:50:57Z",
+    "last": "2026-12-05T10:26:20Z",
+    "packets": 768
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 72.9909,
+    "lon": 80.552,
+    "alt_km": 502.7,
+    "place": "Krasnoyarsk Krai, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -39.1,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -17.4,
+    "tle_epoch": "2026-12-03T04:41:35Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-2026-12-02-133100-47f08a",
    "file": "camera/2026-12/2026-12-02_133100.img",
