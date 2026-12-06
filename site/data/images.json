@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:08:09Z",
+ "generated_at": "2026-12-06T00:13:40Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -37,8 +37,8 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 75.8434,
-    "lon": 62.9362,
+    "lat": 75.8569,
+    "lon": 62.9707,
     "alt_km": 503.3,
     "place": "Arkhangelsk Oblast, Russia",
     "ground_sunlit": false,
@@ -46,7 +46,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -14.3,
-    "tle_epoch": "2026-12-03T04:41:35Z",
+    "tle_epoch": "2026-12-04T12:12:42Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -96,16 +96,16 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 65.9298,
-    "lon": 71.9055,
-    "alt_km": 501.1,
+    "lat": 65.9446,
+    "lon": 71.9179,
+    "alt_km": 501.0,
     "place": "Yamalo-Nenets Autonomous Okrug, Russia",
     "ground_sunlit": false,
     "sun_elevation_deg": -46.4,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -24.7,
-    "tle_epoch": "2026-12-03T04:41:35Z",
+    "tle_epoch": "2026-12-04T12:12:42Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -141,8 +141,8 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 72.9909,
-    "lon": 80.552,
+    "lat": 73.005,
+    "lon": 80.5761,
     "alt_km": 502.7,
     "place": "Krasnoyarsk Krai, Russia",
     "ground_sunlit": false,
@@ -150,7 +150,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -17.4,
-    "tle_epoch": "2026-12-03T04:41:35Z",
+    "tle_epoch": "2026-12-04T12:12:42Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
