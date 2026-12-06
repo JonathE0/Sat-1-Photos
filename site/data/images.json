@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:13:40Z",
+ "generated_at": "2026-12-06T22:29:55Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -52,6 +52,110 @@
    "unnamed": false
   },
   {
+   "id": "2026-12-2026-12-04-190236z",
+   "file": "camera/2026-12/2026-12-04_190236Z.jpg",
+   "camera": "picam",
+   "title": "Dec 4, 2026, 19:02 UTC",
+   "src": "images/2026-12-2026-12-04-190236z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-04-190236z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 7704,
+   "sha256": "208a1e66eb0003216468ca589d1a3c059454417d60da3ffa2e4f05daf6738421",
+   "sha256_expected": "2b13bef6a603cf9fbcabfda68c0847c1a4079e0976bfbf11a7570f115218af59",
+   "captured_at": "2026-12-04T19:02:36Z",
+   "capture_date": "2026-12-04",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-06T21:24:47Z",
+    "last": "2026-12-06T21:28:11Z",
+    "packets": 41
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 58.6319,
+    "lon": 66.842,
+    "alt_km": 499.1,
+    "place": "Tyumen Oblast, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -53.5,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -31.9,
+    "tle_epoch": "2026-12-04T12:12:42Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-04-190136z",
+   "file": "camera/2026-12/2026-12-04_190136Z.jpg",
+   "camera": "picam",
+   "title": "Dec 4, 2026, 19:01 UTC",
+   "src": "images/2026-12-2026-12-04-190136z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-04-190136z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked. The start of the file never arrived, so the camera's standard JPEG header (the same in every one of these files) was put in its place.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 7928,
+   "sha256": "fc3b000d743130f3261777f90c2ac30a40e5c50cac402c1010122cfe0ffdb409",
+   "sha256_expected": "eda05bf4ceaa255360d95191e87d071258b654f324a9ed234f611ea511509e49",
+   "captured_at": "2026-12-04T19:01:36Z",
+   "capture_date": "2026-12-04",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-06T21:24:47Z",
+    "last": "2026-12-06T21:24:59Z",
+    "packets": 39
+   },
+   "still_on_board": {
+    "bytes": [
+     7538,
+     7928
+    ],
+    "byte_ranges": [
+     [
+      585,
+      975
+     ]
+    ],
+    "byte_range_count": 1,
+    "last_try": "2026-12-06T21:24:47Z",
+    "last_packet": "2026-12-06T21:24:59Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 62.308,
+    "lon": 69.1023,
+    "alt_km": 500.1,
+    "place": "Khanty-Mansiysk Autonomous Okrug – Ugra, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -49.9,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -28.3,
+    "tle_epoch": "2026-12-04T12:12:42Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
    "id": "2026-12-2026-12-04-190036z",
    "file": "camera/2026-12/2026-12-04_190036Z.jpg",
    "camera": "picam",
@@ -60,40 +164,26 @@
    "thumb": "images/thumbs/2026-12-2026-12-04-190036z.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "7,928 of 7,955 bytes arrived, but byte 7,928 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 7955,
-   "sha256": "fb4a1a249453967ae4394992f30775e5ab7040945d4791a0d1c98409a9926e25",
+   "sha256": "5e72f2a908e707abb734cb968f186783b0b09bb6e4c59557f48d5f3511f1c5d0",
    "sha256_expected": "5e72f2a908e707abb734cb968f186783b0b09bb6e4c59557f48d5f3511f1c5d0",
    "captured_at": "2026-12-04T19:00:36Z",
    "capture_date": "2026-12-04",
-   "capture_basis": "filename",
+   "capture_basis": "capture metadata",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
-    "first": "2026-12-05T10:40:46Z",
-    "last": "2026-12-05T10:46:35Z",
-    "packets": 253
+    "first": "2026-12-05T10:23:58Z",
+    "last": "2026-12-05T10:46:34Z",
+    "packets": 467
    },
-   "still_on_board": {
-    "bytes": [
-     7928,
-     7955
-    ],
-    "byte_ranges": [
-     [
-      7928,
-      7955
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-12-05T10:33:18Z",
-    "last_packet": "2026-12-05T10:46:35Z"
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 65.9446,
@@ -4630,6 +4720,56 @@
     "byte_range_count": 5,
     "last_try": "2026-11-30T07:29:09Z",
     "last_packet": "2026-11-30T07:29:55Z"
+   }
+  },
+  {
+   "file": "camera/2026-12/2026-12-04_203518Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture",
+   "still_on_board": {
+    "bytes": [
+     7215,
+     7227
+    ],
+    "byte_ranges": [
+     [
+      7215,
+      7227
+     ]
+    ],
+    "byte_range_count": 1,
+    "last_try": "2026-12-06T21:28:17Z",
+    "last_packet": "2026-12-06T21:33:42Z"
+   }
+  },
+  {
+   "file": "camera/2026-12/2026-12-04_221111Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture",
+   "still_on_board": {
+    "bytes": [
+     5669,
+     7424
+    ],
+    "byte_ranges": [
+     [
+      0,
+      195
+     ],
+     [
+      2145,
+      2340
+     ],
+     [
+      4485,
+      4875
+     ],
+     [
+      5460,
+      6435
+     ]
+    ],
+    "byte_range_count": 4,
+    "last_try": "2026-12-06T21:34:01Z",
+    "last_packet": "2026-12-06T21:34:21Z"
    }
   },
   {
