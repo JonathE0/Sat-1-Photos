@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:30:07Z",
+ "generated_at": "2026-12-07T02:30:01Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -150,26 +150,44 @@
    "thumb": "images/thumbs/2026-12-2026-12-05-043008z.jpg",
    "width": 640,
    "height": 480,
-   "status": "verified",
-   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
-   "completeness": 1.0,
+   "status": "partial",
+   "status_note": "5,460 of 6,977 bytes arrived, but byte 1,755 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.1333,
    "pieces_past_gaps": 0,
    "dark": true,
    "file_size": 6977,
-   "sha256": "ecb6a72c3026f249821764abc135a19c2451762afa189981191d71300225dc1d",
+   "sha256": "3d5fb3a7f20f4ab2f51fe7f15ceffa0c8e60a6435cde93aea128cf3af86e3900",
    "sha256_expected": "ecb6a72c3026f249821764abc135a19c2451762afa189981191d71300225dc1d",
    "captured_at": "2026-12-05T04:30:08Z",
    "capture_date": "2026-12-05",
-   "capture_basis": "capture metadata",
+   "capture_basis": "filename",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
-    "first": "2026-12-06T23:08:24Z",
-    "last": "2026-12-06T23:08:45Z",
-    "packets": 41
+    "first": "2026-12-06T23:08:29Z",
+    "last": "2026-12-07T01:33:13Z",
+    "packets": 32
    },
-   "still_on_board": null,
+   "still_on_board": {
+    "bytes": [
+     5460,
+     6977
+    ],
+    "byte_ranges": [
+     [
+      1755,
+      3120
+     ],
+     [
+      6825,
+      6977
+     ]
+    ],
+    "byte_range_count": 2,
+    "last_try": "2026-12-06T23:08:44Z",
+    "last_packet": "2026-12-07T01:33:13Z"
+   },
    "full_copy": false,
    "position": {
     "lat": 57.882,
