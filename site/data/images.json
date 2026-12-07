@@ -1,11 +1,56 @@
 {
- "generated_at": "2026-12-07T02:30:01Z",
+ "generated_at": "2026-12-07T18:30:03Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-2026-12-07-065740z",
+   "file": "camera/2026-12/2026-12-07_065740Z.jpg",
+   "camera": "picam",
+   "title": "Dec 7, 2026, 06:57 UTC",
+   "src": "images/2026-12-2026-12-07-065740z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-07-065740z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 8994,
+   "sha256": "2200cbbfd88c573e4bd59f3430559c791467ecc474f4d34ed78a800f2f39be0c",
+   "sha256_expected": "2200cbbfd88c573e4bd59f3430559c791467ecc474f4d34ed78a800f2f39be0c",
+   "captured_at": "2026-12-07T06:57:41Z",
+   "capture_date": "2026-12-07",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-07T08:08:27Z",
+    "last": "2026-12-07T08:09:46Z",
+    "packets": 48
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 51.1096,
+    "lon": -114.9413,
+    "alt_km": 496.7,
+    "place": "Alberta, Canada",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -60.8,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -39.1,
+    "tle_epoch": "2026-12-05T16:34:42Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-2026-12-05-091452z",
    "file": "camera/2026-12/2026-12-05_091452Z.jpg",
