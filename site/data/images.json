@@ -1,11 +1,146 @@
 {
- "generated_at": "2026-12-07T18:30:03Z",
+ "generated_at": "2026-12-09T00:29:58Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-2026-12-08-182750z",
+   "file": "camera/2026-12/2026-12-08_182750Z.jpg",
+   "camera": "picam",
+   "title": "Dec 8, 2026, 18:27 UTC",
+   "src": "images/2026-12-2026-12-08-182750z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-08-182750z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 24070,
+   "sha256": "ae1f549d29d791cc5d92476cda2a1efb90c1a713c0d18f9edb3d5a60fbe2ced2",
+   "sha256_expected": "ae1f549d29d791cc5d92476cda2a1efb90c1a713c0d18f9edb3d5a60fbe2ced2",
+   "captured_at": "2026-12-08T18:27:51Z",
+   "capture_date": "2026-12-08",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-08T22:18:12Z",
+    "last": "2026-12-08T22:27:37Z",
+    "packets": 733
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": -40.9879,
+    "lon": -110.2481,
+    "alt_km": 515.6,
+    "place": "South Pacific Ocean",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 69.5,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 91.9,
+    "tle_epoch": "2026-12-07T15:51:18Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-08-182715z",
+   "file": "camera/2026-12/2026-12-08_182715Z.jpg",
+   "camera": "picam",
+   "title": "Dec 8, 2026, 18:27 UTC",
+   "src": "images/2026-12-2026-12-08-182715z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-08-182715z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 22810,
+   "sha256": "376e415602e1582c619800f1f4dcfcbca0e2532765c873ae56fe82bdbb38d61e",
+   "sha256_expected": "376e415602e1582c619800f1f4dcfcbca0e2532765c873ae56fe82bdbb38d61e",
+   "captured_at": "2026-12-08T18:27:16Z",
+   "capture_date": "2026-12-08",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-08T22:15:42Z",
+    "last": "2026-12-08T22:20:08Z",
+    "packets": 458
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": -43.17,
+    "lon": -109.5881,
+    "alt_km": 516.5,
+    "place": "South Pacific Ocean",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 67.7,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 90.2,
+    "tle_epoch": "2026-12-07T15:51:18Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-08-182640z",
+   "file": "camera/2026-12/2026-12-08_182640Z.jpg",
+   "camera": "picam",
+   "title": "Dec 8, 2026, 18:26 UTC",
+   "src": "images/2026-12-2026-12-08-182640z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-08-182640z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 21522,
+   "sha256": "39be498c3a8c68eb1842bc4ddbd151f548dd44a2946164ea1462e48ca3ba352e",
+   "sha256_expected": "39be498c3a8c68eb1842bc4ddbd151f548dd44a2946164ea1462e48ca3ba352e",
+   "captured_at": "2026-12-08T18:26:41Z",
+   "capture_date": "2026-12-08",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-08T20:44:09Z",
+    "last": "2026-12-08T22:15:43Z",
+    "packets": 144
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": -45.3485,
+    "lon": -108.8903,
+    "alt_km": 517.4,
+    "place": "South Pacific Ocean",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 65.9,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 88.4,
+    "tle_epoch": "2026-12-07T15:51:18Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-2026-12-07-065740z",
    "file": "camera/2026-12/2026-12-07_065740Z.jpg",
