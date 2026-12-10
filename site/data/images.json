@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:29:48Z",
+ "generated_at": "2026-12-10T16:29:40Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -2674,12 +2674,12 @@
    "width": 640,
    "height": 480,
    "status": "truncated",
-   "status_note": "The capture was cut short on board: the file holds only lines 0–249 of the 659 the camera announced (then it skips to line 500), and 213 of those arrived.",
-   "completeness": 0.1,
+   "status_note": "The capture was cut short on board: the file holds only lines 0–249 of the 659 the camera announced (then it skips to line 500). This copy is bit-exact: it matches the sha256 the satellite sent.",
+   "completeness": 0.3667,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 17151,
-   "sha256": "45d9c45f56751e01cd3f27d44e4db53b58657d240ae0059ad600f6d0ae91f7b7",
+   "sha256": "e1ed69eb068a3915030a0f8b50ca02224e997e6df00d6509e80473ac5782bf15",
    "sha256_expected": "e1ed69eb068a3915030a0f8b50ca02224e997e6df00d6509e80473ac5782bf15",
    "captured_at": "2026-10-31T12:48:02Z",
    "capture_date": "2026-10-31",
@@ -2689,96 +2689,10 @@
    },
    "downlink": {
     "first": "2026-11-01T02:03:37Z",
-    "last": "2026-11-01T02:05:18Z",
-    "packets": 87
+    "last": "2026-12-10T14:58:05Z",
+    "packets": 471
    },
-   "still_on_board": {
-    "bytes": [
-     15006,
-     17151
-    ],
-    "byte_ranges": [
-     [
-      6045,
-      6435
-     ],
-     [
-      7215,
-      7410
-     ],
-     [
-      7605,
-      7800
-     ],
-     [
-      7995,
-      8190
-     ],
-     [
-      10335,
-      10530
-     ],
-     [
-      12090,
-      12480
-     ],
-     [
-      13065,
-      13455
-     ],
-     [
-      13650,
-      13845
-     ]
-    ],
-    "byte_range_count": 8,
-    "last_try": "2026-11-01T02:04:46Z",
-    "last_packet": "2026-11-01T02:05:18Z",
-    "lines": [
-     213,
-     255,
-     659
-    ],
-    "line_ranges": [
-     [
-      90,
-      95
-     ],
-     [
-      107,
-      110
-     ],
-     [
-      113,
-      116
-     ],
-     [
-      119,
-      121
-     ],
-     [
-      154,
-      156
-     ],
-     [
-      180,
-      185
-     ],
-     [
-      194,
-      200
-     ],
-     [
-      203,
-      206
-     ],
-     [
-      250,
-      254
-     ]
-    ],
-    "line_range_count": 9
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": -54.5759,
@@ -5027,37 +4941,6 @@
   {
    "file": "camera/2026-11-10_014213Z.img",
    "reason": "not enough of the file arrived to show any of the picture"
-  },
-  {
-   "file": "camera/unnamed_2026-12-10_0293.img",
-   "reason": "not enough of the file arrived to show any of the picture",
-   "still_on_board": {
-    "bytes": [
-     390,
-     44231
-    ],
-    "byte_ranges": [
-     [
-      390,
-      44231
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": null,
-    "last_packet": "2026-12-10T14:55:27Z",
-    "lines": [
-     5,
-     659,
-     659
-    ],
-    "line_ranges": [
-     [
-      5,
-      658
-     ]
-    ],
-    "line_range_count": 1
-   }
   },
   {
    "file": "camera/2026-10-16.img",
