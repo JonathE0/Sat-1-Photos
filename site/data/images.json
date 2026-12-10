@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:29:40Z",
+ "generated_at": "2026-12-10T17:29:43Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -77,7 +77,7 @@
    "downlink": {
     "first": "2026-12-08T22:15:42Z",
     "last": "2026-12-08T22:20:08Z",
-    "packets": 458
+    "packets": 459
    },
    "still_on_board": null,
    "full_copy": false,
@@ -300,9 +300,9 @@
     "correction_s": 0.0
    },
    "downlink": {
-    "first": "2026-12-06T22:59:13Z",
+    "first": "2026-12-06T22:59:12Z",
     "last": "2026-12-06T23:01:02Z",
-    "packets": 138
+    "packets": 141
    },
    "still_on_board": null,
    "full_copy": false,
@@ -496,6 +496,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -25.7,
+    "tle_epoch": "2026-12-04T12:12:42Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-05-011805z",
+   "file": "camera/2026-12/2026-12-05_011805Z.jpg",
+   "camera": "picam",
+   "title": "Dec 5, 2026, 01:18 UTC",
+   "src": "images/2026-12-2026-12-05-011805z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-05-011805z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6179,
+   "sha256": "be7bda6f11f7bab40e0b4861ee14e81c691e11c4cfaaaff5d73abe23b36ba18a",
+   "sha256_expected": "be7bda6f11f7bab40e0b4861ee14e81c691e11c4cfaaaff5d73abe23b36ba18a",
+   "captured_at": "2026-12-05T01:18:05Z",
+   "capture_date": "2026-12-05",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-10T16:28:22Z",
+    "last": "2026-12-10T16:29:23Z",
+    "packets": 158
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 68.5892,
+    "lon": -20.0461,
+    "alt_km": 501.6,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -43.7,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -22.1,
     "tle_epoch": "2026-12-04T12:12:42Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -952,6 +997,51 @@
    "unnamed": false
   },
   {
+   "id": "2026-12-2026-12-01-051006-d5a001",
+   "file": "camera/2026-12/2026-12-01_051006.jpg",
+   "camera": "picam",
+   "title": "Dec 2, 2026, 05:10 UTC",
+   "src": "images/2026-12-2026-12-01-051006-d5a001.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-01-051006-d5a001.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 11218,
+   "sha256": "dbe149304a7f469022bcfaf3f3e8b0e07665779b5b3fa4e2e59d5d4340168666",
+   "sha256_expected": "dbe149304a7f469022bcfaf3f3e8b0e07665779b5b3fa4e2e59d5d4340168666",
+   "captured_at": "2026-12-02T05:10:06Z",
+   "capture_date": "2026-12-02",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-10T16:29:02Z",
+    "last": "2026-12-10T16:31:23Z",
+    "packets": 294
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 26.0395,
+    "lon": 79.1574,
+    "alt_km": 501.1,
+    "place": "Uttar Pradesh, India",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 38.0,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 60.2,
+    "tle_epoch": "2026-12-01T03:50:18Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
    "id": "2026-11-2026-11-29-081305z",
    "file": "camera/2026-11/2026-11-29_081305Z.jpg",
    "camera": "picam",
@@ -1022,7 +1112,7 @@
    "downlink": {
     "first": "2026-11-30T07:25:31Z",
     "last": "2026-12-10T10:14:00Z",
-    "packets": 105
+    "packets": 113
    },
    "still_on_board": null,
    "full_copy": false,
