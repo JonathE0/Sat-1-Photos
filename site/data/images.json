@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:29:51Z",
+ "generated_at": "2026-12-10T11:29:49Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -285,24 +285,24 @@
    "thumb": "images/thumbs/2026-12-2026-12-05-091152z.jpg",
    "width": 640,
    "height": 480,
-   "status": "complete",
-   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 6291,
-   "sha256": "1b48c25594960bd0f81edfcb7fda825eb8beb8ca449deb0a43111f54556e8b36",
+   "sha256": "ba3634e89cc0c429e61c1f589a39551d33c5a6e04b31e4bde5938862b2cfd703",
    "sha256_expected": "ba3634e89cc0c429e61c1f589a39551d33c5a6e04b31e4bde5938862b2cfd703",
    "captured_at": "2026-12-05T09:11:52Z",
    "capture_date": "2026-12-05",
-   "capture_basis": "filename",
+   "capture_basis": "capture metadata",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
-    "first": "2026-12-06T22:59:12Z",
+    "first": "2026-12-06T22:59:13Z",
     "last": "2026-12-06T23:01:02Z",
-    "packets": 137
+    "packets": 138
    },
    "still_on_board": null,
    "full_copy": false,
@@ -376,12 +376,12 @@
    "width": 640,
    "height": 480,
    "status": "complete",
-   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked. The start of the file never arrived, so the camera's standard JPEG header (the same in every one of these files) was put in its place.",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 9804,
-   "sha256": "9b0edd7e5a20ec2870b1249c3bc8ce50af2ea5d49d0e30e8f228eb7029cb716b",
+   "sha256": "96ef6efe580e0f400c2e060e696ab25e479570ea64145bf39479e0f49490de51",
    "sha256_expected": "5869cfb7dcb32a37d1e87df116f519b85f76609c3c9627e0a19a3724b73e591b",
    "captured_at": "2026-12-05T04:29:08Z",
    "capture_date": "2026-12-05",
@@ -392,23 +392,9 @@
    "downlink": {
     "first": "2026-12-06T23:06:28Z",
     "last": "2026-12-10T08:41:42Z",
-    "packets": 311
+    "packets": 323
    },
-   "still_on_board": {
-    "bytes": [
-     9414,
-     9804
-    ],
-    "byte_ranges": [
-     [
-      195,
-      585
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-12-10T08:40:59Z",
-    "last_packet": "2026-12-10T08:41:42Z"
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 61.5647,
@@ -479,40 +465,26 @@
    "thumb": "images/thumbs/2026-12-2026-12-05-011905z.jpg",
    "width": 640,
    "height": 480,
-   "status": "complete",
-   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked. The start of the file never arrived, so the camera's standard JPEG header (the same in every one of these files) was put in its place.",
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 7047,
-   "sha256": "9609f22f27585eaf045e67f23c9a0d361f15cebb11d6d8a214f1fd998381ddc0",
+   "sha256": "2db8f191eee5fb4f1f30e8d990dee45840fbe1a0bdccd82e7b6088c18d5f2da8",
    "sha256_expected": "2db8f191eee5fb4f1f30e8d990dee45840fbe1a0bdccd82e7b6088c18d5f2da8",
    "captured_at": "2026-12-05T01:19:05Z",
    "capture_date": "2026-12-05",
-   "capture_basis": "filename",
+   "capture_basis": "capture metadata",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-06T22:58:27Z",
-    "last": "2026-12-06T22:58:54Z",
-    "packets": 70
+    "last": "2026-12-06T22:59:02Z",
+    "packets": 77
    },
-   "still_on_board": {
-    "bytes": [
-     6657,
-     7047
-    ],
-    "byte_ranges": [
-     [
-      195,
-      585
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-12-06T22:58:43Z",
-    "last_packet": "2026-12-06T22:58:54Z"
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 64.9935,
@@ -542,9 +514,9 @@
    "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
-   "dark": false,
+   "dark": true,
    "file_size": 7424,
-   "sha256": "3078f015bd8c04d2223266805bdfdcf0921be826872975be2651897776e5298c",
+   "sha256": "d62f7923ceba500745396924a7e07c221d17d85cca1cfd1e22db05404533e565",
    "sha256_expected": "57f2f33ef2cccd40455c74dcc6ba08d302f14cec22d4c2434ec28d5da0c4b9de",
    "captured_at": "2026-12-04T22:11:11Z",
    "capture_date": "2026-12-04",
@@ -553,9 +525,9 @@
     "correction_s": 0.0
    },
    "downlink": {
-    "first": "2026-12-06T21:33:29Z",
+    "first": "2026-12-06T21:32:16Z",
     "last": "2026-12-10T08:42:48Z",
-    "packets": 107
+    "packets": 106
    },
    "still_on_board": null,
    "full_copy": false,
@@ -599,8 +571,8 @@
    },
    "downlink": {
     "first": "2026-12-10T08:41:41Z",
-    "last": "2026-12-10T08:43:32Z",
-    "packets": 124
+    "last": "2026-12-10T10:11:26Z",
+    "packets": 128
    },
    "still_on_board": null,
    "full_copy": false,
@@ -679,7 +651,7 @@
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 7704,
-   "sha256": "2c78eeb22919049eb84430dd50ee88f374ef8754d996e4d6fb9edcb76029c7f5",
+   "sha256": "208a1e66eb0003216468ca589d1a3c059454417d60da3ffa2e4f05daf6738421",
    "sha256_expected": "2b13bef6a603cf9fbcabfda68c0847c1a4079e0976bfbf11a7570f115218af59",
    "captured_at": "2026-12-04T19:02:36Z",
    "capture_date": "2026-12-04",
@@ -718,40 +690,26 @@
    "thumb": "images/thumbs/2026-12-2026-12-04-190136z.jpg",
    "width": 640,
    "height": 480,
-   "status": "complete",
-   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked. The start of the file never arrived, so the camera's standard JPEG header (the same in every one of these files) was put in its place.",
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 7928,
-   "sha256": "9194b699ce54f5da5f04454db97950acabe17e67a6cba250731a192189ae9af1",
+   "sha256": "eda05bf4ceaa255360d95191e87d071258b654f324a9ed234f611ea511509e49",
    "sha256_expected": "eda05bf4ceaa255360d95191e87d071258b654f324a9ed234f611ea511509e49",
    "captured_at": "2026-12-04T19:01:36Z",
    "capture_date": "2026-12-04",
-   "capture_basis": "filename",
+   "capture_basis": "capture metadata",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-06T21:24:47Z",
-    "last": "2026-12-06T21:25:31Z",
-    "packets": 39
+    "last": "2026-12-10T10:12:57Z",
+    "packets": 234
    },
-   "still_on_board": {
-    "bytes": [
-     7538,
-     7928
-    ],
-    "byte_ranges": [
-     [
-      585,
-      975
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-12-06T21:24:47Z",
-    "last_packet": "2026-12-06T21:25:31Z"
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 62.308,
@@ -1033,6 +991,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -26.5,
+    "tle_epoch": "2026-11-28T11:13:24Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-11-2026-11-29-080943z",
+   "file": "camera/2026-11/2026-11-29_080943Z.jpg",
+   "camera": "picam",
+   "title": "Nov 29, 2026, 08:09 UTC",
+   "src": "images/2026-11-2026-11-29-080943z.jpg",
+   "thumb": "images/thumbs/2026-11-2026-11-29-080943z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6095,
+   "sha256": "8e1e654ce4b09ffc7ce70f0527bf0a0ad1ba6738ea2883342aceca0330c12642",
+   "sha256_expected": "8e1e654ce4b09ffc7ce70f0527bf0a0ad1ba6738ea2883342aceca0330c12642",
+   "captured_at": "2026-11-29T08:09:43Z",
+   "capture_date": "2026-11-29",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-11-30T07:25:31Z",
+    "last": "2026-12-10T10:14:00Z",
+    "packets": 105
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 75.1338,
+    "lon": -113.0936,
+    "alt_km": 504.9,
+    "place": "Northwest Territories, Canada",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -36.0,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -14.2,
     "tle_epoch": "2026-11-28T11:13:24Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -2220,13 +2223,13 @@
    "thumb": "images/thumbs/2026-11-05-164230z.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "76 of 202 lines arrived, but line 37 did not, and the camera's JPEGs can't be decoded past a gap: the picture is shown down to it. The JPEG header was restored from the camera's standard header, which every complete capture shares.",
-   "completeness": 0.1,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": true,
    "file_size": 13612,
-   "sha256": "b7b5bcd4df6958826a3f3cc21031b8404a7bf143d468c7c756f2cbf580324a2c",
+   "sha256": "1354cb7d4d07b5072ce28e4985e0f9233c130b1049d6b2a68f8ed970918c6a60",
    "sha256_expected": "1354cb7d4d07b5072ce28e4985e0f9233c130b1049d6b2a68f8ed970918c6a60",
    "captured_at": "2026-11-05T16:42:30Z",
    "capture_date": "2026-11-05",
@@ -2236,84 +2239,10 @@
    },
    "downlink": {
     "first": "2026-11-08T03:12:44Z",
-    "last": "2026-11-08T03:17:00Z",
-    "packets": 30
+    "last": "2026-12-10T10:15:30Z",
+    "packets": 240
    },
-   "still_on_board": {
-    "bytes": [
-     5617,
-     13612
-    ],
-    "byte_ranges": [
-     [
-      195,
-      390
-     ],
-     [
-      2535,
-      2925
-     ],
-     [
-      4095,
-      6045
-     ],
-     [
-      6630,
-      7215
-     ],
-     [
-      7410,
-      7800
-     ],
-     [
-      8385,
-      10530
-     ],
-     [
-      11115,
-      13455
-     ]
-    ],
-    "byte_range_count": 7,
-    "last_try": "2026-11-08T03:14:41Z",
-    "last_packet": "2026-11-08T03:17:00Z",
-    "lines": [
-     76,
-     202,
-     202
-    ],
-    "line_ranges": [
-     [
-      2,
-      5
-     ],
-     [
-      37,
-      43
-     ],
-     [
-      60,
-      89
-     ],
-     [
-      98,
-      107
-     ],
-     [
-      110,
-      116
-     ],
-     [
-      125,
-      156
-     ],
-     [
-      165,
-      200
-     ]
-    ],
-    "line_range_count": 7
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 82.3135,
@@ -2685,6 +2614,51 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 3.3,
+    "tle_epoch": "2026-10-31T05:27:57Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-10-31-134855z",
+   "file": "camera/2026-10-31_134855Z.img",
+   "camera": "picam",
+   "title": "Oct 31, 2026, 13:48 UTC",
+   "src": "images/2026-10-31-134855z.jpg",
+   "thumb": "images/thumbs/2026-10-31-134855z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 26007,
+   "sha256": "12a6e26076fd6bf8ac2d2787e4544c300199ad51b685393f0556c87488468c85",
+   "sha256_expected": "12a6e26076fd6bf8ac2d2787e4544c300199ad51b685393f0556c87488468c85",
+   "captured_at": "2026-10-31T13:48:55Z",
+   "capture_date": "2026-10-31",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-11-01T04:05:13Z",
+    "last": "2026-12-10T10:18:27Z",
+    "packets": 619
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 71.7642,
+    "lon": 156.1298,
+    "alt_km": 512.1,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -32.3,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -10.4,
     "tle_epoch": "2026-10-31T05:27:57Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -5051,37 +5025,6 @@
    }
   },
   {
-   "file": "camera/2026-10-31_134855Z.img",
-   "reason": "not enough of the file arrived to show any of the picture",
-   "still_on_board": {
-    "bytes": [
-     25032,
-     26007
-    ],
-    "byte_ranges": [
-     [
-      1170,
-      2145
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-11-02T05:20:29Z",
-    "last_packet": "2026-11-02T05:21:03Z",
-    "lines": [
-     372,
-     387,
-     387
-    ],
-    "line_ranges": [
-     [
-      17,
-      31
-     ]
-    ],
-    "line_range_count": 1
-   }
-  },
-  {
    "file": "camera/2026-11-10_014213Z.img",
    "reason": "not enough of the file arrived to show any of the picture"
   },
@@ -5299,37 +5242,6 @@
   {
    "file": "camera/2026-11-03_012100Z.img",
    "reason": "the capture failed on board: the file holds no picture"
-  },
-  {
-   "file": "camera/2026-11/2026-11-29_080943Z.jpg",
-   "reason": "not enough of the file arrived to show any of the picture",
-   "still_on_board": {
-    "bytes": [
-     2925,
-     6095
-    ],
-    "byte_ranges": [
-     [
-      2145,
-      2730
-     ],
-     [
-      2925,
-      3120
-     ],
-     [
-      3315,
-      3900
-     ],
-     [
-      4290,
-      6095
-     ]
-    ],
-    "byte_range_count": 4,
-    "last_try": "2026-11-30T07:29:09Z",
-    "last_packet": "2026-11-30T07:34:12Z"
-   }
   },
   {
    "file": "camera/2026-12/2026-12-04_203518Z.jpg",
