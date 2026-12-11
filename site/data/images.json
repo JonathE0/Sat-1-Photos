@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:29:56Z",
+ "generated_at": "2026-12-11T23:29:50Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -347,7 +347,7 @@
    "downlink": {
     "first": "2026-12-11T09:56:11Z",
     "last": "2026-12-11T09:57:29Z",
-    "packets": 92
+    "packets": 93
    },
    "still_on_board": null,
    "full_copy": false,
@@ -1005,44 +1005,26 @@
    "thumb": "images/thumbs/2026-12-2026-12-04-185936z.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "1,993 of 7,843 bytes arrived, but byte 1,560 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
-   "completeness": 0.0667,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 7843,
-   "sha256": "1e8762ae20b9049fb89e827a907ce44a3d49a271e5b4cd225e8deb31a8838461",
+   "sha256": "f7c25584af8c57553ec02c3bca5c47279d27f59b3f345d1f314edd422cd1840a",
    "sha256_expected": "f7c25584af8c57553ec02c3bca5c47279d27f59b3f345d1f314edd422cd1840a",
    "captured_at": "2026-12-04T18:59:36Z",
    "capture_date": "2026-12-04",
-   "capture_basis": "filename",
+   "capture_basis": "capture metadata",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-10T21:41:49Z",
-    "last": "2026-12-10T23:07:06Z",
-    "packets": 21
+    "last": "2026-12-11T22:46:26Z",
+    "packets": 93
    },
-   "still_on_board": {
-    "bytes": [
-     1993,
-     7843
-    ],
-    "byte_ranges": [
-     [
-      1560,
-      2925
-     ],
-     [
-      3120,
-      7605
-     ]
-    ],
-    "byte_range_count": 2,
-    "last_try": "2026-12-10T21:42:03Z",
-    "last_packet": "2026-12-10T23:07:06Z"
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 69.5222,
@@ -3698,12 +3680,12 @@
    "width": 640,
    "height": 480,
    "status": "partial",
-   "status_note": "875 of 1025 lines arrived, but line 189 did not. A JPEG decoder stops at a gap, so the piece that came down past it was decoded on its own, put back where it belongs and matched to the brightness of the picture above. Grey is what never arrived. 4 more pieces came down but couldn't be placed for certain, and are left grey too.",
+   "status_note": "878 of 1025 lines arrived, but line 189 did not. A JPEG decoder stops at a gap, so the piece that came down past it was decoded on its own, put back where it belongs and matched to the brightness of the picture above. Grey is what never arrived. 3 more pieces came down but couldn't be placed for certain, and are left grey too.",
    "completeness": 0.1992,
    "pieces_past_gaps": 1,
    "dark": false,
    "file_size": 68753,
-   "sha256": "41d44116c70ee2e30cc0a43d084b46c61f8a5f89d30754781c31b955c80c0028",
+   "sha256": "5e4c423c93d56346a93c4d68f80ad2417111b12861c18aa0a68c2b900f9b8674",
    "sha256_expected": null,
    "captured_at": null,
    "capture_date": "2026-10-16",
@@ -3711,12 +3693,12 @@
    "satellite_clock": null,
    "downlink": {
     "first": "2026-12-11T13:26:57Z",
-    "last": "2026-12-11T21:19:39Z",
-    "packets": 314
+    "last": "2026-12-11T22:48:42Z",
+    "packets": 571
    },
    "still_on_board": {
     "bytes": [
-     58830,
+     59025,
      68753
     ],
     "byte_ranges": [
@@ -3737,19 +3719,15 @@
       21450
      ],
      [
-      39945,
-      40140
-     ],
-     [
       60195,
       68753
      ]
     ],
-    "byte_range_count": 6,
-    "last_try": "2026-12-11T21:19:13Z",
-    "last_packet": "2026-12-11T21:19:39Z",
+    "byte_range_count": 5,
+    "last_try": "2026-12-11T22:48:22Z",
+    "last_packet": "2026-12-11T22:48:42Z",
     "lines": [
-     875,
+     878,
      1025,
      1025
     ],
@@ -3771,15 +3749,11 @@
       319
      ],
      [
-      596,
-      598
-     ],
-     [
       898,
       1024
      ]
     ],
-    "line_range_count": 6
+    "line_range_count": 5
    },
    "full_copy": false,
    "position": null,
@@ -4224,6 +4198,51 @@
    "still_on_board": null,
    "full_copy": false,
    "position": null,
+   "unnamed": false
+  },
+  {
+   "id": "2026-09-19-185720z",
+   "file": "camera/2026-09-19_185720z.img",
+   "camera": "picam",
+   "title": "Sep 19, 2026, 18:57 UTC",
+   "src": "images/2026-09-19-185720z.jpg",
+   "thumb": "images/thumbs/2026-09-19-185720z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 20781,
+   "sha256": "f06300c29d85f1a789a07ef910401f03c751a8f0c3dc4fd131c4b4f8acf9d8b8",
+   "sha256_expected": "f06300c29d85f1a789a07ef910401f03c751a8f0c3dc4fd131c4b4f8acf9d8b8",
+   "captured_at": "2026-09-19T18:57:20Z",
+   "capture_date": "2026-09-19",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-11T22:47:02Z",
+    "last": "2026-12-11T22:49:10Z",
+    "packets": 183
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 74.4498,
+    "lon": -151.5206,
+    "alt_km": 502.8,
+    "place": "Arctic Ocean",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 12.0,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 33.9,
+    "tle_epoch": "2026-09-19T12:18:55Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
    "unnamed": false
   },
   {
@@ -5035,12 +5054,12 @@
    "width": 640,
    "height": 480,
    "status": "complete",
-   "status_note": "The whole picture, from a full copy the team has. The packets here are short of 1 of its 589 lines.",
+   "status_note": "The whole picture, from a full copy the team has.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 39541,
-   "sha256": "d960ce74cd272ce7a5e963a90d7855f2b04b653304ae16b10484589c1ab72e70",
+   "sha256": "214691de2a1361e41293e1dc55211d10493d20d66b5e930a50ea2e2376b5af66",
    "sha256_expected": "214691de2a1361e41293e1dc55211d10493d20d66b5e930a50ea2e2376b5af66",
    "captured_at": null,
    "capture_date": "2026-08-04",
