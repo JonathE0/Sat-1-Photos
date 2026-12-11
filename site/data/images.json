@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:29:50Z",
+ "generated_at": "2026-12-11T15:29:48Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -3144,6 +3144,51 @@
    "unnamed": false
   },
   {
+   "id": "2026-10-31-104039z",
+   "file": "camera/2026-10-31_104039Z.img",
+   "camera": "picam",
+   "title": "Oct 31, 2026, 10:40 UTC",
+   "src": "images/2026-10-31-104039z.jpg",
+   "thumb": "images/thumbs/2026-10-31-104039z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 25605,
+   "sha256": "efa11cd05314530491b3ec3a4525a0a448c0313f75d59cd6f29bb4ad7c95473d",
+   "sha256_expected": "efa11cd05314530491b3ec3a4525a0a448c0313f75d59cd6f29bb4ad7c95473d",
+   "captured_at": "2026-10-31T10:40:39Z",
+   "capture_date": "2026-10-31",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-11T14:33:51Z",
+    "last": "2026-12-11T14:37:02Z",
+    "packets": 449
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 68.6019,
+    "lon": -160.6283,
+    "alt_km": 511.6,
+    "place": "Alaska, United States",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -35.5,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -13.7,
+    "tle_epoch": "2026-10-31T05:27:57Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
    "id": "2026-10-31-094109z",
    "file": "camera/2026-10-31_094109Z.img",
    "camera": "picam",
@@ -5726,10 +5771,6 @@
   },
   {
    "file": "camera/2026-10-23.img",
-   "reason": "the satellite refused the download: no such file on board"
-  },
-  {
-   "file": "camera/2026-10-31_104039Z.img",
    "reason": "the satellite refused the download: no such file on board"
   }
  ]
