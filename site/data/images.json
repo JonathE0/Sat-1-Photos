@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:29:48Z",
+ "generated_at": "2026-12-12T02:29:53Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -2022,12 +2022,12 @@
    "width": 640,
    "height": 480,
    "status": "partial",
-   "status_note": "867 of 946 lines arrived, but line 867 did not, and the camera's JPEGs can't be decoded past a gap: the picture is shown down to it.",
-   "completeness": 0.9333,
+   "status_note": "913 of 946 lines arrived, but line 900 did not, and the camera's JPEGs can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.9667,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 63460,
-   "sha256": "8438d32285f345e77d7f98a58cefa0b244868b56727f5e3709589fd877c62e33",
+   "sha256": "e6d27b5593477a18b4ae76a67d6fdbfb8a1dd676163c8f24a1bc4b3445a0edcc",
    "sha256_expected": "5b9eb54a31eae53efa85f99addda5b0e35270e99e7a2a4a65f66026cc8ce6cc6",
    "captured_at": "2026-11-11T08:03:40Z",
    "capture_date": "2026-11-11",
@@ -2037,32 +2037,32 @@
    },
    "downlink": {
     "first": "2026-11-11T09:36:00Z",
-    "last": "2026-12-12T00:23:02Z",
-    "packets": 1168
+    "last": "2026-12-12T01:33:31Z",
+    "packets": 1302
    },
    "still_on_board": {
     "bytes": [
-     58110,
+     61315,
      63460
     ],
     "byte_ranges": [
      [
-      58110,
-      63460
+      60370,
+      62515
      ]
     ],
     "byte_range_count": 1,
-    "last_try": "2026-12-12T00:22:55Z",
-    "last_packet": "2026-12-12T00:23:02Z",
+    "last_try": "2026-12-12T01:32:34Z",
+    "last_packet": "2026-12-12T01:33:31Z",
     "lines": [
-     867,
+     913,
      946,
      946
     ],
     "line_ranges": [
      [
-      867,
-      945
+      900,
+      932
      ]
     ],
     "line_range_count": 1
