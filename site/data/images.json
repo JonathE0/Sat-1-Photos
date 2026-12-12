@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:29:50Z",
+ "generated_at": "2026-12-12T01:29:48Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -361,6 +361,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -42.8,
+    "tle_epoch": "2026-12-04T12:12:42Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-05-043208z",
+   "file": "camera/2026-12/2026-12-05_043208Z.jpg",
+   "camera": "picam",
+   "title": "Dec 5, 2026, 04:32 UTC",
+   "src": "images/2026-12-2026-12-05-043208z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-05-043208z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6166,
+   "sha256": "fc28c051bf77ae059e9eae5885710d2327b616ec5177b87915d4401b4da32d7d",
+   "sha256_expected": "fc28c051bf77ae059e9eae5885710d2327b616ec5177b87915d4401b4da32d7d",
+   "captured_at": "2026-12-05T04:32:10Z",
+   "capture_date": "2026-12-05",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-12T00:20:59Z",
+    "last": "2026-12-12T00:21:06Z",
+    "packets": 32
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 50.3198,
+    "lon": -78.8174,
+    "alt_km": 496.9,
+    "place": "Quebec, Canada",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -61.3,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -39.6,
     "tle_epoch": "2026-12-04T12:12:42Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -1906,12 +1951,12 @@
    "width": 640,
    "height": 480,
    "status": "partial",
-   "status_note": "1090 of 1100 lines arrived, but line 838 did not. A JPEG decoder stops at a gap, so the 3 pieces that came down past the gaps were decoded on their own, put back where they belong and matched to the brightness of the picture above. Grey is what never arrived.",
-   "completeness": 0.97,
-   "pieces_past_gaps": 3,
+   "status_note": "1098 of 1100 lines arrived, but line 838 did not. A JPEG decoder stops at a gap, so the piece that came down past it was decoded on its own, put back where it belongs and matched to the brightness of the picture above. Grey is what never arrived.",
+   "completeness": 0.9933,
+   "pieces_past_gaps": 1,
    "dark": false,
    "file_size": 73778,
-   "sha256": "8736c157d810b0cd1976b032e56603f40660a634eeb9f8a78c0b0f19eb9f4d4a",
+   "sha256": "d74eb4401cbcdc1450ff301606bf51653fff403e722df15ecf89c691d7f54006",
    "sha256_expected": "6e82c0c87143f7627f7092c7c274cf986e218fd2559c6bd753539e6ae039ef9f",
    "captured_at": "2026-11-11T09:44:20Z",
    "capture_date": "2026-11-11",
@@ -1921,51 +1966,35 @@
    },
    "downlink": {
     "first": "2026-11-11T11:10:15Z",
-    "last": "2026-12-11T08:24:16Z",
-    "packets": 3223
+    "last": "2026-12-12T00:23:36Z",
+    "packets": 3345
    },
    "still_on_board": {
     "bytes": [
-     73193,
+     73680,
      73778
     ],
     "byte_ranges": [
      [
       56160,
-      56355
-     ],
-     [
-      63960,
-      64155
-     ],
-     [
-      71175,
-      71370
+      56258
      ]
     ],
-    "byte_range_count": 3,
-    "last_try": "2026-12-11T08:23:23Z",
-    "last_packet": "2026-12-11T08:24:16Z",
+    "byte_range_count": 1,
+    "last_try": "2026-12-12T00:23:02Z",
+    "last_packet": "2026-12-12T00:23:36Z",
     "lines": [
-     1090,
+     1098,
      1100,
      1100
     ],
     "line_ranges": [
      [
       838,
-      840
-     ],
-     [
-      954,
-      957
-     ],
-     [
-      1062,
-      1064
+      839
      ]
     ],
-    "line_range_count": 3
+    "line_range_count": 1
    },
    "full_copy": false,
    "position": {
@@ -2008,8 +2037,8 @@
    },
    "downlink": {
     "first": "2026-11-11T09:36:00Z",
-    "last": "2026-11-11T09:43:10Z",
-    "packets": 1142
+    "last": "2026-12-12T00:23:02Z",
+    "packets": 1168
    },
    "still_on_board": {
     "bytes": [
@@ -2023,8 +2052,8 @@
      ]
     ],
     "byte_range_count": 1,
-    "last_try": "2026-11-11T09:41:11Z",
-    "last_packet": "2026-11-11T09:43:10Z",
+    "last_try": "2026-12-12T00:22:55Z",
+    "last_packet": "2026-12-12T00:23:02Z",
     "lines": [
      867,
      946,
