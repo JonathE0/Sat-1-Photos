@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:29:53Z",
+ "generated_at": "2026-12-12T04:29:42Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -4254,8 +4254,8 @@
    },
    "downlink": {
     "first": "2026-12-11T22:47:02Z",
-    "last": "2026-12-11T22:49:10Z",
-    "packets": 183
+    "last": "2026-12-12T03:37:17Z",
+    "packets": 397
    },
    "still_on_board": null,
    "full_copy": false,
