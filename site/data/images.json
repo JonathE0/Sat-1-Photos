@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:29:41Z",
+ "generated_at": "2026-12-12T14:29:55Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -5448,6 +5448,45 @@
      ]
     ],
     "line_range_count": 11
+   }
+  },
+  {
+   "file": "camera/2026-10-31_183300Z.img",
+   "reason": "the start of the file never arrived, and the picture can't be decoded without it",
+   "still_on_board": {
+    "bytes": [
+     6485,
+     20915
+    ],
+    "byte_ranges": [
+     [
+      0,
+      1950
+     ],
+     [
+      2145,
+      14625
+     ]
+    ],
+    "byte_range_count": 2,
+    "last_try": null,
+    "last_packet": "2026-12-12T13:07:21Z",
+    "lines": [
+     95,
+     311,
+     311
+    ],
+    "line_ranges": [
+     [
+      0,
+      28
+     ],
+     [
+      31,
+      217
+     ]
+    ],
+    "line_range_count": 2
    }
   },
   {
