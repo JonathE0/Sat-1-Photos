@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:29:42Z",
+ "generated_at": "2026-12-12T09:29:52Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -915,24 +915,24 @@
    "thumb": "images/thumbs/2026-12-2026-12-04-190236z.jpg",
    "width": 640,
    "height": 480,
-   "status": "complete",
-   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 7704,
-   "sha256": "208a1e66eb0003216468ca589d1a3c059454417d60da3ffa2e4f05daf6738421",
+   "sha256": "2b13bef6a603cf9fbcabfda68c0847c1a4079e0976bfbf11a7570f115218af59",
    "sha256_expected": "2b13bef6a603cf9fbcabfda68c0847c1a4079e0976bfbf11a7570f115218af59",
    "captured_at": "2026-12-04T19:02:36Z",
    "capture_date": "2026-12-04",
-   "capture_basis": "filename",
+   "capture_basis": "capture metadata",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-06T21:24:47Z",
-    "last": "2026-12-06T21:28:11Z",
-    "packets": 41
+    "last": "2026-12-12T07:53:57Z",
+    "packets": 100
    },
    "still_on_board": null,
    "full_copy": false,
@@ -1950,13 +1950,13 @@
    "thumb": "images/thumbs/2026-11-11-094420z.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "1098 of 1100 lines arrived, but line 838 did not. A JPEG decoder stops at a gap, so the piece that came down past it was decoded on its own, put back where it belongs and matched to the brightness of the picture above. Grey is what never arrived.",
-   "completeness": 0.9933,
-   "pieces_past_gaps": 1,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 73778,
-   "sha256": "d74eb4401cbcdc1450ff301606bf51653fff403e722df15ecf89c691d7f54006",
+   "sha256": "6e82c0c87143f7627f7092c7c274cf986e218fd2559c6bd753539e6ae039ef9f",
    "sha256_expected": "6e82c0c87143f7627f7092c7c274cf986e218fd2559c6bd753539e6ae039ef9f",
    "captured_at": "2026-11-11T09:44:20Z",
    "capture_date": "2026-11-11",
@@ -1966,36 +1966,10 @@
    },
    "downlink": {
     "first": "2026-11-11T11:10:15Z",
-    "last": "2026-12-12T00:23:36Z",
-    "packets": 3345
+    "last": "2026-12-12T08:02:11Z",
+    "packets": 3807
    },
-   "still_on_board": {
-    "bytes": [
-     73680,
-     73778
-    ],
-    "byte_ranges": [
-     [
-      56160,
-      56258
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-12-12T00:23:02Z",
-    "last_packet": "2026-12-12T00:23:36Z",
-    "lines": [
-     1098,
-     1100,
-     1100
-    ],
-    "line_ranges": [
-     [
-      838,
-      839
-     ]
-    ],
-    "line_range_count": 1
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 67.2938,
@@ -2021,13 +1995,13 @@
    "thumb": "images/thumbs/2026-11-11-080340z.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "913 of 946 lines arrived, but line 900 did not, and the camera's JPEGs can't be decoded past a gap: the picture is shown down to it.",
-   "completeness": 0.9667,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 63460,
-   "sha256": "e6d27b5593477a18b4ae76a67d6fdbfb8a1dd676163c8f24a1bc4b3445a0edcc",
+   "sha256": "5b9eb54a31eae53efa85f99addda5b0e35270e99e7a2a4a65f66026cc8ce6cc6",
    "sha256_expected": "5b9eb54a31eae53efa85f99addda5b0e35270e99e7a2a4a65f66026cc8ce6cc6",
    "captured_at": "2026-11-11T08:03:40Z",
    "capture_date": "2026-11-11",
@@ -2037,36 +2011,10 @@
    },
    "downlink": {
     "first": "2026-11-11T09:36:00Z",
-    "last": "2026-12-12T01:33:31Z",
-    "packets": 1302
+    "last": "2026-12-12T07:59:35Z",
+    "packets": 1993
    },
-   "still_on_board": {
-    "bytes": [
-     61315,
-     63460
-    ],
-    "byte_ranges": [
-     [
-      60370,
-      62515
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-12-12T01:32:34Z",
-    "last_packet": "2026-12-12T01:33:31Z",
-    "lines": [
-     913,
-     946,
-     946
-    ],
-    "line_ranges": [
-     [
-      900,
-      932
-     ]
-    ],
-    "line_range_count": 1
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 44.8259,
