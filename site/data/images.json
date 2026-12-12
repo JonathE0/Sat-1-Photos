@@ -1,11 +1,101 @@
 {
- "generated_at": "2026-12-12T09:29:52Z",
+ "generated_at": "2026-12-12T10:29:41Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-2026-12-11-112604z",
+   "file": "camera/2026-12/2026-12-11_112604Z.jpg",
+   "camera": "picam",
+   "title": "Dec 11, 2026, 11:26 UTC",
+   "src": "images/2026-12-2026-12-11-112604z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-11-112604z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 14091,
+   "sha256": "2394045c2fe89cebf39cf348fef1880eaecefdbabc7a0f18e0843e3dd5050c2d",
+   "sha256_expected": "2394045c2fe89cebf39cf348fef1880eaecefdbabc7a0f18e0843e3dd5050c2d",
+   "captured_at": "2026-12-11T11:26:04Z",
+   "capture_date": "2026-12-11",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-12T09:36:14Z",
+    "last": "2026-12-12T09:37:02Z",
+    "packets": 148
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 40.8819,
+    "lon": -17.6392,
+    "alt_km": 499.6,
+    "place": "North Atlantic Ocean",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 22.2,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 44.3,
+    "tle_epoch": "2026-12-10T16:20:40Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-08-233830z",
+   "file": "camera/2026-12/2026-12-08_233830Z.jpg",
+   "camera": "picam",
+   "title": "Dec 8, 2026, 23:38 UTC",
+   "src": "images/2026-12-2026-12-08-233830z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-08-233830z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 17799,
+   "sha256": "b8474cd9489984c0a54baae7066b6a010f3d11d87366210abe838942a80ac7ad",
+   "sha256_expected": "b8474cd9489984c0a54baae7066b6a010f3d11d87366210abe838942a80ac7ad",
+   "captured_at": "2026-12-08T23:38:31Z",
+   "capture_date": "2026-12-08",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-12T09:25:41Z",
+    "last": "2026-12-12T09:29:16Z",
+    "packets": 501
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 60.8608,
+    "lon": 152.2898,
+    "alt_km": 502.8,
+    "place": "Magadan Oblast, Russia",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 2.6,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 24.6,
+    "tle_epoch": "2026-12-07T15:51:18Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-2026-12-08-182750z",
    "file": "camera/2026-12/2026-12-08_182750Z.jpg",
@@ -3656,13 +3746,13 @@
    "thumb": "images/thumbs/2026-10-16.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "878 of 1025 lines arrived, but line 189 did not. A JPEG decoder stops at a gap, so the piece that came down past it was decoded on its own, put back where it belongs and matched to the brightness of the picture above. Grey is what never arrived. 3 more pieces came down but couldn't be placed for certain, and are left grey too.",
-   "completeness": 0.1992,
-   "pieces_past_gaps": 1,
+   "status": "complete",
+   "status_note": "Every line of the picture arrived. The satellite never sent a hash for this file.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 68753,
-   "sha256": "5e4c423c93d56346a93c4d68f80ad2417111b12861c18aa0a68c2b900f9b8674",
+   "sha256": "7ea0da1cdf319b2d7a38db2c375d8145ccf663eca9339d922c07e3150f86cb1e",
    "sha256_expected": null,
    "captured_at": null,
    "capture_date": "2026-10-16",
@@ -3670,68 +3760,10 @@
    "satellite_clock": null,
    "downlink": {
     "first": "2026-12-11T13:26:57Z",
-    "last": "2026-12-11T22:48:42Z",
-    "packets": 571
+    "last": "2026-12-12T09:35:26Z",
+    "packets": 1341
    },
-   "still_on_board": {
-    "bytes": [
-     59025,
-     68753
-    ],
-    "byte_ranges": [
-     [
-      12675,
-      12870
-     ],
-     [
-      17355,
-      17940
-     ],
-     [
-      20475,
-      20670
-     ],
-     [
-      21255,
-      21450
-     ],
-     [
-      60195,
-      68753
-     ]
-    ],
-    "byte_range_count": 5,
-    "last_try": "2026-12-11T22:48:22Z",
-    "last_packet": "2026-12-11T22:48:42Z",
-    "lines": [
-     878,
-     1025,
-     1025
-    ],
-    "line_ranges": [
-     [
-      189,
-      191
-     ],
-     [
-      258,
-      267
-     ],
-     [
-      305,
-      308
-     ],
-     [
-      317,
-      319
-     ],
-     [
-      898,
-      1024
-     ]
-    ],
-    "line_range_count": 5
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": null,
    "unnamed": false
