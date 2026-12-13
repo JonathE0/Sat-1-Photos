@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:29:55Z",
+ "generated_at": "2026-12-13T23:29:58Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -60,13 +60,13 @@
    "thumb": "images/thumbs/2026-12-2026-12-11-095027z.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "30,000 of 31,137 bytes arrived, but byte 30,000 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
-   "completeness": 0.9667,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 31137,
-   "sha256": "3dd61907c92264f3e0e876cc6bf71c0f26035738a49cc4a494b140eadec6eeb0",
+   "sha256": "68cfcfec7af87b0f943e4de639d549a1190ddd45a63a80b201b50facce2899e4",
    "sha256_expected": null,
    "captured_at": "2026-12-11T09:50:27Z",
    "capture_date": "2026-12-11",
@@ -76,24 +76,10 @@
    },
    "downlink": {
     "first": "2026-12-12T15:44:58Z",
-    "last": "2026-12-12T15:46:03Z",
-    "packets": 156
+    "last": "2026-12-13T22:09:42Z",
+    "packets": 449
    },
-   "still_on_board": {
-    "bytes": [
-     30000,
-     31137
-    ],
-    "byte_ranges": [
-     [
-      30000,
-      31137
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-12-12T15:45:22Z",
-    "last_packet": "2026-12-12T15:46:03Z"
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 36.8627,
