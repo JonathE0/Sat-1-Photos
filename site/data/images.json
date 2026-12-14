@@ -1,11 +1,56 @@
 {
- "generated_at": "2026-12-14T11:29:49Z",
+ "generated_at": "2026-12-14T22:29:45Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-2026-12-12-125459z",
+   "file": "camera/2026-12/2026-12-12_125459Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 12:55 UTC",
+   "src": "images/2026-12-2026-12-12-125459z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-125459z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6276,
+   "sha256": "ef0e4d2f780af886d11cee8b2809c82038aaff5ec39c9da7f3732137fb774cbd",
+   "sha256_expected": "ef0e4d2f780af886d11cee8b2809c82038aaff5ec39c9da7f3732137fb774cbd",
+   "captured_at": "2026-12-12T12:55:01Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-14T21:39:36Z",
+    "last": "2026-12-14T21:39:50Z",
+    "packets": 33
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 75.3027,
+    "lon": 175.9535,
+    "alt_km": 501.0,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -37.5,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -15.8,
+    "tle_epoch": "2026-12-11T23:51:39Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-2026-12-11-112604z",
    "file": "camera/2026-12/2026-12-11_112604Z.jpg",
