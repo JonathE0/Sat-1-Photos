@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T23:29:58Z",
+ "generated_at": "2026-12-14T00:29:56Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -4847,6 +4847,37 @@
     "first": "2026-09-01T18:39:10Z",
     "last": "2026-09-01T23:54:23Z",
     "packets": 1934
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": null,
+   "unnamed": false
+  },
+  {
+   "id": "2026-08-29",
+   "file": "camera/2026-08-29.img",
+   "camera": "picam",
+   "title": "Aug 29, 2026",
+   "src": "images/2026-08-29.jpg",
+   "thumb": "images/thumbs/2026-08-29.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 26945,
+   "sha256": "43341482ec51f1fa12b9697b1e0429d20207e83673faaf7ca18d436a24a23e83",
+   "sha256_expected": "43341482ec51f1fa12b9697b1e0429d20207e83673faaf7ca18d436a24a23e83",
+   "captured_at": null,
+   "capture_date": "2026-08-29",
+   "capture_basis": "date only",
+   "satellite_clock": null,
+   "downlink": {
+    "first": "2026-12-13T23:37:16Z",
+    "last": "2026-12-13T23:39:56Z",
+    "packets": 139
    },
    "still_on_board": null,
    "full_copy": false,
