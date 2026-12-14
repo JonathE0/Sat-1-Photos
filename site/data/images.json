@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:29:44Z",
+ "generated_at": "2026-12-14T11:29:49Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -3138,11 +3138,11 @@
    "file_size": 26342,
    "sha256": "30d4d5ab9d18e7a11eed5848c2de2bb33e589b1bdab6b4cdfe4263a464745306",
    "sha256_expected": "30d4d5ab9d18e7a11eed5848c2de2bb33e589b1bdab6b4cdfe4263a464745306",
-   "captured_at": "2026-10-31T12:14:39Z",
+   "captured_at": "2026-10-31T12:14:36Z",
    "capture_date": "2026-10-31",
    "capture_basis": "filename",
    "satellite_clock": {
-    "correction_s": 0.0
+    "correction_s": -3.0
    },
    "downlink": {
     "first": "2026-10-31T14:43:55Z",
@@ -3152,15 +3152,15 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 70.6605,
-    "lon": 178.2133,
-    "alt_km": 511.9,
-    "place": "Arctic Ocean",
+    "lat": 70.8352,
+    "lon": 178.4486,
+    "alt_km": 512.0,
+    "place": "Chukotka Autonomous Okrug, Russia",
     "ground_sunlit": false,
-    "sun_elevation_deg": -33.4,
+    "sun_elevation_deg": -33.2,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
-    "sun_above_limb_deg": -11.5,
+    "sun_above_limb_deg": -11.4,
     "tle_epoch": "2026-10-31T05:27:57Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
