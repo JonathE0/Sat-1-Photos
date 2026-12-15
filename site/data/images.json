@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:29:57Z",
+ "generated_at": "2026-12-15T22:30:16Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -46,6 +46,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -26.9,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-222422z",
+   "file": "camera/2026-12/2026-12-12_222422Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 22:24 UTC",
+   "src": "images/2026-12-2026-12-12-222422z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-222422z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 7871,
+   "sha256": "fd743bbc11d8e12a8d2c7ef7ab163077168f219d85d726d605d2a2b04ed79c17",
+   "sha256_expected": "375cad7b73a3971842e36fde1d074b413d24d88267624bc8944a33b925b3bf58",
+   "captured_at": "2026-12-12T22:24:22Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T21:25:13Z",
+    "last": "2026-12-15T21:27:32Z",
+    "packets": 134
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 68.1843,
+    "lon": 22.9689,
+    "alt_km": 499.6,
+    "place": "Sweden",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -44.9,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -23.3,
     "tle_epoch": "2026-12-12T15:37:09Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -330,6 +375,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -15.3,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-191755z",
+   "file": "camera/2026-12/2026-12-12_191755Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 19:17 UTC",
+   "src": "images/2026-12-2026-12-12-191755z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-191755z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 8012,
+   "sha256": "9e0ddbe8f518cb5897ed02a610e32d53a31bdd7a8d61a21200e7586f9e15d928",
+   "sha256_expected": "9e0ddbe8f518cb5897ed02a610e32d53a31bdd7a8d61a21200e7586f9e15d928",
+   "captured_at": "2026-12-12T19:17:57Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T21:23:48Z",
+    "last": "2026-12-15T21:26:08Z",
+    "packets": 134
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 58.4201,
+    "lon": 62.8945,
+    "alt_km": 497.5,
+    "place": "Sverdlovsk Oblast, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -54.4,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -32.8,
     "tle_epoch": "2026-12-12T15:37:09Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -628,6 +718,51 @@
    "unnamed": false
   },
   {
+   "id": "2026-12-2026-12-12-143313z",
+   "file": "camera/2026-12/2026-12-12_143313Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 14:33 UTC",
+   "src": "images/2026-12-2026-12-12-143313z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-143313z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 6388,
+   "sha256": "71809af272236d05aa0eaadd4744b0349a04a8d29e4b649bba70066ed4870bb4",
+   "sha256_expected": "71809af272236d05aa0eaadd4744b0349a04a8d29e4b649bba70066ed4870bb4",
+   "captured_at": "2026-12-12T14:33:16Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T21:20:42Z",
+    "last": "2026-12-15T21:22:31Z",
+    "packets": 83
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 62.2407,
+    "lon": 136.1371,
+    "alt_km": 498.4,
+    "place": "Sakha Republic, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -50.8,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -29.2,
+    "tle_epoch": "2026-12-11T23:51:39Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
    "id": "2026-12-2026-12-12-142913z",
    "file": "camera/2026-12/2026-12-12_142913Z.jpg",
    "camera": "picam",
@@ -667,6 +802,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -14.5,
+    "tle_epoch": "2026-12-11T23:51:39Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-132638z",
+   "file": "camera/2026-12/2026-12-12_132638Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 13:26 UTC",
+   "src": "images/2026-12-2026-12-12-132638z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-132638z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 9218,
+   "sha256": "5318132992cf942b9058e9018896467007bbb8bb680410fb8e2348e4f777d0b9",
+   "sha256_expected": "5318132992cf942b9058e9018896467007bbb8bb680410fb8e2348e4f777d0b9",
+   "captured_at": "2026-12-12T13:26:41Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T21:26:21Z",
+    "last": "2026-12-15T21:28:03Z",
+    "packets": 117
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": -43.3566,
+    "lon": 131.6219,
+    "alt_km": 511.3,
+    "place": "Indian Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -19.6,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 2.4,
     "tle_epoch": "2026-12-11T23:51:39Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -771,6 +951,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -15.7,
+    "tle_epoch": "2026-12-11T23:51:39Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-112457z",
+   "file": "camera/2026-12/2026-12-12_112457Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 11:24 UTC",
+   "src": "images/2026-12-2026-12-12-112457z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-112457z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6192,
+   "sha256": "69559ea897b4e4e026bd53d6d72640b0b4c3c96057dd90dab4bda24116fb168d",
+   "sha256_expected": "7075b726df74a2ac032ec0d4dc8b222846b89da85248d1937413668d67139e72",
+   "captured_at": "2026-12-12T11:24:57Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T21:22:28Z",
+    "last": "2026-12-15T21:24:58Z",
+    "packets": 102
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 59.3736,
+    "lon": -178.3835,
+    "alt_km": 497.8,
+    "place": "North Pacific Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -53.5,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -31.9,
     "tle_epoch": "2026-12-11T23:51:39Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -965,6 +1190,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -37.5,
+    "tle_epoch": "2026-12-11T23:51:39Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-081329z",
+   "file": "camera/2026-12/2026-12-12_081329Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 08:13 UTC",
+   "src": "images/2026-12-2026-12-12-081329z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-081329z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6416,
+   "sha256": "aeb69e570baaffb1bc592b96236d581ad6287d220e31e025cf1712d7ac6b2b45",
+   "sha256_expected": "aeb69e570baaffb1bc592b96236d581ad6287d220e31e025cf1712d7ac6b2b45",
+   "captured_at": "2026-12-12T08:13:31Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T21:19:58Z",
+    "last": "2026-12-15T21:21:31Z",
+    "packets": 108
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 67.8801,
+    "lon": -124.6132,
+    "alt_km": 499.6,
+    "place": "Northwest Territories, Canada",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -45.2,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -23.6,
     "tle_epoch": "2026-12-11T23:51:39Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -4902,7 +5172,7 @@
    "capture_date": "2026-10-22",
    "capture_basis": "filename",
    "satellite_clock": {
-    "correction_s": -6.5
+    "correction_s": -6.4
    },
    "downlink": {
     "first": "2026-10-22T18:14:55Z",
@@ -7003,6 +7273,10 @@
   },
   {
    "file": "camera/2026-12/2026-12-12_094908Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture"
+  },
+  {
+   "file": "camera/2026-12/2026-12-12_125659Z.jpg",
    "reason": "not enough of the file arrived to show any of the picture"
   },
   {
