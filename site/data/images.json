@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:29:51Z",
+ "generated_at": "2026-12-15T17:29:57Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -134,9 +134,9 @@
     "correction_s": 0.0
    },
    "downlink": {
-    "first": "2026-12-15T14:42:35Z",
+    "first": "2026-12-15T14:42:34Z",
     "last": "2026-12-15T14:45:12Z",
-    "packets": 153
+    "packets": 155
    },
    "still_on_board": null,
    "full_copy": false,
@@ -195,6 +195,96 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -29.7,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-204937z",
+   "file": "camera/2026-12/2026-12-12_204937Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 20:49 UTC",
+   "src": "images/2026-12-2026-12-12-204937z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-204937z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6135,
+   "sha256": "3ffff26a08fe6bdae031c26acb3dc3e7172438b294723b7fb169370a88edc317",
+   "sha256_expected": "3ffff26a08fe6bdae031c26acb3dc3e7172438b294723b7fb169370a88edc317",
+   "captured_at": "2026-12-12T20:49:39Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T16:12:53Z",
+    "last": "2026-12-15T16:14:59Z",
+    "packets": 131
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 68.7851,
+    "lon": 47.2573,
+    "alt_km": 499.7,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -44.3,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -22.7,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-204837z",
+   "file": "camera/2026-12/2026-12-12_204837Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 20:48 UTC",
+   "src": "images/2026-12-2026-12-12-204837z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-204837z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6751,
+   "sha256": "a4a4299302e5d3472fb6508add92bb5972f1f506c640beaaac92f71bb0dc3b4d",
+   "sha256_expected": "a4a4299302e5d3472fb6508add92bb5972f1f506c640beaaac92f71bb0dc3b4d",
+   "captured_at": "2026-12-12T20:48:37Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T16:13:22Z",
+    "last": "2026-12-15T16:15:25Z",
+    "packets": 76
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 72.4088,
+    "lon": 52.1086,
+    "alt_km": 500.4,
+    "place": "Arkhangelsk Oblast, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -40.6,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -19.0,
     "tle_epoch": "2026-12-12T15:37:09Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -562,8 +652,8 @@
    },
    "downlink": {
     "first": "2026-12-15T15:55:35Z",
-    "last": "2026-12-15T15:55:47Z",
-    "packets": 37
+    "last": "2026-12-15T16:12:54Z",
+    "packets": 39
    },
    "still_on_board": null,
    "full_copy": false,
