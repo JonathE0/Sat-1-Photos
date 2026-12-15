@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:30:04Z",
+ "generated_at": "2026-12-15T11:29:44Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -143,7 +143,7 @@
    },
    "downlink": {
     "first": "2026-12-15T10:00:25Z",
-    "last": "2026-12-15T10:01:32Z",
+    "last": "2026-12-15T10:01:30Z",
     "packets": 36
    },
    "still_on_board": null,
@@ -278,8 +278,8 @@
    },
    "downlink": {
     "first": "2026-12-14T23:22:58Z",
-    "last": "2026-12-15T10:02:10Z",
-    "packets": 72
+    "last": "2026-12-15T10:02:09Z",
+    "packets": 86
    },
    "still_on_board": null,
    "full_copy": false,
@@ -3616,13 +3616,13 @@
    "thumb": "images/thumbs/2026-10-31-183300z.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "254 of 311 lines arrived, but line 23 did not, and the camera's JPEGs can't be decoded past a gap: the picture is shown down to it. The JPEG header was restored from the camera's standard header, which every complete capture shares.",
-   "completeness": 0.0333,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 20915,
-   "sha256": "fd0f994b0a3a46e9895ea2dc02000cf0a8fa865ffd252ad220eeea7f6b057194",
+   "sha256": "adbbfc46790f5f4cd8846cd63f5813905125740fc0ffeb121ae580fa4d2a8c39",
    "sha256_expected": "adbbfc46790f5f4cd8846cd63f5813905125740fc0ffeb121ae580fa4d2a8c39",
    "captured_at": "2026-10-31T18:33:00Z",
    "capture_date": "2026-10-31",
@@ -3632,68 +3632,10 @@
    },
    "downlink": {
     "first": "2026-12-12T13:05:46Z",
-    "last": "2026-12-15T10:02:47Z",
-    "packets": 232
+    "last": "2026-12-15T10:02:44Z",
+    "packets": 262
    },
-   "still_on_board": {
-    "bytes": [
-     17405,
-     20915
-    ],
-    "byte_ranges": [
-     [
-      390,
-      780
-     ],
-     [
-      1560,
-      1950
-     ],
-     [
-      2145,
-      3120
-     ],
-     [
-      3315,
-      4680
-     ],
-     [
-      4875,
-      5265
-     ]
-    ],
-    "byte_range_count": 5,
-    "last_try": "2026-12-14T21:43:44Z",
-    "last_packet": "2026-12-15T10:02:47Z",
-    "lines": [
-     254,
-     311,
-     311
-    ],
-    "line_ranges": [
-     [
-      5,
-      11
-     ],
-     [
-      23,
-      28
-     ],
-     [
-      31,
-      46
-     ],
-     [
-      49,
-      69
-     ],
-     [
-      72,
-      78
-     ]
-    ],
-    "line_range_count": 5
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 70.6112,
@@ -4527,7 +4469,7 @@
    "capture_date": "2026-10-22",
    "capture_basis": "filename",
    "satellite_clock": {
-    "correction_s": -6.5
+    "correction_s": -6.4
    },
    "downlink": {
     "first": "2026-10-22T18:14:55Z",
