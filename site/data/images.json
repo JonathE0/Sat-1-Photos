@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:30:04Z",
+ "generated_at": "2026-12-15T15:29:56Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -46,6 +46,155 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -26.9,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-222322z",
+   "file": "camera/2026-12/2026-12-12_222322Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 22:23 UTC",
+   "src": "images/2026-12-2026-12-12-222322z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-222322z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "6,472 of 6,667 bytes arrived, but byte 3,510 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.4333,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 6667,
+   "sha256": "118d2532b85ce5c077bc08a191605f2cf3a52499c9f3fdc5e98ed7e4a03c5b4d",
+   "sha256_expected": "e3d566c167ca56a5d7edfb72a10f52c5823b633470be6b1a87fd854ba2f2a854",
+   "captured_at": "2026-12-12T22:23:22Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T14:44:08Z",
+    "last": "2026-12-15T14:46:44Z",
+    "packets": 90
+   },
+   "still_on_board": {
+    "bytes": [
+     6472,
+     6667
+    ],
+    "byte_ranges": [
+     [
+      3510,
+      3705
+     ]
+    ],
+    "byte_range_count": 1,
+    "last_try": "2026-12-15T14:45:24Z",
+    "last_packet": "2026-12-15T14:46:44Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 71.7106,
+    "lon": 27.3869,
+    "alt_km": 500.3,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -41.3,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -19.7,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-222222z",
+   "file": "camera/2026-12/2026-12-12_222222Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 22:22 UTC",
+   "src": "images/2026-12-2026-12-12-222222z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-222222z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6863,
+   "sha256": "eb2e9b9eddae88847518de4e672000c3f38c00dda776ff776ff7ac771486b03d",
+   "sha256_expected": "eb2e9b9eddae88847518de4e672000c3f38c00dda776ff776ff7ac771486b03d",
+   "captured_at": "2026-12-12T22:22:22Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T14:42:35Z",
+    "last": "2026-12-15T14:45:12Z",
+    "packets": 153
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 75.1042,
+    "lon": 33.6655,
+    "alt_km": 500.9,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -37.7,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -16.1,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-205137z",
+   "file": "camera/2026-12/2026-12-12_205137Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 20:51 UTC",
+   "src": "images/2026-12-2026-12-12-205137z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-205137z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 6669,
+   "sha256": "ded5dda130f0774bf67b5bb2cec7e964b50ccb6add9f09b47bb5f323be6ea5d0",
+   "sha256_expected": "ded5dda130f0774bf67b5bb2cec7e964b50ccb6add9f09b47bb5f323be6ea5d0",
+   "captured_at": "2026-12-12T20:51:37Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T14:41:52Z",
+    "last": "2026-12-15T14:43:40Z",
+    "packets": 120
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 61.6655,
+    "lon": 41.2035,
+    "alt_km": 498.2,
+    "place": "Arkhangelsk Oblast, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -51.3,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -29.7,
     "tle_epoch": "2026-12-12T15:37:09Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -517,8 +666,8 @@
    },
    "downlink": {
     "first": "2026-12-15T13:33:45Z",
-    "last": "2026-12-15T13:37:03Z",
-    "packets": 121
+    "last": "2026-12-15T14:41:53Z",
+    "packets": 124
    },
    "still_on_board": {
     "bytes": [
@@ -533,7 +682,7 @@
     ],
     "byte_range_count": 1,
     "last_try": "2026-12-15T13:36:58Z",
-    "last_packet": "2026-12-15T13:37:03Z"
+    "last_packet": "2026-12-15T14:41:53Z"
    },
    "full_copy": false,
    "position": {
@@ -847,7 +996,7 @@
    "downlink": {
     "first": "2026-12-13T23:40:49Z",
     "last": "2026-12-14T23:23:32Z",
-    "packets": 662
+    "packets": 665
    },
    "still_on_board": null,
    "full_copy": false,
@@ -4618,7 +4767,7 @@
    "capture_date": "2026-10-22",
    "capture_basis": "filename",
    "satellite_clock": {
-    "correction_s": -6.5
+    "correction_s": -6.4
    },
    "downlink": {
     "first": "2026-10-22T18:14:55Z",
