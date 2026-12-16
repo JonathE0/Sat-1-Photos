@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:30:12Z",
+ "generated_at": "2026-12-16T09:30:04Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -481,8 +481,8 @@
    },
    "downlink": {
     "first": "2026-12-16T03:42:08Z",
-    "last": "2026-12-16T03:44:56Z",
-    "packets": 191
+    "last": "2026-12-16T08:10:04Z",
+    "packets": 343
    },
    "still_on_board": null,
    "full_copy": false,
@@ -616,8 +616,8 @@
    },
    "downlink": {
     "first": "2026-12-16T03:43:51Z",
-    "last": "2026-12-16T03:46:12Z",
-    "packets": 146
+    "last": "2026-12-16T08:09:09Z",
+    "packets": 187
    },
    "still_on_board": null,
    "full_copy": false,
@@ -1409,8 +1409,8 @@
    },
    "downlink": {
     "first": "2026-12-16T03:41:26Z",
-    "last": "2026-12-16T03:43:09Z",
-    "packets": 167
+    "last": "2026-12-16T08:04:15Z",
+    "packets": 211
    },
    "still_on_board": null,
    "full_copy": false,
@@ -1753,6 +1753,51 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 48.3,
+    "tle_epoch": "2026-12-10T16:20:40Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-11-081749z",
+   "file": "camera/2026-12/2026-12-11_081749Z.jpg",
+   "camera": "picam",
+   "title": "Dec 11, 2026, 08:17 UTC",
+   "src": "images/2026-12-2026-12-11-081749z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-11-081749z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 23523,
+   "sha256": "d93002c3c303457e662bd64f295e3aeeabc80c063a077f74645961d6a14153bb",
+   "sha256_expected": "d93002c3c303457e662bd64f295e3aeeabc80c063a077f74645961d6a14153bb",
+   "captured_at": "2026-12-11T08:17:50Z",
+   "capture_date": "2026-12-11",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-16T08:02:38Z",
+    "last": "2026-12-16T08:08:34Z",
+    "packets": 481
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 44.1336,
+    "lon": 28.642,
+    "alt_km": 500.0,
+    "place": "Romania",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 19.0,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 41.1,
     "tle_epoch": "2026-12-10T16:20:40Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
