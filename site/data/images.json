@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:29:58Z",
+ "generated_at": "2026-12-16T05:30:12Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -457,6 +457,51 @@
    "unnamed": false
   },
   {
+   "id": "2026-12-2026-12-12-191555z",
+   "file": "camera/2026-12/2026-12-12_191555Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 19:15 UTC",
+   "src": "images/2026-12-2026-12-12-191555z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-191555z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 7143,
+   "sha256": "dbfd41853517ba1a5b826a9dd159f25d5ff7d8e3ef99a25444b07d1f614e6dc3",
+   "sha256_expected": "dbfd41853517ba1a5b826a9dd159f25d5ff7d8e3ef99a25444b07d1f614e6dc3",
+   "captured_at": "2026-12-12T19:15:55Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-16T03:42:08Z",
+    "last": "2026-12-16T03:44:56Z",
+    "packets": 191
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 65.8613,
+    "lon": 68.0139,
+    "alt_km": 499.1,
+    "place": "Yamalo-Nenets Autonomous Okrug, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -47.2,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -25.6,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
    "id": "2026-12-2026-12-12-191455z",
    "file": "camera/2026-12/2026-12-12_191455Z.jpg",
    "camera": "picam",
@@ -496,6 +541,96 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -22.0,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-191355z",
+   "file": "camera/2026-12/2026-12-12_191355Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 19:13 UTC",
+   "src": "images/2026-12-2026-12-12-191355z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-191355z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 6779,
+   "sha256": "3f7851c980ee9fe6e8f442cc42c576b53b030950aae21f138d98ec7b6494207f",
+   "sha256_expected": "3f7851c980ee9fe6e8f442cc42c576b53b030950aae21f138d98ec7b6494207f",
+   "captured_at": "2026-12-12T19:13:55Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-16T03:45:22Z",
+    "last": "2026-12-16T03:46:54Z",
+    "packets": 102
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 72.93,
+    "lon": 76.6151,
+    "alt_km": 500.5,
+    "place": "Yamalo-Nenets Autonomous Okrug, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -40.0,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -18.4,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-191255z",
+   "file": "camera/2026-12/2026-12-12_191255Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 19:12 UTC",
+   "src": "images/2026-12-2026-12-12-191255z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-191255z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6695,
+   "sha256": "4e8e4122bf6c1c40f926dbd1c6803cc99e89b3db46d58140fc8520ab1feb1341",
+   "sha256_expected": "4e8e4122bf6c1c40f926dbd1c6803cc99e89b3db46d58140fc8520ab1feb1341",
+   "captured_at": "2026-12-12T19:12:55Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-16T03:43:51Z",
+    "last": "2026-12-16T03:46:12Z",
+    "packets": 146
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 76.2543,
+    "lon": 83.8409,
+    "alt_km": 501.1,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -36.4,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -14.8,
     "tle_epoch": "2026-12-12T15:37:09Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -794,24 +929,24 @@
    "thumb": "images/thumbs/2026-12-2026-12-12-142913z.jpg",
    "width": 640,
    "height": 480,
-   "status": "verified",
-   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": true,
    "file_size": 7143,
-   "sha256": "cdd62700d41995fd9b933ee10db6f50eea0e5dd4ee0bea4d013bf094c7f99b14",
+   "sha256": "b05cce25cbf4acb0bb76d6e3992c72fbe808c941ebba73a6d19982ac64e352ea",
    "sha256_expected": "cdd62700d41995fd9b933ee10db6f50eea0e5dd4ee0bea4d013bf094c7f99b14",
    "captured_at": "2026-12-12T14:29:13Z",
    "capture_date": "2026-12-12",
-   "capture_basis": "capture metadata",
+   "capture_basis": "filename",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-15T15:55:35Z",
     "last": "2026-12-15T16:12:54Z",
-    "packets": 39
+    "packets": 40
    },
    "still_on_board": null,
    "full_copy": false,
@@ -1250,6 +1385,51 @@
    "unnamed": false
   },
   {
+   "id": "2026-12-2026-12-12-081529z",
+   "file": "camera/2026-12/2026-12-12_081529Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 08:15 UTC",
+   "src": "images/2026-12-2026-12-12-081529z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-081529z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 6275,
+   "sha256": "698672c08003015eef5001fdbdec715bd7ccd2f2d822b19627e7c57e32f4adfc",
+   "sha256_expected": "698672c08003015eef5001fdbdec715bd7ccd2f2d822b19627e7c57e32f4adfc",
+   "captured_at": "2026-12-12T08:15:29Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-16T03:41:26Z",
+    "last": "2026-12-16T03:43:09Z",
+    "packets": 167
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 60.7345,
+    "lon": -130.2943,
+    "alt_km": 498.1,
+    "place": "Yukon, Canada",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -52.2,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -30.6,
+    "tle_epoch": "2026-12-11T23:51:39Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
    "id": "2026-12-2026-12-12-081329z",
    "file": "camera/2026-12/2026-12-12_081329Z.jpg",
    "camera": "picam",
@@ -1364,8 +1544,8 @@
    },
    "downlink": {
     "first": "2026-12-16T01:39:14Z",
-    "last": "2026-12-16T01:45:28Z",
-    "packets": 655
+    "last": "2026-12-16T03:41:27Z",
+    "packets": 657
    },
    "still_on_board": {
     "bytes": [
@@ -1380,7 +1560,7 @@
     ],
     "byte_range_count": 1,
     "last_try": "2026-12-16T01:43:49Z",
-    "last_packet": "2026-12-16T01:45:28Z"
+    "last_packet": "2026-12-16T03:41:27Z"
    },
    "full_copy": false,
    "position": {
