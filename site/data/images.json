@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:30:00Z",
+ "generated_at": "2026-12-16T17:30:17Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -571,8 +571,8 @@
    },
    "downlink": {
     "first": "2026-12-16T03:45:22Z",
-    "last": "2026-12-16T03:46:54Z",
-    "packets": 102
+    "last": "2026-12-16T15:54:03Z",
+    "packets": 174
    },
    "still_on_board": null,
    "full_copy": false,
@@ -7605,6 +7605,10 @@
   },
   {
    "file": "camera/2026-12/2026-12-12_143113Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture"
+  },
+  {
+   "file": "camera/2026-12/2026-12-12_173914Z.jpg",
    "reason": "not enough of the file arrived to show any of the picture"
   },
   {
