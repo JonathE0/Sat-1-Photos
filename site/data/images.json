@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:29:59Z",
+ "generated_at": "2026-12-16T02:29:58Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -406,6 +406,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -32.8,
+    "tle_epoch": "2026-12-12T15:37:09Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-12-191655z",
+   "file": "camera/2026-12/2026-12-12_191655Z.jpg",
+   "camera": "picam",
+   "title": "Dec 12, 2026, 19:16 UTC",
+   "src": "images/2026-12-2026-12-12-191655z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-12-191655z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 7228,
+   "sha256": "18a769d3bea1ca22bdeb684acef5a9301b5ccdd8b8c78f52660063c0438372e6",
+   "sha256_expected": "236bcc77365de9bf25bfbcbf8062b5e1ffb386703d441e042a22b3e57e6d4631",
+   "captured_at": "2026-12-12T19:16:55Z",
+   "capture_date": "2026-12-12",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-15T09:59:22Z",
+    "last": "2026-12-16T01:42:21Z",
+    "packets": 86
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 62.2218,
+    "lon": 65.2125,
+    "alt_km": 498.3,
+    "place": "Khanty-Mansiysk Autonomous Okrug – Ugra, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -50.8,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -29.2,
     "tle_epoch": "2026-12-12T15:37:09Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -1289,6 +1334,65 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 41.0,
+    "tle_epoch": "2026-12-10T16:20:40Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-11-142551z",
+   "file": "camera/2026-12/2026-12-11_142551Z.jpg",
+   "camera": "picam",
+   "title": "Dec 11, 2026, 14:25 UTC",
+   "src": "images/2026-12-2026-12-11-142551z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-11-142551z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "30,000 of 41,160 bytes arrived, but byte 30,000 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.7333,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 41160,
+   "sha256": "2dc98ed63c29eb3931ef434a21a64a3188401fbab0157151e1e08f4778ec8fd9",
+   "sha256_expected": null,
+   "captured_at": "2026-12-11T14:25:51Z",
+   "capture_date": "2026-12-11",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-16T01:39:14Z",
+    "last": "2026-12-16T01:45:28Z",
+    "packets": 655
+   },
+   "still_on_board": {
+    "bytes": [
+     30000,
+     41160
+    ],
+    "byte_ranges": [
+     [
+      30000,
+      41160
+     ]
+    ],
+    "byte_range_count": 1,
+    "last_try": "2026-12-16T01:43:49Z",
+    "last_packet": "2026-12-16T01:45:28Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 5.6208,
+    "lon": -56.9068,
+    "alt_km": 499.7,
+    "place": "Nickerie, Suriname",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 56.0,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 78.1,
     "tle_epoch": "2026-12-10T16:20:40Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -7310,10 +7414,6 @@
     "last_try": "2026-12-15T04:03:27Z",
     "last_packet": "2026-12-15T06:56:42Z"
    }
-  },
-  {
-   "file": "camera/2026-12/2026-12-12_191655Z.jpg",
-   "reason": "not enough of the file arrived to show any of the picture"
   },
   {
    "file": "camera/2026-07-15-T17-49-30Z.img",
