@@ -1,11 +1,56 @@
 {
- "generated_at": "2026-12-17T21:18:40Z",
+ "generated_at": "2026-12-17T23:30:04Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-2026-12-16-232200z",
+   "file": "camera/2026-12/2026-12-16_232200Z.jpg",
+   "camera": "picam",
+   "title": "Dec 16, 2026, 23:22 UTC",
+   "src": "images/2026-12-2026-12-16-232200z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-16-232200z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 22562,
+   "sha256": "225c02af13a3a7cb3f7a6e1e41531f62ba98d533e9c07811fea60699ba411346",
+   "sha256_expected": "225c02af13a3a7cb3f7a6e1e41531f62ba98d533e9c07811fea60699ba411346",
+   "captured_at": "2026-12-16T23:22:00Z",
+   "capture_date": "2026-12-16",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-17T22:08:18Z",
+    "last": "2026-12-17T22:19:23Z",
+    "packets": 905
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": -57.4172,
+    "lon": -178.5903,
+    "alt_km": 522.2,
+    "place": "South Pacific Ocean",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 55.5,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 78.0,
+    "tle_epoch": "2026-12-16T06:17:15Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-2026-12-16-212000z",
    "file": "camera/2026-12/2026-12-16_212000Z.jpg",
@@ -15,37 +60,37 @@
    "thumb": "images/thumbs/2026-12-2026-12-16-212000z.jpg",
    "width": 640,
    "height": 480,
-   "status": "verified",
-   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": true,
    "file_size": 5874,
-   "sha256": "b54ac1f9d29a859cf76efa3f651610ef2baa21e8d3c4c28d67c13f36bf9524c1",
+   "sha256": "b426f34b2ca716d93ec9f0b304cbbde7f77cf89315a8a57929d56791f91bf5eb",
    "sha256_expected": "b54ac1f9d29a859cf76efa3f651610ef2baa21e8d3c4c28d67c13f36bf9524c1",
-   "captured_at": "2026-12-16T21:20:03Z",
+   "captured_at": "2026-12-16T21:20:00Z",
    "capture_date": "2026-12-16",
-   "capture_basis": "capture metadata",
+   "capture_basis": "filename",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-17T03:19:10Z",
-    "last": "2026-12-17T20:44:19Z",
-    "packets": 139
+    "last": "2026-12-17T22:10:21Z",
+    "packets": 134
    },
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": -17.9113,
-    "lon": 17.8787,
-    "alt_km": 500.1,
-    "place": "Oshikoto, Namibia",
+    "lat": -17.7217,
+    "lon": 17.9181,
+    "alt_km": 500.0,
+    "place": "Ohangwena, Namibia",
     "ground_sunlit": false,
-    "sun_elevation_deg": -43.9,
+    "sun_elevation_deg": -44.1,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
-    "sun_above_limb_deg": -21.9,
+    "sun_above_limb_deg": -22.1,
     "tle_epoch": "2026-12-16T06:17:15Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
