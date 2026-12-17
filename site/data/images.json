@@ -1,11 +1,82 @@
 {
- "generated_at": "2026-12-17T04:29:46Z",
+ "generated_at": "2026-12-17T09:30:01Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-17-2026-12-17-073250z",
+   "file": "camera/2026-12-17/2026-12-17_073250Z.jpg",
+   "camera": "picam",
+   "title": "Dec 17, 2026, 07:32 UTC",
+   "src": "images/2026-12-17-2026-12-17-073250z.jpg",
+   "thumb": "images/thumbs/2026-12-17-2026-12-17-073250z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "30,367 of 33,292 bytes arrived, but byte 8,385 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.3,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 33292,
+   "sha256": "497583e020d94a06223edef6fa4e63caf8a3e5145ca7d80d5f1eba28f30488f0",
+   "sha256_expected": "368482c982407901a31ffe916d083d4375e13d35474f2e8304224924ed26db84",
+   "captured_at": "2026-12-17T07:32:50Z",
+   "capture_date": "2026-12-17",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-17T09:14:00Z",
+    "last": "2026-12-17T09:20:43Z",
+    "packets": 159
+   },
+   "still_on_board": {
+    "bytes": [
+     30367,
+     33292
+    ],
+    "byte_ranges": [
+     [
+      8385,
+      9945
+     ],
+     [
+      10335,
+      10920
+     ],
+     [
+      11700,
+      12285
+     ],
+     [
+      19500,
+      19695
+     ]
+    ],
+    "byte_range_count": 4,
+    "last_try": "2026-12-17T09:17:31Z",
+    "last_packet": "2026-12-17T09:20:43Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 10.7623,
+    "lon": 45.6657,
+    "alt_km": 497.1,
+    "place": "Somaliland",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 50.6,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 72.7,
+    "tle_epoch": "2026-12-15T03:29:58Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-2026-12-16-212000z",
    "file": "camera/2026-12/2026-12-16_212000Z.jpg",
@@ -7691,6 +7762,33 @@
     "byte_range_count": 1,
     "last_try": "2026-12-15T04:03:27Z",
     "last_packet": "2026-12-15T06:56:42Z"
+   }
+  },
+  {
+   "file": "camera/2026-12-17/2026-12-17_073214Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture",
+   "still_on_board": {
+    "bytes": [
+     22546,
+     23326
+    ],
+    "byte_ranges": [
+     [
+      11115,
+      11310
+     ],
+     [
+      12285,
+      12675
+     ],
+     [
+      12870,
+      13065
+     ]
+    ],
+    "byte_range_count": 3,
+    "last_try": "2026-12-17T09:14:31Z",
+    "last_packet": "2026-12-17T09:16:02Z"
    }
   },
   {
