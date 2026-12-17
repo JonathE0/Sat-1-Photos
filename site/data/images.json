@@ -1,11 +1,74 @@
 {
- "generated_at": "2026-12-17T02:30:01Z",
+ "generated_at": "2026-12-17T04:29:46Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-2026-12-16-212000z",
+   "file": "camera/2026-12/2026-12-16_212000Z.jpg",
+   "camera": "picam",
+   "title": "Dec 16, 2026, 21:20 UTC",
+   "src": "images/2026-12-2026-12-16-212000z.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-16-212000z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "5,289 of 5,874 bytes arrived, but byte 2,145 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.2667,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 5874,
+   "sha256": "fcb4122a7506ef30757c4bc1639fa37247f8514914a688d544a4e59b7c7fe668",
+   "sha256_expected": "b54ac1f9d29a859cf76efa3f651610ef2baa21e8d3c4c28d67c13f36bf9524c1",
+   "captured_at": "2026-12-16T21:20:00Z",
+   "capture_date": "2026-12-16",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-17T03:19:10Z",
+    "last": "2026-12-17T03:20:20Z",
+    "packets": 52
+   },
+   "still_on_board": {
+    "bytes": [
+     5289,
+     5874
+    ],
+    "byte_ranges": [
+     [
+      2145,
+      2535
+     ],
+     [
+      2730,
+      2925
+     ]
+    ],
+    "byte_range_count": 2,
+    "last_try": "2026-12-17T03:19:09Z",
+    "last_packet": "2026-12-17T03:20:20Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": -17.7175,
+    "lon": 17.9186,
+    "alt_km": 500.1,
+    "place": "Ohangwena, Namibia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -44.1,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -22.1,
+    "tle_epoch": "2026-12-15T03:29:58Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-2026-12-12-222522z",
    "file": "camera/2026-12/2026-12-12_222522Z.jpg",
