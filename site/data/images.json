@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:30:33Z",
+ "generated_at": "2026-12-18T22:30:17Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -37,16 +37,16 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 7.6332,
+    "lat": 7.6339,
     "lon": -0.987,
-    "alt_km": 497.6,
+    "alt_km": 497.7,
     "place": "Bono East Region, Ghana",
     "ground_sunlit": true,
     "sun_elevation_deg": 53.5,
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 75.6,
-    "tle_epoch": "2026-12-16T06:17:15Z",
+    "tle_epoch": "2026-12-17T10:39:05Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -82,16 +82,16 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 5.4173,
+    "lat": 5.4181,
     "lon": -0.5519,
-    "alt_km": 497.9,
+    "alt_km": 498.0,
     "place": "Central Region, Ghana",
     "ground_sunlit": true,
     "sun_elevation_deg": 55.5,
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 77.7,
-    "tle_epoch": "2026-12-16T06:17:15Z",
+    "tle_epoch": "2026-12-17T10:39:05Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -106,12 +106,12 @@
    "width": 640,
    "height": 480,
    "status": "partial",
-   "status_note": "16,593 of 24,978 bytes arrived, but byte 14,235 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
-   "completeness": 0.6,
+   "status_note": "21,273 of 24,978 bytes arrived, but byte 19,110 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.8,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 24978,
-   "sha256": "2a04a3212863a830304f556249ccaa4d3efb36481b2467e135211d106101d6fc",
+   "sha256": "ccbc477e8b5140f16e6254b15f706c48dde52fec16aacc8794a812783cf92408",
    "sha256_expected": "3f7c7ff04f0eb2a7589b592f1c0853771648ed1eb5f242d565f21def88ef2e21",
    "captured_at": "2026-12-17T10:39:43Z",
    "capture_date": "2026-12-17",
@@ -121,40 +121,36 @@
    },
    "downlink": {
     "first": "2026-12-18T07:22:46Z",
-    "last": "2026-12-18T08:56:32Z",
-    "packets": 249
+    "last": "2026-12-18T21:56:48Z",
+    "packets": 354
    },
    "still_on_board": {
     "bytes": [
-     16593,
+     21273,
      24978
     ],
     "byte_ranges": [
      [
-      14235,
-      14625
-     ],
-     [
-      14820,
+      19110,
       22815
      ]
     ],
-    "byte_range_count": 2,
-    "last_try": "2026-12-18T07:23:23Z",
-    "last_packet": "2026-12-18T08:56:32Z"
+    "byte_range_count": 1,
+    "last_try": "2026-12-18T21:56:06Z",
+    "last_packet": "2026-12-18T21:56:48Z"
    },
    "full_copy": false,
    "position": {
-    "lat": 2.3784,
+    "lat": 2.3793,
     "lon": 0.0416,
-    "alt_km": 498.5,
+    "alt_km": 498.6,
     "place": "South Atlantic Ocean",
     "ground_sunlit": true,
     "sun_elevation_deg": 58.3,
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 80.4,
-    "tle_epoch": "2026-12-16T06:17:15Z",
+    "tle_epoch": "2026-12-17T10:39:05Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -204,7 +200,7 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 13.5503,
+    "lat": 13.5504,
     "lon": 45.1063,
     "alt_km": 496.9,
     "place": "Lahij Governorate, Yemen",
@@ -213,7 +209,7 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 70.1,
-    "tle_epoch": "2026-12-16T06:17:15Z",
+    "tle_epoch": "2026-12-17T04:20:54Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -233,7 +229,7 @@
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 23326,
-   "sha256": "04254283c22a18c163a976a3854b040cc10e93a14f0280a83026688ae4f87213",
+   "sha256": "6063c0bfb4dc8eac29100101616a982dae945862be3bf7e1cce3e8d985267749",
    "sha256_expected": "9bf9c3b6c1da34a0fb0aad5881075091b5e0e126a032c86985110642dc324057",
    "captured_at": "2026-12-17T07:32:14Z",
    "capture_date": "2026-12-17",
@@ -243,22 +239,22 @@
    },
    "downlink": {
     "first": "2026-12-17T09:13:50Z",
-    "last": "2026-12-18T10:29:05Z",
-    "packets": 289
+    "last": "2026-12-18T21:56:48Z",
+    "packets": 638
    },
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 8.4866,
+    "lat": 8.4868,
     "lon": 46.1176,
-    "alt_km": 497.5,
+    "alt_km": 497.6,
     "place": "Somaliland",
     "ground_sunlit": true,
     "sun_elevation_deg": 52.7,
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 74.8,
-    "tle_epoch": "2026-12-16T06:17:15Z",
+    "tle_epoch": "2026-12-17T04:20:54Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -906,9 +902,9 @@
    "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
-   "dark": false,
+   "dark": true,
    "file_size": 6948,
-   "sha256": "bb5153d4e09ca617f2ff9f98be22a711c52f319430c1e50b6c24cc1f957bd195",
+   "sha256": "f35513c5ddf739918623f048832170a832641b0b745f5c02f29266cf17742335",
    "sha256_expected": "8e792d39c33d7cbcf2b77b65522861dedbf0f9aa0c684ca0fe2ae12709c01d98",
    "captured_at": "2026-12-12T19:14:55Z",
    "capture_date": "2026-12-12",
@@ -917,9 +913,9 @@
     "correction_s": 0.0
    },
    "downlink": {
-    "first": "2026-12-15T10:00:25Z",
+    "first": "2026-12-15T10:00:26Z",
     "last": "2026-12-15T22:58:16Z",
-    "packets": 116
+    "packets": 112
    },
    "still_on_board": null,
    "full_copy": false,
@@ -1186,24 +1182,24 @@
    "thumb": "images/thumbs/2026-12-2026-12-12-173814z.jpg",
    "width": 640,
    "height": 480,
-   "status": "verified",
-   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": true,
    "file_size": 6862,
-   "sha256": "fdf864c7a973f7bee5496ac1837afd773bd56e941ab89c76434613bd4503f0e5",
+   "sha256": "ff7e61befdb2f35717dadf4f4a870efb38fb063d810c96632f7edc642ce0abfa",
    "sha256_expected": "fdf864c7a973f7bee5496ac1837afd773bd56e941ab89c76434613bd4503f0e5",
    "captured_at": "2026-12-12T17:38:14Z",
    "capture_date": "2026-12-12",
-   "capture_basis": "capture metadata",
+   "capture_basis": "filename",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-14T23:22:58Z",
     "last": "2026-12-15T10:02:09Z",
-    "packets": 86
+    "packets": 89
    },
    "still_on_board": null,
    "full_copy": false,
