@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:30:21Z",
+ "generated_at": "2026-12-18T16:30:33Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -168,26 +168,40 @@
    "thumb": "images/thumbs/2026-12-17-2026-12-17-073334z.jpg",
    "width": 640,
    "height": 480,
-   "status": "verified",
-   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked. The start of the file never arrived, so the camera's standard JPEG header (the same in every one of these files) was put in its place.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 27584,
-   "sha256": "8289be68c2968c5fc1ae50b313b39ae09b33e21adf00bb910d598a1e3243cc88",
+   "sha256": "52785febdb51003d4f684b6fd943bd3cba2c3c07748968463fa9faf1511323a3",
    "sha256_expected": "8289be68c2968c5fc1ae50b313b39ae09b33e21adf00bb910d598a1e3243cc88",
    "captured_at": "2026-12-17T07:33:34Z",
    "capture_date": "2026-12-17",
-   "capture_basis": "capture metadata",
+   "capture_basis": "filename",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-18T15:11:12Z",
-    "last": "2026-12-18T15:13:14Z",
+    "last": "2026-12-18T15:50:46Z",
     "packets": 424
    },
-   "still_on_board": null,
+   "still_on_board": {
+    "bytes": [
+     27403,
+     27584
+    ],
+    "byte_ranges": [
+     [
+      14,
+      195
+     ]
+    ],
+    "byte_range_count": 1,
+    "last_try": "2026-12-18T15:12:34Z",
+    "last_packet": "2026-12-18T15:50:46Z"
+   },
    "full_copy": false,
    "position": {
     "lat": 13.5503,
@@ -289,6 +303,51 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 78.0,
+    "tle_epoch": "2026-12-16T06:17:15Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-2026-12-16-212000z-fde351",
+   "file": "camera/2026-12/2026-12-16_212000Z.img",
+   "camera": "picam",
+   "title": "Dec 16, 2026, 21:20 UTC",
+   "src": "images/2026-12-2026-12-16-212000z-fde351.jpg",
+   "thumb": "images/thumbs/2026-12-2026-12-16-212000z-fde351.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 13324,
+   "sha256": "6f4bc53aeb0462ae646e6e7b7a700f3256267a5a3ca8c0502872f3fba4c958fc",
+   "sha256_expected": "6f4bc53aeb0462ae646e6e7b7a700f3256267a5a3ca8c0502872f3fba4c958fc",
+   "captured_at": "2026-12-16T21:20:03Z",
+   "capture_date": "2026-12-16",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-18T15:47:09Z",
+    "last": "2026-12-18T15:51:25Z",
+    "packets": 247
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": -17.9113,
+    "lon": 17.8787,
+    "alt_km": 500.1,
+    "place": "Oshikoto, Namibia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -43.9,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -21.9,
     "tle_epoch": "2026-12-16T06:17:15Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
