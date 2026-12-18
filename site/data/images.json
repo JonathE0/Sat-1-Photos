@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:29:56Z",
+ "generated_at": "2026-12-18T15:30:21Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -154,6 +154,51 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 80.4,
+    "tle_epoch": "2026-12-16T06:17:15Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-17-2026-12-17-073334z",
+   "file": "camera/2026-12-17/2026-12-17_073334Z.jpg",
+   "camera": "picam",
+   "title": "Dec 17, 2026, 07:33 UTC",
+   "src": "images/2026-12-17-2026-12-17-073334z.jpg",
+   "thumb": "images/thumbs/2026-12-17-2026-12-17-073334z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 27584,
+   "sha256": "8289be68c2968c5fc1ae50b313b39ae09b33e21adf00bb910d598a1e3243cc88",
+   "sha256_expected": "8289be68c2968c5fc1ae50b313b39ae09b33e21adf00bb910d598a1e3243cc88",
+   "captured_at": "2026-12-17T07:33:34Z",
+   "capture_date": "2026-12-17",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-18T15:11:12Z",
+    "last": "2026-12-18T15:13:14Z",
+    "packets": 424
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 13.5503,
+    "lon": 45.1063,
+    "alt_km": 496.9,
+    "place": "Lahij Governorate, Yemen",
+    "ground_sunlit": true,
+    "sun_elevation_deg": 48.0,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 70.1,
     "tle_epoch": "2026-12-16T06:17:15Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
