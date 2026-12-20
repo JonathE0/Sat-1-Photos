@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:30:08Z",
+ "generated_at": "2026-12-20T23:29:59Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -59,16 +59,16 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 79.9015,
-    "lon": -153.0969,
+    "lat": 79.9019,
+    "lon": -153.1008,
     "alt_km": 500.8,
     "place": "Arctic Ocean",
     "ground_sunlit": false,
-    "sun_elevation_deg": -18.9,
+    "sun_elevation_deg": -19.0,
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 2.8,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T22:31:48Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -134,8 +134,8 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 78.518,
-    "lon": -146.0,
+    "lat": 78.5185,
+    "lon": -146.0032,
     "alt_km": 500.7,
     "place": "Arctic Ocean",
     "ground_sunlit": false,
@@ -143,7 +143,7 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 4.7,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T22:31:48Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -197,16 +197,16 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 77.0048,
-    "lon": -140.4434,
-    "alt_km": 500.7,
+    "lat": 77.0053,
+    "lon": -140.446,
+    "alt_km": 500.6,
     "place": "Arctic Ocean",
     "ground_sunlit": false,
     "sun_elevation_deg": -15.3,
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 6.5,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T22:31:48Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -272,16 +272,16 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 75.4021,
-    "lon": -136.0305,
-    "alt_km": 500.6,
+    "lat": 75.4026,
+    "lon": -136.0326,
+    "alt_km": 500.5,
     "place": "Arctic Ocean",
     "ground_sunlit": false,
     "sun_elevation_deg": -13.4,
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 8.4,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T22:31:48Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -347,8 +347,8 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 73.7362,
-    "lon": -132.4631,
+    "lat": 73.7368,
+    "lon": -132.4649,
     "alt_km": 500.4,
     "place": "Arctic Ocean",
     "ground_sunlit": false,
@@ -356,7 +356,7 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 10.2,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T22:31:48Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -418,7 +418,7 @@
    },
    "full_copy": false,
    "position": {
-    "lat": -46.442,
+    "lat": -46.4423,
     "lon": 97.8536,
     "alt_km": 515.0,
     "place": "Indian Ocean",
@@ -427,7 +427,7 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 6.0,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -485,7 +485,7 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 62.9654,
+    "lat": 62.9653,
     "lon": 127.5189,
     "alt_km": 498.1,
     "place": "Sakha Republic, Russia",
@@ -494,7 +494,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -28.7,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -530,7 +530,7 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 70.1618,
+    "lat": 70.1617,
     "lon": 134.3187,
     "alt_km": 499.3,
     "place": "Sakha Republic, Russia",
@@ -539,7 +539,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -21.6,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -589,16 +589,16 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 72.7893,
+    "lat": 72.7892,
     "lon": 161.7996,
-    "alt_km": 499.7,
+    "alt_km": 499.6,
     "place": "Arctic Ocean",
     "ground_sunlit": false,
     "sun_elevation_deg": -40.5,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -18.9,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -657,7 +657,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -15.3,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -693,8 +693,8 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 71.2498,
-    "lon": -176.9487,
+    "lat": 71.2497,
+    "lon": -176.9488,
     "alt_km": 499.4,
     "place": "Chukotka Autonomous Okrug, Russia",
     "ground_sunlit": false,
@@ -702,7 +702,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -20.5,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -756,7 +756,7 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 68.9773,
+    "lat": 68.9772,
     "lon": -156.1924,
     "alt_km": 499.1,
     "place": "Alaska, United States",
@@ -765,7 +765,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -22.8,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -801,8 +801,8 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 72.4808,
-    "lon": -151.4401,
+    "lat": 72.4807,
+    "lon": -151.4402,
     "alt_km": 499.6,
     "place": "Arctic Ocean",
     "ground_sunlit": false,
@@ -810,7 +810,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -19.2,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -860,7 +860,7 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 54.9245,
+    "lat": 54.9244,
     "lon": -142.5331,
     "alt_km": 496.6,
     "place": "North Pacific Ocean",
@@ -869,7 +869,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -36.3,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -914,7 +914,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -29.4,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -959,7 +959,7 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -22.3,
-    "tle_epoch": "2026-12-18T22:53:38Z",
+    "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
