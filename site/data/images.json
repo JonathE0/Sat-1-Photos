@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:30:05Z",
+ "generated_at": "2026-12-20T12:30:00Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -15,24 +15,24 @@
    "thumb": "images/thumbs/2026-12-19-2026-12-19-150737z.jpg",
    "width": 640,
    "height": 480,
-   "status": "verified",
-   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
    "completeness": 1.0,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 9385,
-   "sha256": "221ff1aa882ec38dfad8ea1f4049ca911fc166388b51c515374f62137b71e32a",
+   "sha256": "f6cc63768b5e7ed09c6471d6779778cdc1a1bc506f871af56dcebcd0e295cb6d",
    "sha256_expected": "221ff1aa882ec38dfad8ea1f4049ca911fc166388b51c515374f62137b71e32a",
    "captured_at": "2026-12-19T15:07:33Z",
    "capture_date": "2026-12-19",
-   "capture_basis": "capture metadata",
+   "capture_basis": "filename",
    "satellite_clock": {
     "correction_s": -4.0
    },
    "downlink": {
     "first": "2026-12-20T11:16:40Z",
-    "last": "2026-12-20T11:18:49Z",
-    "packets": 166
+    "last": "2026-12-20T12:02:56Z",
+    "packets": 163
    },
    "still_on_board": null,
    "full_copy": false,
@@ -46,6 +46,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -21.7,
+    "tle_epoch": "2026-12-18T22:53:38Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-19-2026-12-19-150637z",
+   "file": "camera/2026-12-19/2026-12-19_150637Z.jpg",
+   "camera": "picam",
+   "title": "Dec 19, 2026, 15:06 UTC",
+   "src": "images/2026-12-19-2026-12-19-150637z.jpg",
+   "thumb": "images/thumbs/2026-12-19-2026-12-19-150637z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 8853,
+   "sha256": "aeb823f30e3d938234481f3c8000588d15dfe0745726f90161e2f51e120a2ca7",
+   "sha256_expected": "aeb823f30e3d938234481f3c8000588d15dfe0745726f90161e2f51e120a2ca7",
+   "captured_at": "2026-12-19T15:06:33Z",
+   "capture_date": "2026-12-19",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": -4.0
+   },
+   "downlink": {
+    "first": "2026-12-20T12:02:55Z",
+    "last": "2026-12-20T12:03:53Z",
+    "packets": 46
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 73.5676,
+    "lon": 139.5452,
+    "alt_km": 499.8,
+    "place": "Sakha Republic, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -39.7,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -18.1,
     "tle_epoch": "2026-12-18T22:53:38Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
