@@ -1,11 +1,366 @@
 {
- "generated_at": "2026-12-20T18:30:01Z",
+ "generated_at": "2026-12-20T22:30:08Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-20-2026-12-20-174806z",
+   "file": "camera/2026-12-20/2026-12-20_174806Z.jpg",
+   "camera": "picam",
+   "title": "Dec 20, 2026, 17:48 UTC",
+   "src": "images/2026-12-20-2026-12-20-174806z.jpg",
+   "thumb": "images/thumbs/2026-12-20-2026-12-20-174806z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "3,120 of 21,094 bytes arrived, but byte 2,145 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.0667,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 21094,
+   "sha256": "c42ee436699b6c82d3588c8ff53676560fb575494b06e8e7aedb0a8bc5224f11",
+   "sha256_expected": "9d84c4a9e5d180906680bbeb2c2b2fff6f58cd5b58dc8fba4fedc86a43c8c589",
+   "captured_at": "2026-12-20T17:48:06Z",
+   "capture_date": "2026-12-20",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-20T21:09:16Z",
+    "last": "2026-12-20T21:12:21Z",
+    "packets": 20
+   },
+   "still_on_board": {
+    "bytes": [
+     3120,
+     21094
+    ],
+    "byte_ranges": [
+     [
+      2145,
+      2340
+     ],
+     [
+      2535,
+      2730
+     ],
+     [
+      3510,
+      21094
+     ]
+    ],
+    "byte_range_count": 3,
+    "last_try": "2026-12-20T21:12:15Z",
+    "last_packet": "2026-12-20T21:12:21Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 79.9015,
+    "lon": -153.0969,
+    "alt_km": 500.8,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -18.9,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 2.8,
+    "tle_epoch": "2026-12-18T22:53:38Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-20-2026-12-20-174736z",
+   "file": "camera/2026-12-20/2026-12-20_174736Z.jpg",
+   "camera": "picam",
+   "title": "Dec 20, 2026, 17:47 UTC",
+   "src": "images/2026-12-20-2026-12-20-174736z.jpg",
+   "thumb": "images/thumbs/2026-12-20-2026-12-20-174736z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "9,929 of 16,559 bytes arrived, but byte 1,365 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.0333,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 16559,
+   "sha256": "4707ac3a81ee00145a4a1175a6377d9cc6034075743412156b6ad0b58583e781",
+   "sha256_expected": "fe0fb7db8c4b579d91aeda360ff333a051b8ce1338cf950f04cc0e731e171a1f",
+   "captured_at": "2026-12-20T17:47:36Z",
+   "capture_date": "2026-12-20",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-20T21:09:11Z",
+    "last": "2026-12-20T21:12:25Z",
+    "packets": 53
+   },
+   "still_on_board": {
+    "bytes": [
+     9929,
+     16559
+    ],
+    "byte_ranges": [
+     [
+      1365,
+      1755
+     ],
+     [
+      3510,
+      3705
+     ],
+     [
+      6435,
+      6630
+     ],
+     [
+      7605,
+      8190
+     ],
+     [
+      8580,
+      13845
+     ]
+    ],
+    "byte_range_count": 5,
+    "last_try": "2026-12-20T21:10:43Z",
+    "last_packet": "2026-12-20T21:12:25Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 78.518,
+    "lon": -146.0,
+    "alt_km": 500.7,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -17.1,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 4.7,
+    "tle_epoch": "2026-12-18T22:53:38Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-20-2026-12-20-174706z",
+   "file": "camera/2026-12-20/2026-12-20_174706Z.jpg",
+   "camera": "picam",
+   "title": "Dec 20, 2026, 17:47 UTC",
+   "src": "images/2026-12-20-2026-12-20-174706z.jpg",
+   "thumb": "images/thumbs/2026-12-20-2026-12-20-174706z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "16,650 of 17,430 bytes arrived, but byte 8,970 did not. A JPEG decoder stops at a gap, so the piece that came down past it was decoded on its own, put back where it belongs and matched to the brightness of the picture above. Grey is what never arrived. 1 more piece came down but couldn't be placed for certain, and is left grey too.",
+   "completeness": 0.9075,
+   "pieces_past_gaps": 1,
+   "dark": false,
+   "file_size": 17430,
+   "sha256": "2b896266d9bfcfc4494a7884cf149c96f9cfe87a0bed9974eb34e967b88aec0b",
+   "sha256_expected": "5788b218b03f485cf478761406afa417f73a0abb312760795e523fb462f6ea31",
+   "captured_at": "2026-12-20T17:47:06Z",
+   "capture_date": "2026-12-20",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-20T21:09:35Z",
+    "last": "2026-12-20T21:11:05Z",
+    "packets": 86
+   },
+   "still_on_board": {
+    "bytes": [
+     16650,
+     17430
+    ],
+    "byte_ranges": [
+     [
+      8970,
+      9165
+     ],
+     [
+      15405,
+      15990
+     ]
+    ],
+    "byte_range_count": 2,
+    "last_try": "2026-12-20T21:09:11Z",
+    "last_packet": "2026-12-20T21:11:05Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 77.0048,
+    "lon": -140.4434,
+    "alt_km": 500.7,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -15.3,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 6.5,
+    "tle_epoch": "2026-12-18T22:53:38Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-20-2026-12-20-174636z",
+   "file": "camera/2026-12-20/2026-12-20_174636Z.jpg",
+   "camera": "picam",
+   "title": "Dec 20, 2026, 17:46 UTC",
+   "src": "images/2026-12-20-2026-12-20-174636z.jpg",
+   "thumb": "images/thumbs/2026-12-20-2026-12-20-174636z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "10,725 of 13,971 bytes arrived, but byte 3,315 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.1667,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 13971,
+   "sha256": "7bc712e922012645aef5a9776c440bc808b4bf82b3c51d004399069fee493c40",
+   "sha256_expected": "c8bf6a5c5cd68adc358c1b79723ebe10f7dcf7b158dfbf04932c46c2a81447eb",
+   "captured_at": "2026-12-20T17:46:36Z",
+   "capture_date": "2026-12-20",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-20T21:06:15Z",
+    "last": "2026-12-20T21:09:34Z",
+    "packets": 61
+   },
+   "still_on_board": {
+    "bytes": [
+     10725,
+     13971
+    ],
+    "byte_ranges": [
+     [
+      3315,
+      3900
+     ],
+     [
+      9555,
+      10335
+     ],
+     [
+      10530,
+      12090
+     ],
+     [
+      13260,
+      13455
+     ],
+     [
+      13845,
+      13971
+     ]
+    ],
+    "byte_range_count": 5,
+    "last_try": "2026-12-20T21:07:40Z",
+    "last_packet": "2026-12-20T21:09:34Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 75.4021,
+    "lon": -136.0305,
+    "alt_km": 500.6,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -13.4,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 8.4,
+    "tle_epoch": "2026-12-18T22:53:38Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-20-2026-12-20-174606z",
+   "file": "camera/2026-12-20/2026-12-20_174606Z.jpg",
+   "camera": "picam",
+   "title": "Dec 20, 2026, 17:46 UTC",
+   "src": "images/2026-12-20-2026-12-20-174606z.jpg",
+   "thumb": "images/thumbs/2026-12-20-2026-12-20-174606z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "11,490 of 15,085 bytes arrived, but byte 3,315 did not. A JPEG decoder stops at a gap, so the piece that came down past it was decoded on its own, put back where it belongs and matched to the brightness of the picture above. Grey is what never arrived. 3 more pieces came down but couldn't be placed for certain, and are left grey too.",
+   "completeness": 0.3525,
+   "pieces_past_gaps": 1,
+   "dark": false,
+   "file_size": 15085,
+   "sha256": "b5895b425824ac6e7ff04da31635a145289d13551bcc0f80ef198979ab98c560",
+   "sha256_expected": "97094f9ad99d52884ba160dae00704754735df29f592322ab2591a5620329ba9",
+   "captured_at": "2026-12-20T17:46:06Z",
+   "capture_date": "2026-12-20",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-20T21:05:04Z",
+    "last": "2026-12-20T21:07:43Z",
+    "packets": 62
+   },
+   "still_on_board": {
+    "bytes": [
+     11490,
+     15085
+    ],
+    "byte_ranges": [
+     [
+      3315,
+      3510
+     ],
+     [
+      7020,
+      9360
+     ],
+     [
+      9555,
+      10140
+     ],
+     [
+      11895,
+      12090
+     ],
+     [
+      14805,
+      15085
+     ]
+    ],
+    "byte_range_count": 5,
+    "last_try": "2026-12-20T21:06:15Z",
+    "last_packet": "2026-12-20T21:07:43Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 73.7362,
+    "lon": -132.4631,
+    "alt_km": 500.4,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -11.6,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 10.2,
+    "tle_epoch": "2026-12-18T22:53:38Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-19-2026-12-19-153836z",
    "file": "camera/2026-12-19/2026-12-19_153836Z.jpg",
@@ -8934,6 +9289,25 @@
   {
    "file": "camera/2026-12-19/2026-12-19_102718Z.jpg",
    "reason": "not enough of the file arrived to show any of the picture"
+  },
+  {
+   "file": "camera/2026-12-20/2026-12-20_174836Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture",
+   "still_on_board": {
+    "bytes": [
+     1202,
+     19337
+    ],
+    "byte_ranges": [
+     [
+      1170,
+      19305
+     ]
+    ],
+    "byte_range_count": 1,
+    "last_try": "2026-12-20T21:13:44Z",
+    "last_packet": "2026-12-20T21:14:13Z"
+   }
   },
   {
    "file": "camera/2026-07-15-T17-49-30Z.img",
