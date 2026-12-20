@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:29:54Z",
+ "generated_at": "2026-12-20T18:30:01Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -94,11 +94,11 @@
    "file_size": 8995,
    "sha256": "e2b06a9deba5aff8eddefdc3ef17498775c5265d9f62b08bff19d731a8cc69ce",
    "sha256_expected": "aeda9fb7da365987bd0cddaea55d928222f5256e4d0aa6669ba69dca78cffc4f",
-   "captured_at": "2026-12-19T15:09:33Z",
+   "captured_at": "2026-12-19T15:09:32Z",
    "capture_date": "2026-12-19",
    "capture_basis": "filename",
    "satellite_clock": {
-    "correction_s": -4.0
+    "correction_s": -4.1
    },
    "downlink": {
     "first": "2026-12-20T13:20:32Z",
@@ -130,15 +130,15 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 62.9045,
-    "lon": 127.4756,
+    "lat": 62.9654,
+    "lon": 127.5189,
     "alt_km": 498.1,
     "place": "Sakha Republic, Russia",
     "ground_sunlit": false,
-    "sun_elevation_deg": -50.4,
+    "sun_elevation_deg": -50.3,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
-    "sun_above_limb_deg": -28.8,
+    "sun_above_limb_deg": -28.7,
     "tle_epoch": "2026-12-18T22:53:38Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -161,11 +161,11 @@
    "file_size": 9385,
    "sha256": "f6cc63768b5e7ed09c6471d6779778cdc1a1bc506f871af56dcebcd0e295cb6d",
    "sha256_expected": "221ff1aa882ec38dfad8ea1f4049ca911fc166388b51c515374f62137b71e32a",
-   "captured_at": "2026-12-19T15:07:33Z",
+   "captured_at": "2026-12-19T15:07:32Z",
    "capture_date": "2026-12-19",
    "capture_basis": "filename",
    "satellite_clock": {
-    "correction_s": -4.0
+    "correction_s": -4.1
    },
    "downlink": {
     "first": "2026-12-20T11:16:40Z",
@@ -175,15 +175,15 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 70.103,
-    "lon": 134.2444,
+    "lat": 70.1618,
+    "lon": 134.3187,
     "alt_km": 499.3,
     "place": "Sakha Republic, Russia",
     "ground_sunlit": false,
-    "sun_elevation_deg": -43.3,
+    "sun_elevation_deg": -43.2,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
-    "sun_above_limb_deg": -21.7,
+    "sun_above_limb_deg": -21.6,
     "tle_epoch": "2026-12-18T22:53:38Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
