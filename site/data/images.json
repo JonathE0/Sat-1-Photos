@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:29:59Z",
+ "generated_at": "2026-12-20T16:29:54Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -16,12 +16,12 @@
    "width": 640,
    "height": 480,
    "status": "partial",
-   "status_note": "6,015 of 9,135 bytes arrived, but byte 2,340 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
-   "completeness": 0.2,
+   "status_note": "6,990 of 9,135 bytes arrived, but byte 3,900 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.4333,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 9135,
-   "sha256": "23ffed7b986cb2bf02cd3b191cc00c38e9ccaa54845dafe911c3e697fb521a10",
+   "sha256": "e26c09a41cd3ca24426966cfc6c3fe56f35e9ca0c5caa74c242e3767e9660e10",
    "sha256_expected": "68ca50cbc1875dd48ed396c828602b8ca15f9dced4b426d9f086347c07b84e72",
    "captured_at": "2026-12-19T15:38:32Z",
    "capture_date": "2026-12-19",
@@ -30,22 +30,18 @@
     "correction_s": -4.0
    },
    "downlink": {
-    "first": "2026-12-20T14:55:49Z",
-    "last": "2026-12-20T14:58:03Z",
-    "packets": 31
+    "first": "2026-12-20T14:55:29Z",
+    "last": "2026-12-20T16:01:37Z",
+    "packets": 57
    },
    "still_on_board": {
     "bytes": [
-     6015,
+     6990,
      9135
     ],
     "byte_ranges": [
      [
-      2340,
-      3120
-     ],
-     [
-      4095,
+      3900,
       5265
      ],
      [
@@ -59,19 +55,11 @@
      [
       6825,
       7020
-     ],
-     [
-      7605,
-      7800
-     ],
-     [
-      7995,
-      8190
      ]
     ],
-    "byte_range_count": 7,
-    "last_try": "2026-12-20T14:57:13Z",
-    "last_packet": "2026-12-20T14:58:03Z"
+    "byte_range_count": 4,
+    "last_try": "2026-12-20T14:56:48Z",
+    "last_packet": "2026-12-20T16:01:37Z"
    },
    "full_copy": false,
    "position": {
@@ -320,6 +308,51 @@
    "unnamed": false
   },
   {
+   "id": "2026-12-19-2026-12-19-115812z",
+   "file": "camera/2026-12-19/2026-12-19_115812Z.jpg",
+   "camera": "picam",
+   "title": "Dec 19, 2026, 11:58 UTC",
+   "src": "images/2026-12-19-2026-12-19-115812z.jpg",
+   "thumb": "images/thumbs/2026-12-19-2026-12-19-115812z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 9778,
+   "sha256": "c5bbcfeec736b303fb0f0f9b0cdb5eeb17edd37241064c96e0b47376c0585807",
+   "sha256_expected": "c5bbcfeec736b303fb0f0f9b0cdb5eeb17edd37241064c96e0b47376c0585807",
+   "captured_at": "2026-12-19T11:58:08Z",
+   "capture_date": "2026-12-19",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": -4.1
+   },
+   "downlink": {
+    "first": "2026-12-20T16:01:52Z",
+    "last": "2026-12-20T16:04:53Z",
+    "packets": 186
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 71.2498,
+    "lon": -176.9487,
+    "alt_km": 499.4,
+    "place": "Chukotka Autonomous Okrug, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -42.1,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -20.5,
+    "tle_epoch": "2026-12-18T22:53:38Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
    "id": "2026-12-19-2026-12-19-102418z",
    "file": "camera/2026-12-19/2026-12-19_102418Z.jpg",
    "camera": "picam",
@@ -552,7 +585,7 @@
    "capture_date": "2026-12-19",
    "capture_basis": "capture metadata",
    "satellite_clock": {
-    "correction_s": -4.2
+    "correction_s": -4.1
    },
    "downlink": {
     "first": "2026-12-20T09:45:33Z",
@@ -8853,31 +8886,54 @@
    "reason": "not enough of the file arrived to show any of the picture",
    "still_on_board": {
     "bytes": [
-     7020,
+     5265,
      7958
     ],
     "byte_ranges": [
      [
-      3900,
-      4095
-     ],
-     [
-      4680,
-      4875
+      1950,
+      3900
      ],
      [
       7215,
-      7605
-     ],
-     [
-      7800,
       7958
      ]
     ],
-    "byte_range_count": 4,
+    "byte_range_count": 2,
     "last_try": "2026-12-20T14:30:26Z",
-    "last_packet": "2026-12-20T14:57:59Z"
+    "last_packet": "2026-12-20T14:56:24Z"
    }
+  },
+  {
+   "file": "camera/2026-12-19/2026-12-19_122853Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture",
+   "still_on_board": {
+    "bytes": [
+     14289,
+     14874
+    ],
+    "byte_ranges": [
+     [
+      1755,
+      1950
+     ],
+     [
+      13845,
+      14040
+     ],
+     [
+      14235,
+      14430
+     ]
+    ],
+    "byte_range_count": 3,
+    "last_try": "2026-12-20T15:58:52Z",
+    "last_packet": "2026-12-20T16:01:37Z"
+   }
+  },
+  {
+   "file": "camera/2026-12-19/2026-12-19_102718Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture"
   },
   {
    "file": "camera/2026-07-15-T17-49-30Z.img",
