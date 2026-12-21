@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:30:11Z",
+ "generated_at": "2026-12-21T11:30:06Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -841,7 +841,7 @@
    "pieces_past_gaps": 0,
    "dark": true,
    "file_size": 8673,
-   "sha256": "52f17ec6a8d645b05c04c2adc51a96c2a106be158f2ebd8ba9a67d8016105b39",
+   "sha256": "6e39e6fdd57a44c46f5dd6f8bba02e7ec9e9ea13039f8ea4c670fdeaedcefa93",
    "sha256_expected": "67ec1fcb6e6690fe125db70104c5556c0e1748b4c3c89b36db2962b92c402c54",
    "captured_at": "2026-12-19T10:23:14Z",
    "capture_date": "2026-12-19",
@@ -6166,6 +6166,51 @@
    "unnamed": false
   },
   {
+   "id": "2026-11-03-180730z",
+   "file": "camera/2026-11-03_180730Z.img",
+   "camera": "picam",
+   "title": "Nov 3, 2026, 18:07 UTC",
+   "src": "images/2026-11-03-180730z.jpg",
+   "thumb": "images/thumbs/2026-11-03-180730z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 34985,
+   "sha256": "f7cf275e624ef552fecc7920d71fe98f94ad9b0124215f24d8a9c516f66ed5ab",
+   "sha256_expected": "f7cf275e624ef552fecc7920d71fe98f94ad9b0124215f24d8a9c516f66ed5ab",
+   "captured_at": "2026-11-03T18:07:30Z",
+   "capture_date": "2026-11-03",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-21T11:10:19Z",
+    "last": "2026-12-21T11:16:42Z",
+    "packets": 778
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": -72.3067,
+    "lon": 44.6294,
+    "alt_km": 518.4,
+    "place": null,
+    "ground_sunlit": true,
+    "sun_elevation_deg": 1.4,
+    "satellite_sunlit": true,
+    "satellite_light": "sunlit",
+    "sun_above_limb_deg": 23.4,
+    "tle_epoch": "2026-11-03T12:17:06Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
    "id": "2026-11-03-180600z",
    "file": "camera/2026-11-03_180600Z.img",
    "camera": "picam",
@@ -9352,6 +9397,53 @@
     "byte_range_count": 2,
     "last_try": "2026-12-20T08:08:49Z",
     "last_packet": "2026-12-20T08:10:37Z"
+   }
+  },
+  {
+   "file": "camera/2026-12-20/2026-12-20_003457Z.jpg",
+   "reason": "the start of the file never arrived, and the picture can't be decoded without it",
+   "still_on_board": {
+    "bytes": [
+     2925,
+     7985
+    ],
+    "byte_ranges": [
+     [
+      0,
+      2730
+     ],
+     [
+      3120,
+      3315
+     ],
+     [
+      3510,
+      4290
+     ],
+     [
+      4875,
+      5070
+     ],
+     [
+      5655,
+      5850
+     ],
+     [
+      6240,
+      6435
+     ],
+     [
+      6825,
+      7215
+     ],
+     [
+      7605,
+      7985
+     ]
+    ],
+    "byte_range_count": 8,
+    "last_try": "2026-12-21T10:56:59Z",
+    "last_packet": "2026-12-21T10:57:29Z"
    }
   },
   {
