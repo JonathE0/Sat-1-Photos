@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:30:25Z",
+ "generated_at": "2026-12-22T01:30:10Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -15,40 +15,26 @@
    "thumb": "images/thumbs/2026-12-20-2026-12-20-175136z.jpg",
    "width": 640,
    "height": 480,
-   "status": "partial",
-   "status_note": "10,780 of 11,950 bytes arrived, but byte 10,725 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
-   "completeness": 0.8667,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
    "pieces_past_gaps": 0,
-   "dark": false,
+   "dark": true,
    "file_size": 11950,
-   "sha256": "9011c9a15474e8399300183de61636438545ed0edc262e1fa5bc2943c23e3989",
+   "sha256": "e81da25b08b1ff97e38721e18fe8b3aec3d96b7c67b20f358a7688eff2976028",
    "sha256_expected": "e81da25b08b1ff97e38721e18fe8b3aec3d96b7c67b20f358a7688eff2976028",
    "captured_at": "2026-12-20T17:51:36Z",
    "capture_date": "2026-12-20",
-   "capture_basis": "filename",
+   "capture_basis": "capture metadata",
    "satellite_clock": {
     "correction_s": 0.0
    },
    "downlink": {
     "first": "2026-12-21T05:03:43Z",
-    "last": "2026-12-21T05:08:24Z",
-    "packets": 65
+    "last": "2026-12-22T00:50:31Z",
+    "packets": 255
    },
-   "still_on_board": {
-    "bytes": [
-     10780,
-     11950
-    ],
-    "byte_ranges": [
-     [
-      10725,
-      11895
-     ]
-    ],
-    "byte_range_count": 1,
-    "last_try": "2026-12-21T05:06:40Z",
-    "last_packet": "2026-12-21T05:08:24Z"
-   },
+   "still_on_board": null,
    "full_copy": false,
    "position": {
     "lat": 80.3072,
@@ -9923,14 +9909,10 @@
    "reason": "not enough of the file arrived to show any of the picture",
    "still_on_board": {
     "bytes": [
-     11870,
+     12065,
      12449
     ],
     "byte_ranges": [
-     [
-      2925,
-      3120
-     ],
      [
       8580,
       8775
@@ -9940,7 +9922,7 @@
       12090
      ]
     ],
-    "byte_range_count": 3,
+    "byte_range_count": 2,
     "last_try": "2026-12-21T05:03:43Z",
     "last_packet": "2026-12-21T05:05:35Z"
    }
@@ -9950,18 +9932,18 @@
    "reason": "not enough of the file arrived to show any of the picture",
    "still_on_board": {
     "bytes": [
-     10140,
+     10725,
      11901
     ],
     "byte_ranges": [
      [
-      10140,
+      10725,
       11901
      ]
     ],
     "byte_range_count": 1,
     "last_try": "2026-12-21T05:05:10Z",
-    "last_packet": "2026-12-21T05:07:03Z"
+    "last_packet": "2026-12-21T05:06:49Z"
    }
   },
   {
@@ -9969,16 +9951,12 @@
    "reason": "not enough of the file arrived to show any of the picture",
    "still_on_board": {
     "bytes": [
-     10140,
+     11310,
      11748
     ],
     "byte_ranges": [
      [
-      1170,
-      1755
-     ],
-     [
-      3120,
+      3705,
       3900
      ],
      [
@@ -9990,7 +9968,7 @@
       11748
      ]
     ],
-    "byte_range_count": 4,
+    "byte_range_count": 3,
     "last_try": "2026-12-21T05:08:16Z",
     "last_packet": "2026-12-21T07:47:50Z"
    }
