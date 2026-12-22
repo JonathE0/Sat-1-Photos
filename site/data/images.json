@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:30:10Z",
+ "generated_at": "2026-12-22T03:30:01Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -31,8 +31,8 @@
    },
    "downlink": {
     "first": "2026-12-21T05:03:43Z",
-    "last": "2026-12-22T00:50:31Z",
-    "packets": 255
+    "last": "2026-12-22T03:08:57Z",
+    "packets": 259
    },
    "still_on_board": null,
    "full_copy": false,
@@ -544,6 +544,51 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -21.7,
+    "tle_epoch": "2026-12-19T00:28:10Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-19-2026-12-19-150537z",
+   "file": "camera/2026-12-19/2026-12-19_150537Z.jpg",
+   "camera": "picam",
+   "title": "Dec 19, 2026, 15:05 UTC",
+   "src": "images/2026-12-19-2026-12-19-150537z.jpg",
+   "thumb": "images/thumbs/2026-12-19-2026-12-19-150537z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 7789,
+   "sha256": "0098716af4f7487b213a307a1b9dd2ba69ed1e1fb5f0d5ad79b012183407b665",
+   "sha256_expected": "0098716af4f7487b213a307a1b9dd2ba69ed1e1fb5f0d5ad79b012183407b665",
+   "captured_at": "2026-12-19T15:05:34Z",
+   "capture_date": "2026-12-19",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": -4.1
+   },
+   "downlink": {
+    "first": "2026-12-22T03:05:20Z",
+    "last": "2026-12-22T03:08:54Z",
+    "packets": 126
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 76.7967,
+    "lon": 147.1997,
+    "alt_km": 500.2,
+    "place": "Arctic Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -36.2,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -14.5,
     "tle_epoch": "2026-12-19T00:28:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -6579,12 +6624,12 @@
    "width": 640,
    "height": 480,
    "status": "partial",
-   "status_note": "60 of 519 lines arrived, but line 37 did not, and the camera's JPEGs can't be decoded past a gap: the picture is shown down to it. The JPEG header was restored from the camera's standard header, which every complete capture shares.",
+   "status_note": "97 of 519 lines arrived, but line 37 did not, and the camera's JPEGs can't be decoded past a gap: the picture is shown down to it. The JPEG header was restored from the camera's standard header, which every complete capture shares.",
    "completeness": 0.0667,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 34851,
-   "sha256": "7b9e323dd45febd08b91a3ddfd0f222c8dd533b0e0afab413fae239dc6982672",
+   "sha256": "96745d1ed56627d737246ef0e3718719675049e72e0cb880b1b8135819d8e3a8",
    "sha256_expected": null,
    "captured_at": "2026-11-03T18:06:00Z",
    "capture_date": "2026-11-03",
@@ -6594,12 +6639,12 @@
    },
    "downlink": {
     "first": "2026-12-21T09:39:20Z",
-    "last": "2026-12-21T09:41:19Z",
-    "packets": 24
+    "last": "2026-12-22T02:37:27Z",
+    "packets": 39
    },
    "still_on_board": {
     "bytes": [
-     4680,
+     7215,
      34851
     ],
     "byte_ranges": [
@@ -6632,11 +6677,15 @@
       5850
      ],
      [
-      6630,
-      6825
+      8580,
+      10920
      ],
      [
-      7020,
+      11115,
+      12090
+     ],
+     [
+      12675,
       32565
      ],
      [
@@ -6648,11 +6697,11 @@
       34851
      ]
     ],
-    "byte_range_count": 11,
+    "byte_range_count": 12,
     "last_try": null,
-    "last_packet": "2026-12-21T09:41:19Z",
+    "last_packet": "2026-12-22T02:37:27Z",
     "lines": [
-     60,
+     97,
      519,
      519
     ],
@@ -6686,11 +6735,15 @@
       87
      ],
      [
-      98,
-      101
+      127,
+      162
      ],
      [
-      104,
+      165,
+      180
+     ],
+     [
+      189,
       485
      ],
      [
@@ -6702,7 +6755,7 @@
       518
      ]
     ],
-    "line_range_count": 11
+    "line_range_count": 12
    },
    "full_copy": false,
    "position": {
