@@ -1,11 +1,115 @@
 {
- "generated_at": "2026-12-23T17:26:45Z",
+ "generated_at": "2026-12-23T22:30:23Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-23-2026-12-23-041500z",
+   "file": "camera/2026-12-23/2026-12-23_041500Z.jpg",
+   "camera": "picam",
+   "title": "Dec 23, 2026, 04:15 UTC",
+   "src": "images/2026-12-23-2026-12-23-041500z.jpg",
+   "thumb": "images/thumbs/2026-12-23-2026-12-23-041500z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "15,405 of 15,750 bytes arrived, but byte 15,405 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 15750,
+   "sha256": "5e235a5864439f5713aafafe88510c52ca3a4b2d26e4063bfe5087e228542919",
+   "sha256_expected": "a6f71dbe52a20cb33c3be9d34e46d266df264b0c66753ba96b06d0a6e1d327f0",
+   "captured_at": "2026-12-23T04:15:00Z",
+   "capture_date": "2026-12-23",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-23T21:33:42Z",
+    "last": "2026-12-23T21:37:32Z",
+    "packets": 85
+   },
+   "still_on_board": {
+    "bytes": [
+     15405,
+     15750
+    ],
+    "byte_ranges": [
+     [
+      15405,
+      15750
+     ]
+    ],
+    "byte_range_count": 1,
+    "last_try": "2026-12-23T21:36:17Z",
+    "last_packet": "2026-12-23T21:37:32Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 62.6768,
+    "lon": -69.0345,
+    "alt_km": 498.2,
+    "place": "Nunavut, Canada",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -50.6,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -29.0,
+    "tle_epoch": "2026-12-21T10:46:20Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-23-2026-12-23-041430z",
+   "file": "camera/2026-12-23/2026-12-23_041430Z.jpg",
+   "camera": "picam",
+   "title": "Dec 23, 2026, 04:14 UTC",
+   "src": "images/2026-12-23-2026-12-23-041430z.jpg",
+   "thumb": "images/thumbs/2026-12-23-2026-12-23-041430z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 16951,
+   "sha256": "6e3ee255445dc6ee21417b03c866c0525511bff83e889728288cc5e4ecc254ac",
+   "sha256_expected": "21ea03830cc0915126443ae864ab044867511ed9131c4ebb0d078ee9ece9b57a",
+   "captured_at": "2026-12-23T04:14:30Z",
+   "capture_date": "2026-12-23",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-23T21:32:39Z",
+    "last": "2026-12-23T21:36:11Z",
+    "packets": 140
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 64.4998,
+    "lon": -67.6786,
+    "alt_km": 498.5,
+    "place": "Nunavut, Canada",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -48.9,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -27.2,
+    "tle_epoch": "2026-12-21T10:46:20Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-21-2026-12-21-073345z",
    "file": "camera/2026-12-21/2026-12-21_073345Z.jpg",
@@ -10066,6 +10170,60 @@
   {
    "file": "camera/2026-12-20/2026-12-20_151544Z.jpg",
    "reason": "not enough of the file arrived to show any of the picture"
+  },
+  {
+   "file": "camera/2026-12-23/2026-12-23_041600Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture",
+   "still_on_board": {
+    "bytes": [
+     15958,
+     16198
+    ],
+    "byte_ranges": [
+     [
+      11505,
+      11700
+     ],
+     [
+      15750,
+      15795
+     ]
+    ],
+    "byte_range_count": 2,
+    "last_try": "2026-12-23T21:37:09Z",
+    "last_packet": "2026-12-23T21:37:34Z"
+   }
+  },
+  {
+   "file": "camera/2026-12-23/2026-12-23_041800Z.jpg",
+   "reason": "not enough of the file arrived to show any of the picture",
+   "still_on_board": {
+    "bytes": [
+     12464,
+     15194
+    ],
+    "byte_ranges": [
+     [
+      6045,
+      6630
+     ],
+     [
+      7995,
+      8385
+     ],
+     [
+      10920,
+      11895
+     ],
+     [
+      12675,
+      13455
+     ]
+    ],
+    "byte_range_count": 4,
+    "last_try": "2026-12-23T21:32:29Z",
+    "last_packet": "2026-12-23T21:33:32Z"
+   }
   },
   {
    "file": "camera/2026-07-15-T17-49-30Z.img",
