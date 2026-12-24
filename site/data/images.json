@@ -1,11 +1,74 @@
 {
- "generated_at": "2026-12-24T01:30:23Z",
+ "generated_at": "2026-12-24T02:30:15Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
   "launched_at": "2026-05-03T06:59:00Z"
  },
  "images": [
+  {
+   "id": "2026-12-23-2026-12-23-041830z",
+   "file": "camera/2026-12-23/2026-12-23_041830Z.jpg",
+   "camera": "picam",
+   "title": "Dec 23, 2026, 04:18 UTC",
+   "src": "images/2026-12-23-2026-12-23-041830z.jpg",
+   "thumb": "images/thumbs/2026-12-23-2026-12-23-041830z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "6,673 of 14,668 bytes arrived, but byte 5,655 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.3667,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 14668,
+   "sha256": "17c0461fd916b31ff0fc4eefb400dfb43c0d68b2b7d7190a728a71b4d67f0399",
+   "sha256_expected": "59a49993148f1720f669fd59c481d07960437e68507dc3c987238a0039b15c90",
+   "captured_at": "2026-12-23T04:18:30Z",
+   "capture_date": "2026-12-23",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-24T01:55:25Z",
+    "last": "2026-12-24T01:55:52Z",
+    "packets": 35
+   },
+   "still_on_board": {
+    "bytes": [
+     6673,
+     14668
+    ],
+    "byte_ranges": [
+     [
+      5655,
+      7215
+     ],
+     [
+      7800,
+      14235
+     ]
+    ],
+    "byte_range_count": 2,
+    "last_try": "2026-12-24T01:55:25Z",
+    "last_packet": "2026-12-24T01:55:52Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 49.7176,
+    "lon": -75.6071,
+    "alt_km": 496.1,
+    "place": "Quebec, Canada",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -62.4,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -40.8,
+    "tle_epoch": "2026-12-22T10:24:30Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
   {
    "id": "2026-12-23-2026-12-23-041700z",
    "file": "camera/2026-12-23/2026-12-23_041700Z.jpg",
@@ -16,12 +79,12 @@
    "width": 640,
    "height": 480,
    "status": "partial",
-   "status_note": "8,091 of 16,476 bytes arrived, but byte 4,485 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "status_note": "12,771 of 16,476 bytes arrived, but byte 4,485 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
    "completeness": 0.2333,
    "pieces_past_gaps": 0,
    "dark": false,
    "file_size": 16476,
-   "sha256": "b70f3c7184994c88ab40ddd588999b5d90e58f1eda99a505323c48b49f21314c",
+   "sha256": "769dc144222f45994467417d643aab4cb92592c88ac2707975d6c89704d3989b",
    "sha256_expected": "bc598aec7b3a984357011a1f04e63be9400380abd101629f4e0ae3ba8e8106c4",
    "captured_at": "2026-12-23T04:17:00Z",
    "capture_date": "2026-12-23",
@@ -31,12 +94,12 @@
    },
    "downlink": {
     "first": "2026-12-23T23:16:38Z",
-    "last": "2026-12-23T23:17:59Z",
-    "packets": 60
+    "last": "2026-12-24T01:55:51Z",
+    "packets": 87
    },
    "still_on_board": {
     "bytes": [
-     8091,
+     12771,
      16476
     ],
     "byte_ranges": [
@@ -46,26 +109,26 @@
      ],
      [
       4875,
-      6045
-     ],
-     [
-      6240,
-      6435
+      5655
      ],
      [
       7215,
       7410
      ],
      [
-      7800,
-      7995
+      8775,
+      8970
      ],
      [
-      8580,
-      9165
+      12870,
+      13065
      ],
      [
-      10140,
+      13650,
+      13845
+     ],
+     [
+      14040,
       15600
      ],
      [
@@ -75,7 +138,7 @@
     ],
     "byte_range_count": 8,
     "last_try": "2026-12-23T23:17:10Z",
-    "last_packet": "2026-12-23T23:17:59Z"
+    "last_packet": "2026-12-24T01:55:51Z"
    },
    "full_copy": false,
    "position": {
