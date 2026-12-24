@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:30:31Z",
+ "generated_at": "2026-12-24T01:30:23Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -79,16 +79,16 @@
    },
    "full_copy": false,
    "position": {
-    "lat": 55.2992,
-    "lon": -73.2526,
-    "alt_km": 497.1,
+    "lat": 55.31,
+    "lon": -73.248,
+    "alt_km": 497.0,
     "place": "Quebec, Canada",
     "ground_sunlit": false,
     "sun_elevation_deg": -57.5,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -35.9,
-    "tle_epoch": "2026-12-21T10:46:20Z",
+    "tle_epoch": "2026-12-22T10:24:30Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
@@ -124,16 +124,16 @@
    "still_on_board": null,
    "full_copy": false,
    "position": {
-    "lat": 64.4998,
-    "lon": -67.6786,
+    "lat": 64.5105,
+    "lon": -67.6705,
     "alt_km": 498.5,
     "place": "Nunavut, Canada",
     "ground_sunlit": false,
-    "sun_elevation_deg": -48.9,
+    "sun_elevation_deg": -48.8,
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -27.2,
-    "tle_epoch": "2026-12-21T10:46:20Z",
+    "tle_epoch": "2026-12-22T10:24:30Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
    "unnamed": false
