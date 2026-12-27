@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:20:37Z",
+ "generated_at": "2026-12-27T20:45:39Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -1024,6 +1024,51 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 10.2,
+    "tle_epoch": "2026-12-20T11:08:10Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-20-2026-12-20-162217z",
+   "file": "camera/2026-12-20/2026-12-20_162217Z.jpg",
+   "camera": "picam",
+   "title": "Dec 20, 2026, 16:22 UTC",
+   "src": "images/2026-12-20-2026-12-20-162217z.jpg",
+   "thumb": "images/thumbs/2026-12-20-2026-12-20-162217z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "verified",
+   "status_note": "Bit-exact: matches the sha256 the satellite sent.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 12393,
+   "sha256": "d933866e43c960176256166b5e695b82d1842e2ab88676b44b9d2aeb8acec7b1",
+   "sha256_expected": "d933866e43c960176256166b5e695b82d1842e2ab88676b44b9d2aeb8acec7b1",
+   "captured_at": "2026-12-20T16:22:17Z",
+   "capture_date": "2026-12-20",
+   "capture_basis": "capture metadata",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-27T16:33:36Z",
+    "last": "2026-12-27T16:36:55Z",
+    "packets": 329
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 62.8369,
+    "lon": 109.2485,
+    "alt_km": 498.0,
+    "place": "Irkutsk Oblast, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -50.5,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -28.9,
     "tle_epoch": "2026-12-20T11:08:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -11297,6 +11342,41 @@
     "byte_range_count": 1,
     "last_try": "2026-12-27T13:56:30Z",
     "last_packet": "2026-12-27T14:43:58Z"
+   }
+  },
+  {
+   "file": "camera/2026-12-23/2026-12-23_213420Z.jpg",
+   "reason": "the start of the file never arrived, and the picture can't be decoded without it",
+   "still_on_board": {
+    "bytes": [
+     7755,
+     17438
+    ],
+    "byte_ranges": [
+     [
+      0,
+      5850
+     ],
+     [
+      10725,
+      11895
+     ],
+     [
+      12285,
+      12480
+     ],
+     [
+      13260,
+      13455
+     ],
+     [
+      15165,
+      17438
+     ]
+    ],
+    "byte_range_count": 5,
+    "last_try": "2026-12-27T20:15:22Z",
+    "last_packet": "2026-12-27T20:15:31Z"
    }
   },
   {
