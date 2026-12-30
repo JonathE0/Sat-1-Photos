@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:48:38Z",
+ "generated_at": "2026-12-30T08:01:04Z",
  "satellite": {
   "name": "FrontierSat",
   "norad_id": 69015,
@@ -642,6 +642,85 @@
     "satellite_sunlit": false,
     "satellite_light": "shadow",
     "sun_above_limb_deg": -19.4,
+    "tle_epoch": "2026-12-24T03:22:38Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-24-2026-12-24-211357z",
+   "file": "camera/2026-12-24/2026-12-24_211357Z.jpg",
+   "camera": "picam",
+   "title": "Dec 24, 2026, 21:13 UTC",
+   "src": "images/2026-12-24-2026-12-24-211357z.jpg",
+   "thumb": "images/thumbs/2026-12-24-2026-12-24-211357z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "partial",
+   "status_note": "8,893 of 11,623 bytes arrived, but byte 2,535 did not, and a JPEG can't be decoded past a gap: the picture is shown down to it.",
+   "completeness": 0.1333,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 11623,
+   "sha256": "4abf6071783bffac7834bdc37076e3c2f0f0fad6cd5ec1e75e8c3a0b7ae5a4da",
+   "sha256_expected": "8fbcff495a8f797b3787239308d48cdde1d6b9a27e4aafd90a5e0e4828f6d1ab",
+   "captured_at": "2026-12-24T21:13:57Z",
+   "capture_date": "2026-12-24",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-30T04:54:25Z",
+    "last": "2026-12-30T04:57:34Z",
+    "packets": 73
+   },
+   "still_on_board": {
+    "bytes": [
+     8893,
+     11623
+    ],
+    "byte_ranges": [
+     [
+      2535,
+      3120
+     ],
+     [
+      5070,
+      5265
+     ],
+     [
+      5460,
+      5655
+     ],
+     [
+      5850,
+      6240
+     ],
+     [
+      8775,
+      9945
+     ],
+     [
+      10140,
+      10335
+     ]
+    ],
+    "byte_range_count": 6,
+    "last_try": "2026-12-30T04:56:12Z",
+    "last_packet": "2026-12-30T04:57:34Z"
+   },
+   "full_copy": false,
+   "position": {
+    "lat": 59.6647,
+    "lon": 34.5052,
+    "alt_km": 497.9,
+    "place": "Leningrad Oblast, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -53.4,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -31.8,
     "tle_epoch": "2026-12-24T03:22:38Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
@@ -2433,6 +2512,96 @@
     "satellite_sunlit": true,
     "satellite_light": "sunlit",
     "sun_above_limb_deg": 2.8,
+    "tle_epoch": "2026-12-20T11:08:10Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-20-2026-12-20-131233z",
+   "file": "camera/2026-12-20/2026-12-20_131233Z.jpg",
+   "camera": "picam",
+   "title": "Dec 20, 2026, 13:12 UTC",
+   "src": "images/2026-12-20-2026-12-20-131233z.jpg",
+   "thumb": "images/thumbs/2026-12-20-2026-12-20-131233z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": false,
+   "file_size": 13189,
+   "sha256": "1bdf27c80427676e0cad2e33f234fcfc1b76e06fd769797d14255ed33f139e6b",
+   "sha256_expected": "99afb724f2fd330bd7983406bc5d6be20e5799cb4a7a556108291b76b6f57ece",
+   "captured_at": "2026-12-20T13:12:33Z",
+   "capture_date": "2026-12-20",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-30T04:55:16Z",
+    "last": "2026-12-30T04:57:55Z",
+    "packets": 132
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 65.1832,
+    "lon": 158.3179,
+    "alt_km": 498.4,
+    "place": "Magadan Oblast, Russia",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -48.2,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -26.6,
+    "tle_epoch": "2026-12-20T11:08:10Z",
+    "basis": "SGP4 from the most recent TLE before capture"
+   },
+   "unnamed": false
+  },
+  {
+   "id": "2026-12-20-2026-12-20-113930z",
+   "file": "camera/2026-12-20/2026-12-20_113930Z.jpg",
+   "camera": "picam",
+   "title": "Dec 20, 2026, 11:39 UTC",
+   "src": "images/2026-12-20-2026-12-20-113930z.jpg",
+   "thumb": "images/thumbs/2026-12-20-2026-12-20-113930z.jpg",
+   "width": 640,
+   "height": 480,
+   "status": "complete",
+   "status_note": "Every byte of the picture arrived; the file couldn't be hash-checked.",
+   "completeness": 1.0,
+   "pieces_past_gaps": 0,
+   "dark": true,
+   "file_size": 12006,
+   "sha256": "eefff6e67a9a9764cbe887882a9e3dd8817383f18408e95175e10b04b4df4c2a",
+   "sha256_expected": "91faebc30a82b89aca5387c5632c6363960b49a03603ff8ed46e1ee8c9d0824c",
+   "captured_at": "2026-12-20T11:39:30Z",
+   "capture_date": "2026-12-20",
+   "capture_basis": "filename",
+   "satellite_clock": {
+    "correction_s": 0.0
+   },
+   "downlink": {
+    "first": "2026-12-30T04:54:08Z",
+    "last": "2026-12-30T04:56:38Z",
+    "packets": 165
+   },
+   "still_on_board": null,
+   "full_copy": false,
+   "position": {
+    "lat": 59.7164,
+    "lon": 178.1479,
+    "alt_km": 497.5,
+    "place": "North Pacific Ocean",
+    "ground_sunlit": false,
+    "sun_elevation_deg": -53.4,
+    "satellite_sunlit": false,
+    "satellite_light": "shadow",
+    "sun_above_limb_deg": -31.8,
     "tle_epoch": "2026-12-20T11:08:10Z",
     "basis": "SGP4 from the most recent TLE before capture"
    },
